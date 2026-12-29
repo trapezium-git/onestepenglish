@@ -296,7 +296,168 @@ body{background:#f8faf8}
 .spaceMsg{padding:20px 0 5px}
 .mailWait{display:grid;gap:12px;border-top:1px solid var(--line);padding-top:22px}
 .mailWait p{margin:0 0 8px}
-</style></head><body>
+.lesson30 .intro{margin-bottom:14px}
+.clock30{position:sticky;top:6px;z-index:4;display:flex;align-items:center;gap:16px;padding:11px 15px;margin-bottom:14px;border-radius:17px;background:#174e3d;color:#f9fffc;box-shadow:0 2px 9px #15372911;font-variant-numeric:tabular-nums}
+.clock30 .ico{width:18px;height:18px;flex:none}.time30{display:inline-flex;gap:7px;align-items:center;white-space:nowrap}.time30 strong{color:white;font:bold 21px/1.2 var(--eng);font-variant-numeric:tabular-nums;letter-spacing:.01em}.time30 span{font-size:14px;color:#dbefe5}.bar30{height:6px;flex:1;background:#ffffff30;border-radius:6px;overflow:hidden}.bar30 div{height:100%;background:#9ee9b8;border-radius:6px}.clock30.paused .bar30 div{background:#f7d69a}
+#left30{font-size:14px;white-space:nowrap;color:#ecfff4}.clock30 button{min-height:36px;font-size:14px;gap:6px;padding:7px 11px;white-space:nowrap}.clock30 .hold30{background:#ffffff1c;border:1px solid #ffffff50;border-radius:11px}.clock30 .plan30{padding:6px 3px}.clock30 button:focus-visible{outline-color:#fff}
+.lesson30 .steps{margin-bottom:14px}.lesson30 .steps small{font-size:14px;font-weight:500;margin-left:7px}.lesson30 .steps button:not(.here):not(.past){color:#4a6259}
+.lesson30 .study{padding-top:20px}.halves30{display:flex;align-items:stretch;gap:18px;border-bottom:1px solid var(--line);margin:0 0 25px}.half30{font-size:16px;color:#536960;padding:3px 3px 14px;border-bottom:3px solid transparent;gap:7px;margin-bottom:-1px;font-weight:650}.half30 b{width:23px;height:23px;border-radius:50%;display:grid;place-items:center;background:#edf2ed;font:700 14px var(--eng);flex:none}.half30.selected{color:#126041;border-color:#13865c}.half30.selected b{background:#147557;color:white}.half30 small{color:#5c7268;font-size:14px;font-weight:500;white-space:nowrap}.half30:disabled{opacity:.74}
+.activity30,#response30,.lesson30 .quiz,.lesson30 .feedback,.lesson30 .cardface,.lesson30 .rail,.lesson30 .puzzle{scroll-margin-top:90px}
+.paceCap,.paceInfo{line-height:1.7;color:#526b60;margin-top:9px;font-size:16px}.count30,.lineHead30,.wrapup30,.drillListen{display:flex;gap:12px;align-items:center}.count30{justify-content:space-between;font-size:15px;color:var(--gr);font-weight:700;margin-bottom:12px}.count30 div{display:flex;gap:5px}.count30 i{width:15px;height:6px;border-radius:999px;background:#e5ede8}.count30 .now{background:#23815f}.count30 .filled{background:#84c9a2}.drillListen{flex-wrap:wrap;gap:8px 15px;margin-top:15px}.drillListen .player{margin:0}.drillOption:disabled{opacity:1}.drillOption .grow{font-size:18px;line-height:1.45}.drillOption.good{background:#e8f8ed;border-color:#72c496;color:#145a40}.drillOption.bad{background:#fff1ec;border-color:#eeb195;color:#9c4121}.pick30{padding-top:12px}
+#response30 .englishRow,.cue30 .englishRow,.model30 .englishRow,.line30 .englishRow{border:0;padding:9px 0}.cue30,.model30,.reply30{border-radius:17px;padding:17px 20px;margin:15px 0}.cue30{background:#f1f5f2}.model30{background:#e9f7ef}.reply30{background:#fff4e5;border:1px solid #f8e1bd}.reply30 .tiny{color:#835421;margin-bottom:8px}.scene30 .reply30 h2{font-size:21px}.scene30 label{margin-top:14px}
+.hidden30{text-align:center;padding:22px 0}.hidden30 h2{margin:15px 0 8px}.hidden30 .row{justify-content:center;margin-top:20px}.mark30{display:inline-grid;place-items:center;border-radius:50%;height:46px;width:46px;background:var(--mint);color:#197755;flex:none}.summary30{margin:16px 0}.reviewRow30 small{display:block;color:#9c4121;font-weight:700;margin-top:10px}.lesson30 .wrapup30 h2{font-size:22px}.lesson30 .puzzle:first-child{margin-top:0}
+.line30{padding:16px 0;border-bottom:1px solid var(--line)}.lineHead30 span,.lineHead30 small{border-radius:9px;display:inline-block;background:#ebf6ee;color:#155942;padding:4px 9px;font-size:14px;font-weight:700}.lineHead30 b{font-size:18px}.lineTask30{display:grid;grid-template-columns:37px 1fr;gap:6px;font-size:15px;margin-top:11px}.lineTask30>b{color:#217453}.lineTask30 p{margin-top:3px;font-size:15px;line-height:1.6}.present30{background:#f6fbf7;margin:0 -12px;padding:16px 12px;border-radius:14px}.lineHead30 small{background:#166848;color:white}.paceInfo{font-size:15px;margin:18px 0}
+.end30{background:#edf7f0;color:#16573f;padding:14px 12px;border-radius:18px;margin:19px auto 12px;max-width:550px;font-variant-numeric:tabular-nums}.end30>div{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-top:9px}.end30 span{font-size:14px;color:#485e53;display:grid}.end30 span strong{font:700 17px/1.5 var(--eng)}
+@media(max-width:710px){
+ .clock30{gap:8px;padding:9px 12px;top:4px}.clock30 .bar30{display:none}#left30{margin-right:auto}.lesson30 .steps small{display:block;font-size:13px;margin:2px 0 0}.lesson30 .steps i{display:none}
+ .lesson30 .study{padding-top:16px}.halves30{gap:10px;margin-bottom:18px}.half30{flex:1;align-content:center;flex-wrap:wrap;gap:3px 6px;padding:2px 0 10px;font-size:15px}.half30 b{width:20px;height:20px}.half30 small{font-size:13px}.lesson30 .ft30 button{padding:11px 12px;font-size:15px}.clock30 button{padding:6px 9px}.lesson30 .intro .meta{font-size:14px}
+}
+@media(max-width:535px){
+ .clock30{display:grid;grid-template-columns:1fr auto auto;gap:5px 10px;padding:8px 11px 10px}.clock30 .hold30{grid-column:2;grid-row:1}.clock30 .plan30{grid-column:3;grid-row:1}.clock30 #left30{grid-column:2/-1;grid-row:2;text-align:right;margin:0;font-size:13px}.clock30 .bar30{grid-row:2;display:block}.clock30 .time30{gap:5px}.clock30 .time30 strong{font-size:19px}.clock30 .time30 .ico{display:none}
+ .half30 b{display:none}.lesson30 .activity30 h2{font-size:21px}.lesson30 .activity30 .cardface h2{font-size:31px}.clock30 .plan30 .ico{display:none}.cue30,.model30,.reply30{padding:15px}.lesson30 .ft30{gap:7px}.drillOption .grow{font-size:17px}
+}
+@media(max-width:368px){.clock30 .hold30 .ico{display:none}.clock30{gap:4px 7px}.clock30 button{font-size:13px}.half30{flex-direction:column;gap:2px}.lesson30 .ft30 button{font-size:14px;padding:10px}.lesson30 .steps button{font-size:13px}.end30>div{grid-template-columns:repeat(2,1fr)}}
+
+.drillOption:disabled:not(.good):not(.bad){color:var(--ink);background:#fff;border-color:#dce5df}
+
+
+
+/* Weekly course slots and separate study clocks */
+.field0{--accent60:#167558;--wash60:#e5f6ed}
+.field1{--accent60:#355f9b;--wash60:#e7f0fc}
+.field2{--accent60:#84511d;--wash60:#fff1dc}
+.field3{--accent60:#6e4896;--wash60:#f3ecfd}
+.layout60{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(335px,1fr);gap:22px;align-items:start}
+.layout60 .panel{min-width:0}
+.layout60 h2{margin:0;font-size:21px}
+.editor60>.between,.preview60>.between{margin-bottom:20px;flex-wrap:wrap;gap:8px}
+.total60,.week60{font-size:14px;display:inline-flex;align-items:center;gap:6px;font-weight:700;color:var(--gr)}
+.total60 .ico{width:17px;height:17px}
+.week60{background:var(--mint);padding:5px 10px;border-radius:10px}
+.presets60{display:flex;align-items:center;gap:7px;flex-wrap:wrap;margin:0 0 22px}
+.presets60 button{min-height:39px;padding:9px 13px;font-size:14px}
+.edit60,.heading60{display:grid;grid-template-columns:minmax(83px,1fr) minmax(92px,1fr) minmax(130px,1.45fr) minmax(60px,.68fr);align-items:center;gap:12px}
+.heading60,.edit60 label>span{font-size:14px;color:var(--sub);font-weight:600}
+.heading60{padding-bottom:8px}
+.edit60{padding:15px 0;border-top:1px solid var(--line)}
+.edit60 label>span{display:none}
+.edit60 label{display:block;margin:0;min-width:0}
+.edit60 .selectbox{margin:0;min-width:0}
+.edit60 .selectbox select,.edit60 input[type=time]{appearance:none;-webkit-appearance:none;margin:0;width:100%;min-width:0;min-height:46px;padding:9px 8px;border:1px solid #ccd9d0;color:var(--ink);background:#fff;border-radius:12px;font:inherit;font-size:16px;letter-spacing:-.4px}
+.edit60 input[type=time]{font-variant-numeric:tabular-nums}
+.edit60 .selectbox select{cursor:pointer;padding-right:24px}
+.edit60 input[type=time]::-webkit-date-and-time-value{text-align:left}
+.edit60 .selectbox>.ico{right:8px;width:16px;pointer-events:none}
+.edit60 .selectbox select:disabled{background:#f5f7f4;color:#536059;cursor:default}
+.edit60 select:focus,.edit60 input:focus{outline:3px solid #bfe1d1;outline-offset:1px;border-color:var(--gr)}
+.name60{display:inline-flex;align-items:center;gap:9px;font-size:16px;white-space:nowrap}
+.name60 .ico{width:32px;height:32px;padding:7px;border-radius:10px;color:var(--accent60);background:var(--wash60)}
+.hint60,.layout60 .hint60{font-size:14px;color:#596c65;line-height:1.65;margin:10px 0}
+.notice60{background:#fff1ee;color:#9e3528;border-radius:12px;padding:12px 16px;font-size:15px;line-height:1.6;margin:16px 0}
+.notice60[hidden]{display:none}
+.editor60>.row{gap:10px;margin:20px 0 0}
+.editor60>.row .primary{padding-inline:20px}
+.calendar60{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:5px;margin:21px 0 14px;text-align:center}
+.calendar60>div{display:grid;place-content:center;min-height:64px;color:#68796e;border-radius:13px;background:#f6f7f4;font-size:15px}
+.calendar60>div.has60{background:#e8f5ee;color:#15573e}
+.calendar60>div>div{display:flex;justify-content:center;align-items:center;gap:3px;min-height:15px;margin-top:4px;line-height:1}
+.calendar60 i{width:6px;height:6px;border-radius:50%;background:var(--accent60)}
+.event60,.lineItem60{width:100%;display:flex;align-items:center;text-align:left;gap:12px;border-top:1px solid var(--line);padding:13px 2px;min-height:57px;font-size:15px;line-height:1.45;color:var(--ink)}
+.event60:first-child{border:0}
+.event60 .weekday60{font-size:16px;color:#53645b;min-width:19px;font-weight:700}
+.badge60{display:inline-flex;align-items:center;color:var(--accent60);background:var(--wash60);gap:6px;padding:5px 11px;border-radius:9px;white-space:nowrap;font-weight:700}
+.badge60 .ico{width:16px;height:16px}
+.at60{margin-left:auto;text-align:right;font-weight:600;font-variant-numeric:tabular-nums}
+.tip60{margin:14px 0;background:#eff7f1;border-radius:14px;padding:16px;color:#235c47;display:flex;align-items:flex-start;gap:10px}
+.tip60 .ico{width:19px;height:19px;flex:none;margin-top:2px}
+.preview60 .tip60 p{margin:0;font-size:15px;color:inherit;line-height:1.6}
+.quickStart>div>.mini60{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;font-size:14px;font-variant-numeric:tabular-nums}
+.mini60>span{white-space:nowrap}
+.mini60 b{color:#305849;margin-right:3px}
+.pair60{margin-top:14px;padding:7px 21px;background:white;border:1px solid var(--line);border-radius:var(--round);box-shadow:var(--shadow)}
+.pair60>.between{margin:4px 0 9px;gap:5px}
+.pairTitle60{display:flex;align-items:center;gap:12px;font-size:15px}
+.pairTitle60 .badge{margin:0;font-size:13px}
+.pairTitle60 .sess{margin:0}
+.lineItem60{justify-content:space-between;gap:10px;font-weight:600}
+.lineItem60>.name60{width:32%}
+.stamp60{font-size:15px;font-weight:600;line-height:1.4;font-variant-numeric:tabular-nums;min-width:105px}
+.stamp60 small{display:block;margin-top:3px;color:var(--sub);font-size:13px;font-weight:500}
+.go60{display:inline-flex;align-items:center;justify-content:flex-end;gap:4px;font-size:14px;color:var(--gr);white-space:nowrap}
+.go60 .ico{height:16px;width:16px}
+.lineItem60 .go60{min-width:76px}
+button.event60:hover,button.lineItem60:hover{background:#f5faf6}
+.section>.note{align-self:start}
+.switch60{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:12px 0 10px}
+.piece60{border:1.5px solid #dce5de;background:#fff;padding:14px 20px;justify-content:space-between;align-items:center;border-radius:16px;gap:6px;font-size:17px;min-height:60px}
+.piece60 span{display:inline-flex;align-items:center;gap:8px}
+.piece60 small{font-size:14px;color:#52675c;font-weight:500;white-space:nowrap}
+.piece60 b{font:700 17px var(--eng);font-variant-numeric:tabular-nums}
+.piece60.chosen60{background:var(--mint);border-color:var(--gr);color:var(--deep);box-shadow:inset 0 0 0 .5px var(--gr)}
+.piece60.chosen60 small{color:var(--deep)}
+.lesson30 .steps.steps60{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.steps60 button{min-height:44px;padding:10px 6px}
+.guide60{display:flex;align-items:center;justify-content:space-between;margin:22px 0 4px;color:var(--deep);font-size:18px}
+.guide60 small{font-size:15px;color:var(--sub);font-weight:500}
+.end30 .durations60{grid-template-columns:1fr 1fr}
+.halfDone60 .mark30{display:grid;place-items:center;margin:0 auto 16px}
+.halfDone60 .row{justify-content:center}
+.next60{width:100%;max-width:430px;padding:17px 21px;background:#eaf6ee;color:var(--deep);border-radius:16px;margin:18px auto;display:flex;gap:10px;align-items:center;justify-content:space-between;font-size:16px}
+.halfDone60 .tiny{margin-top:16px;font-size:14px}
+@media(max-width:990px){
+ .layout60{grid-template-columns:1fr}
+ .edit60,.heading60{grid-template-columns:1fr 1fr 1.4fr .7fr}
+ .mini60{flex-basis:100%}
+}
+@media(max-width:640px){
+ .layout60{gap:15px}
+ .layout60 .panel{padding:20px}
+ .layout60 h2{font-size:19px}
+ .editor60>.between{margin-bottom:13px}
+ .heading60{display:none}
+ .presets60{margin-bottom:14px}
+ .presets60 button{padding:8px 10px;min-height:37px;font-size:13px}
+ .presets60 .ico{display:none}
+ .edit60{grid-template-columns:minmax(82px,1fr) minmax(116px,1.55fr) minmax(49px,.67fr);padding:13px 0;gap:8px}
+ .edit60 .name60{grid-column:1/-1}
+ .edit60 label>span{display:block;margin:0 0 4px 2px;font-size:13px}
+ .name60{gap:7px;font-size:16px}
+ .name60 .ico{width:29px;height:29px;padding:5px}
+ .edit60 .selectbox select,.edit60 input[type=time]{padding-left:6px;padding-right:5px;font-size:16px}
+ .edit60 .selectbox select{padding-right:19px}
+ .edit60 .selectbox>.ico{right:4px;width:15px}
+ .quickStart>div>.mini60{display:grid;grid-template-columns:auto auto;gap:5px 11px;font-size:14px;margin:4px 0 6px}
+ .pair60{padding:5px 14px}
+ .pairTitle60{gap:7px;font-size:14px}
+ .lineItem60,.event60{gap:7px}
+ .lineItem60>.name60{width:auto;min-width:86px}
+ .lineItem60 .go60{min-width:61px}
+ .go60{font-size:13px;gap:1px}
+ .stamp60{font-size:14px;min-width:0}
+ .event60{font-size:14px}
+ .event60 .badge60{padding:5px 7px;gap:4px}
+ .event60 .weekday60{font-size:14px;min-width:15px}
+ button.event60 .badge60 .ico{display:none}
+ .switch60,.lesson30 .steps.steps60{gap:8px}
+ .piece60{flex-direction:column;justify-content:center;gap:4px;padding:9px 5px;font-size:16px;border-radius:13px}
+ .piece60 .ico{width:17px;height:17px}
+ .piece60 small,.go60{font-size:13px}
+ .piece60 b{font-size:15px}
+ .next60{font-size:15px;padding:15px}
+}
+@media(max-width:369px){
+ .layout60 .panel{padding:13px}
+ .edit60{grid-template-columns:minmax(73px,1fr) minmax(107px,1.5fr) 44px;gap:6px}
+ .edit60 .selectbox select{letter-spacing:-1px;padding:8px 3px;font-size:15px}
+ .edit60 input[type=time]{font-size:14px}
+ .go60 .ico,.lineItem60 .name60 .ico,.badge60 .ico{display:none}
+ .lineItem60>.name60{min-width:44px;font-size:15px}
+ .lineItem60 .go60{min-width:45px}
+ .pairTitle60 .badge .ico{display:none}
+ .event60{font-size:13px;gap:5px}
+}
+
+.more30{margin-top:30px;padding-top:24px;border-top:2px solid #e3ece6}.wordEx30{margin-top:14px;padding:4px 16px 8px;border:1px solid #e1eae4;border-radius:16px}.wordEx30 h3{margin:12px 0 0}.wordEx30 .englishRow:last-of-type{border-bottom:0}.count30 span{white-space:nowrap}.count30 div{flex:1;min-width:0;justify-content:flex-end;gap:3px}.count30 i{flex:0 1 15px;min-width:2px}.cue30[lang=en]{white-space:pre-line}.psg30{background:#fff9e9;border-radius:16px;padding:12px 18px;margin-bottom:18px}.psg30 p{font-size:18px;line-height:1.8;margin-top:8px}</style></head><body>
 <header><div class="wrap top" id="top"></div></header>
 <button type="button" id="syncBadge" hidden data-do="account"></button>
 <main class="wrap" tabindex="-1" id="page"></main>
@@ -396,17 +557,78 @@ function finishMark(){
 }
 
 const subjects=['보카','리스닝','문법','리딩'], categories=['보카','리스닝','리딩','문법'],days='월화수목금토일'.split('');
-const baseline=()=>({order:[0,1,2,3],day:[1,4],time:['19:00','19:00']});
+const baseline=()=>({order:[0,1,2,3],day:[1,1,4,4],time:['19:00','19:30','19:00','19:30']});
+const isOrder=p=>Array.isArray(p?.order)&&p.order.length===4&&[0,1,2,3].every(x=>p.order.includes(x));
+const okClock=v=>typeof v==='string'&&/^([01]\d|2[0-3]):[0-5]\d$/.test(v);
+function validPlan(p){
+ return isOrder(p)&&Array.isArray(p.day)&&Array.isArray(p.time)&&[2,4].includes(p.day.length)&&p.day.length===p.time.length&&p.day.every(d=>Number.isInteger(d)&&d>=0&&d<7)&&p.time.every(okClock)&&(p.day.length===4||p.day[0]<p.day[1])
+}
+const timeValue=t=>Number(t.slice(0,2))*60+Number(t.slice(3));
+const asClock=m=>[Math.floor(m/60)%24,m%60].map(n=>String(n).padStart(2,'0')).join(':');
+const asPosition=(p,i)=>1440*p.day[i]+timeValue(p.time[i]);
+const tailTime=(p,i)=>asClock(timeValue(p.time[i])+30);
+const when=(p,i)=>days[p.day[i]]+'요일 '+p.time[i];
+const timeRange=(p,i)=>p.time[i]+'–'+(timeValue(p.time[i])>=1410?'다음 날 ':'')+tailTime(p,i);
+function expandPlan(p){
+ if(!validPlan(p))return baseline();
+ const a={order:p.order.slice(),day:[],time:[]};
+ for(let i=0;i<4;i++){
+  const legacy=p.day.length===2,from=legacy?i>>1:i;
+  const point=asPosition(p,from)+(legacy?30*(i%2):0);
+  a.day.push(Math.floor(point/1440)%7);a.time.push(asClock(point))
+ }
+ return a
+}
+// Use the original two-time representation only when the four slots round-trip exactly.
+function sharedPlan(p){
+ const four=expandPlan(p);
+ const old={order:four.order,day:[four.day[0],four.day[2]],time:[four.time[0],four.time[2]]};
+ return validPlan(old)&&JSON.stringify(expandPlan(old))===JSON.stringify(four)?old:four
+}
+function byOrder(p,order){
+ const a=expandPlan(p),ids=order.map(sub=>a.order.indexOf(sub));
+ return {order:[...order],day:ids.map(i=>a.day[i]),time:ids.map(i=>a.time[i])}
+}
+const chronological=p=>[0,1,2,3].sort((i,j)=>asPosition(p,i)-asPosition(p,j));
+function planConflict(p){
+ if(!validPlan(p))return '네 과목의 요일과 시작 시간을 모두 정해 주세요.';
+ const seq=chronological(p);
+ for(let i=0;i<4;i++){
+  const a=seq[i],b=seq[(i+1)%4];
+  if(asPosition(p,b)+(i===3?10080:0)-asPosition(p,a)<30)
+   return subjects[p.order[a]]+ ' · '+subjects[p.order[b]]+' 수업이 겹쳐요. 시작 시간을 30분 이상 띄워 주세요.'
+ }
+ return ''
+}
+function livePlan(){
+ if(staff())return expandPlan(roomDoc.plan);
+ if(student()&&link){
+  const p=expandPlan(link.plan),mine=S.myTime;
+  if(!mine)return p;
+  const times=expandPlan({...mine,order:isOrder(mine)?mine.order:p.order});
+  return byOrder(times,p.order)
+ }
+ return expandPlan(S.plan)
+}
+function weekPlan(w){
+ const p=livePlan();
+ return S.locks[w]?byOrder(p,S.locks[w].order):p
+}
+function miniPlan(p){
+ const a=expandPlan(p);
+ return `<span class="mini60">${chronological(a).map(i=>`<span><b>${subjects[a.order[i]]}</b> ${days[a.day[i]]} ${a.time[i]}</span>`).join('')}</span>`
+}
 const labels52=['파닉스 기초','소리와 생활 표현','일상에서 대화하기','상황별 실전 회화','일상 확장','경험과 계획','근거와 비교','의견과 협상'];
 const bounds=[0,5,10,15,20,28,36,44,52],which=w=>bounds.findIndex(a=>a>w)-1;
 const clone=a=>JSON.parse(JSON.stringify(a)),pick=(a,fallback)=>Number.isInteger(a)&&a>=0&&a<52?a:fallback;
-const validPlan=p=>p&&Array.isArray(p.order)&&p.order.length===4&&[0,1,2,3].every(i=>p.order.includes(i))&&Array.isArray(p.day)&&p.day.length===2&&p.day.every(n=>Number.isInteger(n)&&n>=0&&n<=6)&&p.day[0]<p.day[1]&&Array.isArray(p.time)&&p.time.length===2&&p.time.every(v=>typeof v==='string'&&/^([01]\d|2[0-3]):[0-5]\d$/.test(v));
-const state=()=>({week:0,entry:0,sessions:{},locks:{},pins:{},mistakes:{},speed:.9,voice:'',plan:baseline(),assessment:null,attempt:[],localTip:'',localTask:null,weekly:{},reviewGrants:{},myTime:null});
+
+const state=()=>({week:0,entry:0,sessions:{},locks:{},pins:{},mistakes:{},speed:.9,voice:'',plan:baseline(),assessment:null,attempt:[],localTip:'',localTask:null,weekly:{},reviewGrants:{},myTime:null,pendingHalf:null});
 function restore(obj){
  let next=state();
  if(!obj||typeof obj!=='object')return next;
  next.week=pick(obj.week,0);next.entry=pick(obj.entry,0);
- if(validPlan(obj.plan))next.plan=clone(obj.plan);
+ if(validPlan(obj.plan))next.plan=expandPlan(obj.plan);
+ if([0,1,2,3].includes(obj.pendingHalf))next.pendingHalf=obj.pendingHalf;
  if([.75,.9,1,1.1].includes(obj.speed))next.speed=obj.speed;
  if(typeof obj.voice==='string')next.voice=obj.voice;
  next.localTip=typeof obj.localTip==='string'?obj.localTip.slice(0,600):'';
@@ -414,7 +636,7 @@ function restore(obj){
  for(let i=0;i<104;i++){
    let o=obj.sessions?.[i];if(!o||typeof o!=='object')continue;
    const w=Math.floor(i/2);
-   next.locks[w]=validPlan(obj.locks?.[w])?obj.locks[w]:baseline();
+   next.locks[w]=validPlan(obj.locks?.[w])?expandPlan(obj.locks[w]):expandPlan(next.plan);
    let a=init();
    a.step=Number.isInteger(o.step)&&o.step>=0&&o.step<=3?o.step:0;
    a.max=Math.max(a.step,[0,1,2,3].includes(o.max)?o.max:0);
@@ -422,14 +644,15 @@ function restore(obj){
    a.card=[0,1,2,3,4,5,6].includes(o.card)?o.card:0;
    for(let k of ['ear','word','read'])if(Array.isArray(o.ans?.[k]))a.ans[k]=o.ans[k].filter(v=>[1,2,3].includes(v)).slice(0,k==='read'?2:3);
    a.checks=Array.isArray(o.checks)?o.checks.slice(0,3).map(Boolean):[];a.puzzles=Array.isArray(o.puzzles)?o.puzzles.filter(Boolean).slice(0,2).map(Boolean):[];
-   a.done=o.done===true;a.errors=Math.max(0,Number(o.errors)||0);next.sessions[i]=a;
+   a.pace=restorePace(o.pace);
+   a.done=o.done===true;loadHalves(a,o,i,next.locks[w]);if(!a.done&&BASE_DECK[w]&&!(o.deck===3||w===0&&o.deck===2))for(const h of [0,1])a.pace.tries[1+h]=a.pace.tries[1+h].slice(0,BASE_DECK[w][next.locks[w].order[(i%2)*2+h]]);a.errors=Math.max(0,Number(o.errors)||0);next.sessions[i]=a;
  }
  for(let k of Object.keys(obj.pins||{}))if(/^([0-9]|[1-4]\d|5[01])-[0-6]$/.test(k))next.pins[k]=true;
  for(let k of Object.keys(obj.mistakes||{}))if(/^([0-9]|[1-4]\d|5[01])-((word|ear)-[012]|read-[01])$/.test(k))next.mistakes[k]=true;
  const clean=a=>Array.isArray(a)&&a.length<=16&&a.every(x=>[0,1,2,3,4].includes(x))?a.slice():[];
  for(let w=1;w<=51;w++){const a=obj.weekly?.[w];if(Array.isArray(a)&&a.length<=4&&a.every(n=>[0,1,2,3].includes(n)))next.weekly[w]=a.slice()}
  for(let w=1;w<=51;w++){let val=obj.reviewGrants?.[w];if(typeof val==='string'&&/^[0-9A-F]{24}$/.test(val))next.reviewGrants[w]=val}
- if(obj.myTime&&validPlan({...obj.myTime,order:[0,1,2,3]}))next.myTime={day:obj.myTime.day,time:obj.myTime.time};
+ if(obj.myTime&&validPlan({...obj.myTime,order:[0,1,2,3]}))next.myTime={day:obj.myTime.day,time:obj.myTime.time,...(isOrder(obj.myTime)?{order:obj.myTime.order}:{})};
  next.attempt=clean(obj.attempt).slice(0,15);
  if(clean(obj.assessment?.answers).length===16)next.assessment=assess(obj.assessment.answers);
  next.legacy=!!(obj.legacy||(!('entry'in obj)&&Object.keys(next.sessions).length));return next;
@@ -437,7 +660,7 @@ function restore(obj){
 let S, saved=true,view='home',lesson=0,tab=0,guideTab=0,abcIdx=0,practice='',temp={},timer;
 let draft=null,draftFor='',catalog=-1,profile=null,link=null,roster=[],selected='',report=null,cloud=null,mode='offline',offlineError='',remoteBusy=false,pendingUpdate=null;
 const db=()=>DB[S.week],key=()=>S.week*2+lesson;
-const init=()=>({step:0,seen:[],ans:{},puzzles:[],done:false,card:0,checks:[],errors:0});
+const init=()=>({step:0,halves:[false,false],cursors:[0,2],grandfather:0,pace:blankPace(),seen:[],ans:{},puzzles:[],done:false,card:0,checks:[],errors:0,deck:3});
 const current=()=>temp.replay||S.sessions[key()];
 const done=n=>!!S.sessions[n]?.done,nDone=(obj=S)=>Object.values(obj.sessions).filter(x=>x.done).length;
 const first=w=>!done(w*2)?0:!done(w*2+1)?1:0;
@@ -446,17 +669,18 @@ const teacher=()=>profile?.role==='teacher';
 const student=()=>profile?.role==='student';
 const selectedLink=()=>teacher()?roster.find(r=>r.id===selected):link;
 const planFrom=r=>validPlan(r?.plan)?r.plan:null;
-const livePlan=()=>staff()?roomDoc.plan:student()&&link?{...link.plan,...(S.myTime||{})}:S.plan;
-const weekPlan=w=>S.locks[w]?{...S.locks[w],day:livePlan().day,time:livePlan().time}:livePlan();
+
+
 const schedule=(w,i)=>weekPlan(w).order.slice(i*2,i*2+2);
 const lineName=(w,i)=>schedule(w,i).map(j=>subjects[j]).join(' · ');
-const when=(p,i)=>days[p.day[i]]+'요일 '+p.time[i];
+
 const stepNames=(w,i)=>[i?(schedule(w,0).includes(0)?'단어 복습':'단어 예습'):w<8?'파닉스':'소리 연습',...schedule(w,i).map(n=>subjects[n]),i?'실전 대화':'짝 대화'];
 const fresh=()=>!S.assessment&&!S.legacy;
 const teacherName=()=>escapeText(link?.mentor||'선생님'), learnerName=()=>escapeText(student()?profile.name:'학생');
 const mineKey=()=>teacher()?'step52.teacher.'+profile.uid:KEY;
 function readGuest(){try{return restore(JSON.parse((demoMode?sessionStorage:localStorage).getItem(mineKey())||'{}'))}catch{saved=false;return state()}}
 function save(){
+ if(running30){paceCount();running30.unsaved=0}
  if(student()){queueRecord();return}
  try{(demoMode?sessionStorage:localStorage).setItem(mineKey(),JSON.stringify(S));saved=true}catch{saved=false}
 }
@@ -537,7 +761,7 @@ function phonics(d){
 function cards(d,s){
  let i=s.card,p=d.words[i],complete=s.seen.length===6;
  let rail=`<div class="between"><div class="rail">${d.words.map((x,k)=>btn(s.seen.includes(k)?icon('check'):k+1,'card:'+k,(s.seen.includes(k)?'finished ':'')+(i===k?'current':''),'','aria-label="'+(k+1)+'번 카드"')).join('')}</div><b class="tiny">${s.seen.length} / 6 확인</b></div>`;
- return `<div class="eyebrow">보카 · 10분</div><h2>뜻을 먼저 떠올려 보세요</h2>${rail}${p?`<div class="cardface center"><div class="between"><span class="tiny">단어 카드 ${i+1} / 6</span>${bookmark(S.week,i)}</div><h2 lang="en">${p[0]}</h2>${player(p[0],'outline small')}<div class="meaning">${temp.flip?`<strong>${p[1]}</strong>`:btn('뜻 확인하기','flip','outline','eye')}</div>${temp.flip?`<div class="row" style="justify-content:center">${btn('다시 볼래요','rate:0','outline small','bookmark')}${btn('기억했어요','rate:1','primary small','check')}</div>`:''}</div>`:`<div class="callout">여섯 장을 다 확인했어요. 다시 듣고 싶은 단어를 눌러 보세요.</div>${d.words.map(p=>sentence(p)).join('')}`}<p class="tiny">${complete?'다음 단계로 넘어갈 수 있어요.':'‘다시 볼래요’를 누른 단어는 복습 노트에 저장돼요.'}</p>`
+ return `<div class="eyebrow">보카 · 25분</div><h2>뜻을 먼저 떠올려 보세요</h2>${rail}${p?`<div class="cardface center"><div class="between"><span class="tiny">단어 카드 ${i+1} / 6</span>${bookmark(S.week,i)}</div><h2 lang="en">${p[0]}</h2>${player(p[0],'outline small')}<div class="meaning">${temp.flip?`<strong>${p[1]}</strong>`:btn('뜻 확인하기','flip','outline','eye')}</div>${temp.flip?`<div class="row" style="justify-content:center">${btn('다시 볼래요','rate:0','outline small','bookmark')}${btn('기억했어요','rate:1','primary small','check')}</div>`:''}</div>`:`<div class="callout">여섯 장을 다 확인했어요. 다시 듣고 싶은 단어를 눌러 보세요.</div>${d.words.map(p=>sentence(p)).join('')}`}<p class="tiny">${complete?'다음 단계로 넘어갈 수 있어요.':'‘다시 볼래요’를 누른 단어는 복습 노트에 저장돼요.'}</p>`
 }
 function grammar(d,s){
  let k=s.puzzles.length,ex=d.ex[k];
@@ -547,10 +771,10 @@ function grammar(d,s){
    let order=words.map((_,i)=>i).reverse();if(order.length>2)order.unshift(order.splice(Math.floor(order.length/2),1)[0]);
    box=`<div class="puzzle"><div class="eyebrow">문장 조립 ${k+1} / 2</div><h3>${ex[1]}</h3><p class="tiny">단어를 순서대로 누르세요. 문장 안의 단어를 누르면 다시 뺄 수 있어요.</p><div class="slot">${used.map((j,n)=>btn(words[j],'remove:'+n,'wordtile en')).join('')||'<span class="tiny">이곳에 문장을 완성해 보세요.</span>'}</div><div class="pool">${order.filter(j=>!used.includes(j)).map(j=>btn(words[j],'add:'+j,'wordtile en')).join('')}</div><div class="row">${btn('정답 확인','test','primary small','check',used.length===words.length?'':'disabled')}${btn('다시 놓기','clear','outline small','refresh')}</div>${temp.error?`<div class="feedback bad" role="status">첫 단어는 <b lang="en">${words[0]}</b>예요. 위의 예문과 비교하고 다시 놓아 보세요.</div>`:''}</div>`
  }else box='<div class="callout" role="status">두 문장을 모두 완성했어요. 소리 내어 한번 더 말해 보세요.</div>';
- return `<div class="eyebrow">문법 · 10분</div><h2>${d.rule[0]}</h2><p class="lead">${d.rule[1]}</p><div class="callout">${d.rule[2]}</div><div class="examples">${d.ex.map(p=>sentence(p)).join('')}</div>${box}`
+ return `<div class="eyebrow">문법 · 25분</div><h2>${d.rule[0]}</h2><p class="lead">${d.rule[1]}</p><div class="callout">${d.rule[2]}</div><div class="examples">${d.ex.map(p=>sentence(p)).join('')}</div>${box}`
 }
 function reading(d){
- return `<div class="eyebrow">리딩 · 10분</div><h2>한 문장씩 읽어 보세요</h2><div class="reading">${d.read.map(p=>sentence(p,temp.translate===true)).join('')}</div><div class="row" style="margin-top:16px">${play(d.read.map(p=>p[0]).join(' '),false,'tint small','전체 듣기')}${btn(temp.translate?'해석 가리기':'해석 보기','translate','outline small','eye')}</div>`
+ return `<div class="eyebrow">리딩 · 25분</div><h2>한 문장씩 읽어 보세요</h2><div class="reading">${d.read.map(p=>sentence(p,temp.translate===true)).join('')}</div><div class="row" style="margin-top:16px">${play(d.read.map(p=>p[0]).join(' '),false,'tint small','전체 듣기')}${btn(temp.translate?'해석 가리기':'해석 보기','translate','outline small','eye')}</div>`
 }
 
 function questions(w,type){
@@ -574,7 +798,7 @@ function quiz(id,answer,reviewing=false){
 }
 function quizStep(type,s){
  let items=questions(S.week,type),idx=s.ans[type]||[],pos=idx.length;
- let title=type==='ear'?'<div class="eyebrow">리스닝 · 10분</div><h2>귀 기울여 들어 보세요</h2>':type==='word'?'<div class="eyebrow">'+stepNames(S.week,lesson)[0]+' · 5분</div><h2>단어의 뜻을 골라 보세요</h2>':'';
+ let title=type==='ear'?'<div class="eyebrow">리스닝 · 25분</div><h2>귀 기울여 들어 보세요</h2>':type==='word'?'<div class="eyebrow">'+stepNames(S.week,lesson)[0]+' · 5분</div><h2>단어의 뜻을 골라 보세요</h2>':'';
  if(pos===items.length)return title+`<div class="callout">${idx.filter(x=>x===1).length} / ${pos} 정답　${idx.every(x=>x===1)?'모두 맞혔어요!':'헷갈린 문제는 복습 노트에서 다시 풀어 보세요.'}</div>`+items.map((q,i)=>`<div class="englishRow">${icon(idx[i]===1?'done':'refresh')}<div class="grow"><strong>${q[0]}</strong><p>${q[1]}</p></div>${type!=='read'?hear(q[0]):''}</div>`).join('');
  let id=[S.week,type,pos].join('-');
  return title+quiz(id,temp.answer)+`<div class="row" style="margin-top:15px">${temp.answer?btn(pos+1===items.length?'결과 보기':'다음 문제','nextQ:'+type,'primary'):''}</div>`
@@ -609,12 +833,12 @@ let loginRole='student',requestedRole='',demoMode=false,realCloud=null,readyUser
 const roleSelect=(v,long=true)=>`<div class="roles" role="group" aria-label="역할 선택">${['student','teacher'].map((r,i)=>btn(roleLabel(r)+(long?'으로 로그인':''),(long?'loginRole:':'editRole:')+i,v===r?'chosen':'','',`aria-pressed="${r===v}"`)).join('')}</div>`;
 const blankHint=(title,txt,act)=>`<section class="panel planCard emptyClass"><h2>${title}</h2><p>${txt}</p><div class="row">${act||''}</div></section>`;
 function welcome(){
- return `<div class="welcome"><section class="coverArt"><div class="introTxt"><div class="heroMeta"><span class="tag">52주 영어 교실</span>주 2회 <span class="dot"></span> 한 번에 30분</div><h1>오늘도 한 걸음,<br><span>영어로 말해요.</span></h1><p>첫 소리부터 일상 대화까지 함께 배워요.</p></div>${paperCard('phrase')}</section>
+ return `<div class="welcome"><section class="coverArt"><div class="introTxt"><div class="heroMeta"><span class="tag">52주 영어 교실</span>주 2회 <span class="dot"></span> 회당 60분 · 과목별 30분</div><h1>오늘도 한 걸음,<br><span>영어로 말해요.</span></h1><p>첫 소리부터 일상 대화까지 함께 배워요.</p></div>${paperCard('phrase')}</section>
  <section class="loginCard"><div class="chooseRole">${roleSelect(loginRole)}</div><div class="loginIntro"><h2>${loginRole==='student'?'오늘의 수업을 시작해요':'우리 반 수업을 준비해요'}</h2><p>${loginRole==='student'?'수업과 숙제를 한곳에서 확인하세요.':'학생별 진도와 복습 결과를 확인하세요.'}</p></div>
  ${awaitingMail?`<div class="mailWait"><h3>이메일 인증 대기 중</h3><p>메일에서 링크를 누른 뒤 여기서 확인해 주세요.</p>${btn('인증 메일 확인 · 재전송','waitMail','primary','email')}${btn('로그아웃','logout','outline')}</div>`:`<div class="mailActions">${btn('이메일로 로그인','email','primary','email')}${btn('이메일 회원가입','signup','outline','user')}</div>
  <p class="formMsg loginErr" id="frontMsg" role="status">${mode==='problem'?'로그인 연결을 확인해 주세요.':''}</p>
  <div class="loginLinks">${btn('비밀번호 찾기','forgot','asideBtn')}${btn('기기에서 체험하기','demo','asideBtn')}</div>`}
- </section></div><div class="quickStart"><div>${icon('cal')}<strong>한 주 스케줄</strong> <span>${when(S.plan,0)}　·　${when(S.plan,1)}</span></div>${btn('스케줄 짜기','planner','tint small')}${btn('로그인 없이 수업 보기','home','outline small')}</div>`
+ </section></div><div class="quickStart"><div>${icon('cal')}<strong>한 주 스케줄</strong> ${miniPlan(S.plan)}</div>${btn('스케줄 짜기','planner','tint small')}${btn('로그인 없이 수업 보기','home','outline small')}</div>`
 }
 function topbar(){
  const entry=view==='welcome'&&!profile;
@@ -633,7 +857,7 @@ function accountLine(){
 }
 function dashboardStrip(){
  const p=weekPlan(S.week);
- return `<div class="quickStart compact"><div>${icon('cal')}<strong>한 주 스케줄</strong> <span>${when(p,0)}　·　${when(p,1)}</span></div>${btn('스케줄 짜기','planner','tint small')}${!teacher()&&S.week?btn(S.week+'주차 복습 '+(S.weekly[S.week]?.length===4?'결과':'테스트'),'weekReview:'+S.week,'outline small','task'):''}</div>`
+ return `<div class="quickStart compact"><div>${icon('cal')}<strong>한 주 스케줄</strong> ${miniPlan(p)}</div>${btn('스케줄 짜기','planner','tint small')}${!teacher()&&S.week?btn(S.week+'주차 복습 '+(S.weekly[S.week]?.length===4?'결과':'테스트'),'weekReview:'+S.week,'outline small','task'):''}</div>`
 }
 
 
@@ -700,11 +924,11 @@ function weeklyBank(w){
   ['빈칸을 채워 예문을 완성하세요.',a,...distract.split(','),example[0]+'　'+d.rule[1],blank+'　('+example[1]+')']
  ];
 }
-function openWeekly(w,n){
+function openWeekly(w,n,h=null){
  if(!Number.isInteger(w)||w<1||w>51)return;
  S.weekly[w]??=[];
  go(S.weekly[w].length===4?'weekScore':'weekly');
- temp={w,returnTo:n??w*2};render(true)
+ temp={w,returnTo:n??w*2,returnHalf:h};render(true)
 }
 function weekly(){
  const w=temp.w;if(!w)return '';
@@ -718,7 +942,7 @@ function weekly(){
 }
 function wAction(a,n){
  if(a==='weekReview'){openWeekly(n);return true}
- if(a==='continueLesson'){beginSession(temp.returnTo);return true}
+ if(a==='continueLesson'){beginSession(temp.returnTo,temp.returnHalf);return true}
  if(view!=='weekly')return false;
  const {w}=temp,arr=S.weekly[w];
  if(a==='wpick'){
@@ -754,53 +978,734 @@ function progress(){
  return `<section class="prog"><div class="progMain"><h3>${icon('flag')}${S.entry?S.entry+1+'주차부터 진도':'전체 학습 진도'}</h3><span class="tiny"><strong>${n}</strong> / ${m}회 완료　<strong>${pct}%</strong></span></div><div class="bar" role="progressbar" aria-valuenow="${n}" aria-valuemin="0" aria-valuemax="${m}" aria-label="학습 진도"><span style="width:${pct}%"></span></div></section>`;
 }
 const nextDue=(from=S.entry*2)=>Array.from({length:104},(_,i)=>i).find(n=>n>=from&&!done(n))??-1;
-const descriptions=(w,i)=>schedule(w,i).map(s=>[DB[w].words[0][0]+' 외 5개',DB[w].sound[0],DB[w].rule[0],'지문과 질문 2개'][s]).join(' · ');
+const descriptions=(w,i)=>schedule(w,i).map(s=>[DB[w].words[0][0]+' 외 '+((EXTRA[w]?.count.words||6)-1)+'개',DB[w].sound[0],DB[w].rule[0],EXTRA[w]?'지문 '+EXTRA[w].count.read+'편과 질문 '+EXTRA[w].count.qs+'개':'지문과 질문 2개'][s]).join(' · ');
 function home(){
  const w=S.week,d=db(),n=w*2+first(w),all=done(n),next=nextDue(n+1)===-1?nextDue():nextDue(n+1),action=all?(next<0?'course':'week:'+Math.floor(next/2)):'start:'+n;
  const newUser=fresh()&&!teacher(),resume=S.attempt.length>0&&!teacher();
  const title=resume?'진단 이어하기':newUser?'1회차 시작하기':all?(next<0?'완료한 과정 보기':(Math.floor(next/2)+1)+'주차로 이동'):first(w)+1+'회차 '+(stat(n)?'이어하기':'시작하기');
  let start=btn(title,resume?'diagnostic':newUser?'start:0':action,'primary','play'),p=weekPlan(w);
  const msg=link?.feedback||(!profile?S.localTip:''),task=link?.assign??(!profile?S.localTask:null);
- return `<section class="hero"><div class="heroCopy"><div class="heroMeta"><span class="tag">${newUser?'첫 수업':(w+1)+'주차'}</span>${newUser?'52주 영어 과정':labels52[which(w)]}<span class="dot"></span><span class="meta">${icon('clock')}${newUser?'주 2회':'30분'}</span></div><h1>${d.title}</h1><p>${newUser?'먼저 진단 16문항을 풀고<br>나에게 맞는 주차부터 시작해요.':d.focus}</p><span class="desktopStart">${start}</span></div>${paperCard('word')}<span class="mobileStart">${start}</span></section>
+ return `<section class="hero"><div class="heroCopy"><div class="heroMeta"><span class="tag">${newUser?'첫 수업':(w+1)+'주차'}</span>${newUser?'52주 영어 과정':labels52[which(w)]}<span class="dot"></span><span class="meta">${icon('clock')}${newUser?'주 2회':'60분'}</span></div><h1>${d.title}</h1><p>${newUser?'진단 16문항으로 시작 주차를 정해요.<br>한 회차에 두 과목을 30분씩 공부해요.':d.focus}</p><span class="desktopStart">${start}</span></div>${paperCard('word')}<span class="mobileStart">${start}</span></section>
  ${msg||task!=null?`<section class="callout coachMsg"><div><b>${teacherName()}의 지도 노트</b><p>${escapeText(msg||'이번 수업을 확인해 보세요.')}</p></div>${task!=null?btn((task+1)+'주차 보기','week:'+task,'outline small','book'):''}</section>`:''}
  ${dashboardStrip()}<div class="section"><section><div class="between secHead"><h2>${newUser?'수업 미리보기':'이번 주 수업'}</h2><div class="weekPicker">${btn('','week:'+(w-1),'icon','left','aria-label="이전 주" '+(!w?'disabled':''))}${btn((w+1)+'주차'+icon('down'),'selectWeek','weeks')}${btn('','week:'+(w+1),'icon','right','aria-label="다음 주" '+(w===51?'disabled':''))}</div></div>
- ${[0,1].map(i=>btn(tile(schedule(w,i).includes(1)?0:schedule(w,i).includes(3)?1:i)+`<span class="grow"><span class="ltitle"><span class="sess ${i?'b':''}">${i+1}회차</span>${lineName(w,i)}</span><span class="sub">${when(p,i)}　·　${i?'단어 점검과 실전 대화':w<8?'파닉스와 짝 대화':'듣기 준비와 짝 대화'}</span></span>`+badge(w*2+i),'start:'+(w*2+i),'lesson')).join('')}</section>
+ ${[0,1].map(i=>lessonPair60(w,i)).join('')}</section>
  <section class="note"><div class="between"><h2>${icon('speech')}이번 주 한마디</h2>${bookmark(w,6)}</div><div><div class="phrase ${d.target.length>21?'long':''}" lang="en">${d.target}</div><p>${d.mean}</p></div><div class="row">${play(d.target,false,'paperBtn')}${play(d.target,true,'paperBtn')}</div></section></div>
  <div class="between auxrow">${btn('스케줄 짜기','planner','asideBtn','cal')}${btn('선생님 가이드','guide','asideBtn','guide')}${btn(S.assessment?'진단 결과':'시작 주차 진단',S.assessment?'result':'diagnostic','asideBtn','flag')}</div>${progress()}<p class="saveInfo">${saveLabel()}</p>`
 }
 function course(){
  const b=catalog<0?which(S.week):catalog;
- return `<div class="pageHead"><div><h1>52주 전체 과정</h1><p>파닉스부터 상황별 협상까지, 주 2회 총 104회 수업이에요.</p></div>${btn('알파벳 소리표','abc','outline','book')}</div>${progress()}
+ return `<div class="pageHead"><div><h1>52주 전체 과정</h1><p>파닉스부터 상황별 협상까지, 회당 60분씩 주 2회, 총 104회 수업이에요.</p></div>${btn('알파벳 소리표','abc','outline','book')}</div>${progress()}
  <div class="unitsNav">${labels52.map((t,i)=>btn(`<span>${bounds[i]+1}–${bounds[i+1]}주</span>${t}`,'block:'+i,i===b?'on':'','',`aria-pressed="${b===i}"`)).join('')}</div>
  <div class="between"><h2 class="group">${labels52[b]} <span>${bounds[b]+1}–${bounds[b+1]}주차</span></h2>${btn('주차 찾기','selectWeek','tint small','cal')}</div><div class="course">`+
  DB.slice(bounds[b],bounds[b+1]).map((d,i)=>{let w=bounds[b]+i;return `<section class="panel unit ${w===S.week?'unitHere':''}"><div class="between"><h3><b>${w+1}주차</b>${d.title}</h3>${btn('주차 보기','week:'+w,'tiny')}</div><p class="unitRule">${d.rule[0]}</p>${[0,1].map(j=>btn(`<span class="sess ${j?'b':''}">${j+1}회차</span><span class="grow">${lineName(w,j)}<span class="courseSub">${descriptions(w,j)}</span></span>`+badge(w*2+j),'start:'+(w*2+j),'courseBtn')).join('')}</section>`}).join('')+'</div>'
 }
-function guide(){
- let d=db(),i=guideTab;
- const actions=['카드의 영어 표현을 보고 뜻을 떠올리게 하세요. 헷갈리는 표현은 복습 노트에 넣어 주세요.','처음에는 원래 속도로, 다시 들을 때는 천천히 들어요. 정답의 단서를 말하게 해 주세요.',d.rule[0]+' 표현을 설명한 뒤 두 예문을 직접 조립하게 하세요.','먼저 뜻을 가리고 한 문장씩 번갈아 읽으세요. 답의 근거가 되는 문장을 짚어 주세요.'];
- const guideSteps=[i?'배운 단어 또는 새 단어 세 개의 뜻을 짚어 주세요.':d.sound[1],...schedule(S.week,i).map(n=>actions[n]),i?d.tips[2]:'두 사람이 번갈아 질문하고 대답한 뒤 역할을 바꾸세요.'];
- showModal('선생님 수업 가이드',`<p class="eyebrow">${S.week+1}주차 · ${d.title}</p><div class="tabs">${[0,1].map(n=>btn((n+1)+'회차 '+lineName(S.week,n),'guideTab:'+n,i===n?'sel':'')).join('')}</div>${guideSteps.map((g,k)=>`<div class="time"><b>${[5,10,10,5][k]}분</b><div><strong>${stepNames(S.week,i)[k]}</strong><br>${g}</div></div>`).join('')}<div class="callout"><b>지도할 때</b><p>${d.tips[i]}</p><p>${d.tips[3]}</p></div>${btn('스케줄 짜기 보기','planner','tint','cal')}`)
+const scenes30=[["Hi! What's your name?", "안녕하세요! 이름이 뭐예요?", "저는 유나예요.", "I [am] Yuna.", "is", "are", "유나 대신 내 이름으로 인사하고 상대의 이름도 물어보세요."],
+["Hello, I'm Ben. And you?", "안녕하세요, 저는 벤이에요. 그쪽은요?", "안녕하세요, 저는 지호예요.", "Hi, [I'm] Jiho.", "I's", "I're", "내 이름으로 다시 답하고 ‘만나서 반가워요’도 덧붙여 보세요."],
+["What's in your hand?", "손에 든 게 뭐예요?", "열쇠예요.", "It [is] a key.", "am", "are", "가까운 물건을 하나 집어 들고 이름을 말해 보세요."],
+["What's that on the chair?", "의자 위에 있는 저건 뭐예요?", "가방이에요.", "It's [a] bag.", "an", "are", "가방 대신 책이나 모자라고 답해 보세요."],
+["Who is this in the photo?", "사진 속 이 사람은 누구예요?", "이분은 우리 아빠예요.", "[This] is my dad.", "These", "Those", "사진 속 다른 가족 한 명을 소개해 보세요."],
+["Is that your sister?", "저분은 여동생이에요?", "아니요, 이분은 제 엄마예요.", "No, this [is] my mom.", "am", "are", "엄마의 이름을 한 문장으로 덧붙여 보세요."],
+["Tea or coffee?", "차와 커피 중 어떤 게 좋아요?", "저는 커피를 좋아해요.", "I [like] coffee.", "likes", "liking", "내가 좋아하는 음료를 골라서 다시 답하세요."],
+["What do you like to drink in the morning?", "아침에 무엇을 마시는 걸 좋아하세요?", "저는 차가운 우유를 좋아해요.", "[I] like cold milk.", "Me", "My", "음료나 온도를 바꿔 말하고 상대의 취향도 물어보세요."],
+["I'm packing my bag. What do you need?", "가방을 싸고 있어요. 뭐가 필요해요?", "펜 하나 있어요?", "[Do] you have a pen?", "Does", "Are", "필요한 다른 물건이 있는지 물어보세요."],
+["We're leaving now. Any questions?", "이제 출발해요. 물어볼 게 있나요?", "지도 있어요?", "Do you [have] a map?", "has", "having", "물건 두 가지를 정해 차례로 있는지 확인하세요."],
+["Can I help you find something?", "찾으시는 게 있나요?", "이 모자는 얼마예요?", "How [much] is this hat?", "many", "often", "다른 물건을 가리키며 가격을 물어보세요."],
+["The blue bags are over here.", "파란 가방들은 여기 있어요.", "저 파란 가방은 얼마예요?", "How much [is] that blue bag?", "are", "do", "다른 색 가방을 골라 가격을 다시 물어보세요."],
+["We need to leave soon.", "우리 곧 출발해야 해요.", "지금 몇 시예요?", "What time [is] it now?", "does", "are", "상대가 알려 준 시간을 듣고 그대로 확인해 보세요."],
+["Do you know the time?", "몇 시인지 아세요?", "지금 세 시예요.", "[It's] three o'clock.", "It", "Is it", "지금 시각으로 바꿔 말하고 상대에게 다시 물어보세요."],
+["What's it like outside?", "밖의 날씨가 어때요?", "오늘은 바람이 불어요.", "It [is] windy today.", "are", "does", "창밖의 날씨를 보고 오늘 날씨를 말해 보세요."],
+["Can we eat outside today?", "오늘 밖에서 식사할까요?", "오늘은 추워요.", "[It's] cold today.", "It", "Its", "덥거나 비가 오는 날에는 뭐라고 답할지 말해 보세요."],
+["When do you have breakfast?", "아침은 몇 시에 먹어요?", "저는 여덟 시에 아침을 먹어요.", "I have breakfast [at] eight.", "on", "to", "내가 실제로 아침을 먹는 시각으로 답해 보세요."],
+["What time do you leave home?", "집에서 몇 시에 나가요?", "저는 아홉 시에 집을 나서요.", "I [leave] home at nine.", "leaves", "leaving", "일과 한 가지와 시간을 더 말해 보세요."],
+["What can I get you?", "무엇을 드릴까요?", "작은 커피 한 잔 주세요.", "I'd [like] a small coffee, please.", "likes", "liking", "음료의 종류와 크기를 둘 다 바꿔 주문하세요."],
+["Anything else today?", "더 필요한 건 있으세요?", "차도 한 잔 주세요.", "[I'd] like a tea, too.", "I's", "I'm", "음료와 함께 먹을 간식을 하나 더 주문해 보세요."],
+["What do you need for the soup?", "수프를 드실 때 뭐가 필요하세요?", "숟가락 하나 주시겠어요?", "Can I [have] a spoon, please?", "has", "having", "숟가락 대신 포크나 물을 부탁해 보세요."],
+["Is everything OK with your meal?", "식사는 괜찮으세요?", "냅킨 좀 주시겠어요?", "[Can] I have some napkins, please?", "Am", "Does", "상대가 물건을 가져다주면 감사 인사까지 해 보세요."],
+["Which place are you looking for?", "어디를 찾고 계세요?", "도서관이 어디예요?", "Where [is] the library?", "are", "do", "내가 찾아가고 싶은 장소로 바꿔 물어보세요."],
+["Can I help you with directions?", "길을 알려 드릴까요?", "가장 가까운 약국은 어디예요?", "[Where] is the nearest pharmacy?", "How much", "What time", "길을 알려 주는 사람에게 왼쪽인지 오른쪽인지 확인하세요."],
+["This is bus number ten.", "이건 10번 버스예요.", "이 버스는 공항에 가나요?", "[Does] this bus go to the airport?", "Do", "Is", "공항 대신 시장이나 공원에 가는지 물어보세요."],
+["Which bus are you waiting for?", "어느 버스를 기다리세요?", "이 버스는 박물관에 가나요?", "Does this bus [go] to the museum?", "goes", "going", "상대가 아니라고 답하면 어디서 타는지 다시 질문하세요."],
+["The gate number is B thirteen.", "탑승구는 B13이에요.", "다시 한번 말씀해 주시겠어요?", "Could you [say] that again?", "says", "saying", "숫자를 천천히 말해 달라고 한 번 더 요청해 보세요."],
+["My last name is Wright.", "제 성은 라이트예요.", "철자를 알려 주시겠어요?", "[Could] you spell that, please?", "Does", "Are", "역할을 바꿔 내 이름의 철자를 한 글자씩 말해 보세요."],
+["When can we play tennis?", "언제 테니스를 칠까요?", "일요일에 시간 있어요?", "Are you free [on] Sunday?", "at", "in", "다른 요일을 제안하고 오전인지 오후인지 덧붙이세요."],
+["I'm busy on Tuesday.", "화요일에는 바빠요.", "목요일 저녁엔 시간 있어요?", "[Are] you free on Thursday evening?", "Do", "Is", "목요일도 어렵다면 다음 날 같은 시각을 제안하세요."],
+["Where did you go yesterday?", "어제 어디에 갔어요?", "저는 바닷가에 갔어요.", "I [went] to the beach.", "goes", "going", "어제 실제로 간 곳과 함께 간 사람을 말해 보세요."],
+["What did you eat for lunch yesterday?", "어제 점심은 무엇을 드셨어요?", "저는 국수를 먹었어요.", "I [had] noodles for lunch yesterday.", "has", "having", "다른 음식으로 답한 다음 상대에게도 물어보세요."],
+["What are your plans for Saturday?", "토요일 계획이 뭐예요?", "저는 할머니를 찾아뵐 거예요.", "I'm going to [visit] my grandma.", "visits", "visited", "토요일 계획을 내 일정으로 바꿔 말해 보세요."],
+["What will you do after lunch?", "점심 후에 뭐 할 거예요?", "저는 산책할 거예요.", "I [am] going to take a walk.", "is", "are", "어디에서 누구와 산책할지 덧붙여 보세요."],
+["Good morning. How can I help you?", "안녕하세요. 무엇을 도와드릴까요?", "김 선생님과 통화할 수 있을까요?", "May I [speak] to Mr. Kim?", "speaks", "speaking", "통화할 사람의 이름을 다른 이름으로 바꿔 보세요."],
+["She's in a meeting right now.", "그분은 지금 회의 중이에요.", "메시지를 남겨도 될까요?", "[May] I leave a message?", "Am", "Does", "이름을 말하고 나중에 다시 전화해 달라고 부탁하세요."],
+["What name is the booking under?", "어느 분 이름으로 예약하셨나요?", "박이라는 이름으로 예약했어요.", "I have a reservation [under] Park.", "between", "during", "내 성으로 예약하고 철자도 알려 주세요."],
+["Welcome! Are you checking in?", "어서 오세요! 체크인하시나요?", "네, 이틀 동안 묵을 예정으로 예약했어요.", "Yes, I [have] a reservation for two nights.", "has", "having", "숙박 일수를 바꿔 말하고 조식 시간도 물어보세요."],
+["Where shall we meet for lunch?", "점심 먹으러 어디서 만날까요?", "역에서 만나요.", "Let's [meet] at the station.", "meeting", "met", "시간까지 정하고 상대가 괜찮은지 확인해 보세요."],
+["It's a little noisy in here.", "여기는 조금 시끄럽네요.", "밖에 앉아요.", "[Let's] sit outside.", "Let", "Lets", "자리를 정한 다음 두 사람이 마실 음료를 주문하세요."],
+["How often do you swim?", "수영은 얼마나 자주 해요?", "저는 보통 일요일에 수영해요.", "I usually [swim] on Sundays.", "swims", "swimming", "운동과 빈도를 내 생활에 맞게 바꿔 보세요."],
+["Does your brother run every day?", "남자 형제분은 매일 달리나요?", "그는 저녁에 거의 달리지 않아요.", "He rarely [runs] in the evening.", "run", "running", "가족 한 명과 나의 운동 습관을 비교해 보세요."],
+["I'm making a shopping list.", "장 볼 목록을 적고 있어요.", "달걀이 몇 개 필요해요?", "How [many] eggs do we need?", "much", "often", "하나씩 셀 수 있는 다른 식품의 양을 물어보세요."],
+["We need some rice, too.", "쌀도 좀 필요해요.", "쌀이 얼마나 남았어요?", "How [much] rice is left?", "many", "long", "이번에는 우유의 양과 사과의 개수를 따로 확인하세요."],
+["Why do you take the subway?", "왜 지하철을 타요?", "지하철이 택시보다 저렴해요.", "The subway is [cheaper] than a taxi.", "cheapest", "cheap", "두 교통수단을 속도 기준으로 비교해 보세요."],
+["Is the river path shorter?", "강변 길이 더 짧아요?", "아니요, 공원 길보다 더 길어요.", "No, it's longer [than] the park route.", "as", "then", "두 길 중 하나를 추천하고 이유를 설명하세요."],
+["Which hotel costs the least?", "어느 호텔이 가장 저렴해요?", "셋 중에서는 이 호텔이 가장 저렴해요.", "This is the [cheapest] of the three hotels.", "cheap", "most cheap", "가격 대신 조용한 정도를 기준으로 골라 보세요."],
+["Which room should we book?", "어떤 방을 예약하면 좋을까요?", "이 방이 가장 전망이 좋아요.", "This room has [the best] view.", "the goodest", "the most good", "숙소를 고를 때 가장 중요한 조건을 한 가지 더 말하세요."],
+["My phone is nearly dead.", "휴대폰 배터리가 거의 다 떨어졌어요.", "콘센트 옆에 앉아도 괜찮을까요?", "Would you mind if I [sat] by the outlet?", "to sit", "sitting", "이번엔 옆 사람에게 자리 교환을 정중하게 요청해 보세요."],
+["It's a bit dark in here.", "여기가 좀 어둡네요.", "불을 켜 주시겠어요?", "Would you mind [turning] on the light?", "turn", "to turn", "창문을 열어 달라는 부탁으로 바꿔 보세요."],
+["What's my job after dinner?", "저녁 식사 후에 제가 할 일은 뭐예요?", "설거지를 해야 해요.", "You have to [wash] the dishes.", "washing", "washed", "할 일을 하나씩 나누고 언제 할지 정하세요."],
+["Do I need to clean the floor today?", "오늘 바닥을 청소해야 해요?", "아니요, 오늘은 청소하지 않아도 돼요.", "No, you [don't have to] clean it today.", "doesn't have to", "not have to", "오늘 꼭 할 일과 내일 해도 되는 일을 구분해 보세요."],
+["Can you talk right now?", "지금 통화할 수 있어요?", "지금 저녁을 요리하고 있어요.", "I'm [cooking] dinner right now.", "cook", "cooks", "실제로 지금 하는 일로 바꿔 답하세요."],
+["Do you work at home every day?", "매일 집에서 일하세요?", "아니요, 저는 보통 사무실에서 일해요.", "No, I usually [work] at the office.", "working", "works", "평소 일과와 오늘만 달라진 점을 한 문장씩 말하세요."],
+["Did you always live in the city?", "늘 도시에 사셨어요?", "전에는 시골에 살았어요.", "I used to [live] in the country.", "lived", "living", "예전에 살던 동네와 지금 사는 곳을 비교하세요."],
+["Do you still cycle to work?", "아직도 자전거로 출근하세요?", "예전에는 그랬지만 지금은 걸어 다녀요.", "I [used to], but now I walk.", "use to", "used for", "예전에 하던 운동과 지금 즐기는 운동을 비교하세요."],
+["Have you ever traveled alone?", "혼자 여행한 적이 있나요?", "혼자 제주도를 방문한 적이 있어요.", "I've [visited] Jeju on my own.", "visit", "visiting", "다른 여행 경험을 말한 뒤 언제였는지 덧붙이세요."],
+["When did you take the ferry?", "언제 여객선을 탔어요?", "지난여름에 탔어요.", "I [took] it last summer.", "have taken", "take", "구체적인 시점을 바꿔 답하고 여행 소감도 말하세요."],
+["How long have you known each other?", "서로 알고 지낸 지 얼마나 됐어요?", "우리는 2020년부터 알고 지냈어요.", "We've known each other [since] 2020.", "for", "during", "연도를 바꾸고 기간으로도 다시 답해 보세요."],
+["How long have you been on this team?", "이 팀에서 얼마나 오래 활동했어요?", "저는 6개월째 이 팀에 있어요.", "I've been on this team [for] six months.", "since", "ago", "활동 기간과 시작 시점을 각각 말해 보세요."],
+["Has the package arrived?", "택배가 도착했어요?", "아니요, 아직 도착하지 않았어요.", "No, it hasn't arrived [yet].", "ago", "last", "배송 상황을 확인한 뒤 언제 받을 수 있을지 물어보세요."],
+["Do I need to call the shop?", "가게에 전화해야 할까요?", "제가 방금 전화했어요.", "I've just [called] them.", "call", "calling", "이미 해 둔 일과 아직 못 한 일을 각각 말해 보세요."],
+["What were you doing when the lights went out?", "불이 꺼졌을 때 뭐 하고 있었어요?", "저는 책을 읽고 있었어요.", "I [was] reading a book.", "were", "be", "하던 일을 바꾸고 그다음에 한 일을 말해 보세요."],
+["When did you notice the rain?", "비가 오는 걸 언제 알아차렸어요?", "걷고 있는데 비가 내리기 시작했어요.", "We were walking when it [started] to rain.", "start", "starting", "비가 오기 직전과 직후의 상황을 나눠 말해 보세요."],
+["What if it gets too windy?", "바람이 너무 거세지면 어떡하죠?", "바람이 거세지면 소풍을 취소할 거예요.", "If it [gets] windy, we'll cancel the picnic.", "get", "getting", "다른 날씨를 조건으로 정해 대안을 제시하세요."],
+["What happens if the park closes?", "공원이 문을 닫으면 어떻게 하죠?", "공원이 닫히면 카페에서 만날 거예요.", "If the park closes, we'll [meet] at the cafe.", "met", "meeting", "공원이 열려 있을 경우의 계획도 제시하세요."],
+["Why did you walk home?", "왜 집까지 걸어왔어요?", "버스를 놓쳐서 걸어왔어요.", "I walked home [because] I missed the bus.", "because of", "despite", "다른 이유를 정하고 결과부터 말해 보세요."],
+["Was the hike canceled because of the rain?", "비 때문에 등산이 취소됐나요?", "비가 왔지만 우리는 계속 걸었어요.", "[Although] it rained, we kept walking.", "Despite", "Because of", "비가 와서 등산을 취소한 상황으로 바꿔 말하세요."],
+["Which class do you want to try?", "어떤 수업을 들어 보고 싶어요?", "도예를 배워 보고 싶어요.", "I want [to try] pottery.", "trying", "try", "내가 배워 보고 싶은 취미와 이유를 말하세요."],
+["Why do you like the art club?", "미술 동아리를 왜 좋아해요?", "친구들과 그리는 걸 즐겨요.", "I enjoy [drawing] with friends.", "to draw", "draw", "좋아하는 활동을 말하고 같이 하자고 제안해 보세요."],
+["Do you need help finding your way?", "길을 찾는 데 도움이 필요하세요?", "출구가 어디인지 알려 주시겠어요?", "Could you tell me [where the exit is]?", "where is the exit", "where the exit be", "출구 대신 화장실이나 매표소의 위치를 정중히 물어보세요."],
+["What do you want to know about the bus?", "버스에 관해 무엇이 궁금하세요?", "마지막 버스가 언제 떠나는지 아세요?", "Do you know [when the last bus leaves]?", "when does the last bus leave", "when the last bus leave", "목적지까지 얼마나 걸리는지도 정중하게 질문하세요."],
+["Which suitcase is yours?", "어느 여행 가방이 본인 것인가요?", "빨간 꼬리표가 달린 거예요.", "It's the one that [has] a red tag.", "have", "having", "다른 색이나 표시를 이용해 내 물건을 설명하세요."],
+["Who found your wallet?", "누가 지갑을 찾았어요?", "입구에서 일하는 분이에요.", "It's the person [who] works at the entrance.", "where", "whose", "그 사람이 한 일을 한 가지 더 설명하세요."],
+["Where was the jacket made?", "재킷은 어디에서 만들어졌나요?", "이탈리아에서 만들어졌어요.", "It was [made] in Italy.", "make", "making", "다른 물건의 제조국을 설명하고 교환 가능 여부를 물어보세요."],
+["What happened to the order?", "주문한 물건은 어떻게 됐어요?", "상품들은 어제 반품됐어요.", "The items [were] returned yesterday.", "was", "be", "물건 하나만 반품한 경우로 바꿔 말하세요."],
+["What did Leo say about dinner?", "레오는 저녁 식사에 대해 뭐라고 했어요?", "우리와 함께할 수 없다고 했어요.", "He said he [couldn't] join us.", "didn't could", "couldn't to", "레오가 올 수 있다고 한 상황으로 바꿔 보세요."],
+["Did you tell her about the delay?", "늦어진다고 그분께 알렸나요?", "네, 도착하면 전화하겠다고 말했어요.", "Yes, I told her I would [call] when I arrived.", "called", "calling", "내일 연락하겠다는 다른 사람의 말을 전달해 보세요."],
+["Why did you miss the movie?", "왜 영화 앞부분을 놓쳤어요?", "제가 도착했을 때 이미 시작했어요.", "It had already [started] when I arrived.", "start", "starting", "영화 대신 회의가 시작된 상황을 설명하세요."],
+["Was the shop open when you got there?", "도착했을 때 가게가 열려 있었어요?", "아니요, 이미 문을 닫은 뒤였어요.", "No, it [had] already closed by then.", "have", "has", "먼저 일어난 일과 나중에 일어난 일을 순서대로 말하세요."],
+["What would you do with a free month?", "한 달의 여유가 생기면 무엇을 하겠어요?", "시간이 있다면 스페인어를 배울 텐데요.", "If I [had] the time, I'd learn Spanish.", "having", "would had", "시간 대신 돈이 충분하다는 가정으로 답해 보세요."],
+["Would you move closer to work?", "직장 근처로 이사하시겠어요?", "집세가 더 싸다면 그러겠어요.", "I [would] if the rent were lower.", "will to", "would to", "이사 결정을 바꿀 다른 조건도 덧붙여 보세요."],
+["Her bike is still outside. Where is she?", "자전거가 아직 밖에 있어요. 그 사람은 어디 있죠?", "아직 안에 있을지도 몰라요.", "She might [be] inside.", "is", "being", "다른 단서를 하나 더 들고 더 확신하는 말로 바꿔 보세요."],
+["Is that Jay at the door?", "문 앞에 있는 사람이 제이인가요?", "제이일 리 없어요. 해외에 있거든요.", "It [can't] be Jay. He's abroad.", "doesn't", "isn't", "가능성 있는 다른 사람이 누구인지 추측해 보세요."],
+["Can I use the studio tonight?", "오늘 저녁 작업실을 써도 될까요?", "아홉 시까지 끝낸다면 괜찮아요.", "Yes, as long as you [finish] by nine.", "finishes", "finishing", "시간 대신 청소를 조건으로 허락해 보세요."],
+["What would make you cancel the trip?", "어떤 경우에 여행을 취소하실 건가요?", "폭풍이 오지 않는 한 갈 거예요.", "We'll go [unless] there's a storm.", "despite", "because of", "다른 취소 조건을 정하고 상대방이 동의하는지 물어보세요."],
+["How are the two courses different?", "두 강좌는 어떻게 달라요?", "하나는 온라인이고 다른 하나는 대면이에요.", "One is online, [whereas] the other is in person.", "despite", "unlike", "수업료와 시간을 기준으로 두 강좌를 다시 비교하세요."],
+["Which apartment is better?", "어느 아파트가 더 나아요?", "이곳은 조용한 반면 저곳은 더 넓어요.", "[While] this one is quiet, that one is larger.", "Unlike", "In spite of", "내가 더 중요하게 생각하는 조건을 덧붙여 선택하세요."],
+["Why are your hands covered in paint?", "손에 왜 페인트가 잔뜩 묻었어요?", "아침부터 벽을 칠하고 있었어요.", "I've been [painting] the wall since this morning.", "paint", "paints", "시간과 작업 종류를 바꿔 현재 상태를 설명하세요."],
+["How long has she been practicing?", "그분은 얼마나 오래 연습하고 있나요?", "두 시간째 연습 중이에요.", "She [has] been practicing for two hours.", "have", "is", "두 명이 함께 연습하는 것으로 바꿔 말해 보세요."],
+["Why didn't you come to the concert?", "왜 공연에 오지 않았어요?", "알았더라면 갔을 텐데요.", "If I had [known], I would have gone.", "knew", "know", "소식을 늦게 알게 된 다른 상황을 설명하세요."],
+["Could we have caught the train?", "그 기차를 탈 수 있었을까요?", "더 일찍 떠났다면 탔을 거예요.", "We would have [caught] it if we'd left earlier.", "catch", "catching", "교통수단을 바꾸고 놓치지 않을 수 있었던 방법을 말하세요."],
+["Do you have any suggestions for the title?", "제목에 대해 제안할 게 있으세요?", "제목을 줄이는 것도 고려해 보면 좋겠어요.", "We might [consider] shortening the title.", "considers", "considering", "제목 대신 첫 단락을 수정하자고 부드럽게 제안하세요."],
+["Is the deadline realistic?", "마감일이 현실적인가요?", "시간을 좀 더 요청하는 건 어떨까요?", "Could we [ask] for more time?", "asking", "asked", "필요한 추가 시간과 이유를 정중하게 설명하세요."],
+["Which machine should I check first?", "어느 기계부터 확인할까요?", "문 옆에서 새는 기계가 수리가 필요해요.", "The machine [leaking] by the door needs repairs.", "leaks", "to leaking", "다른 증상으로 기계를 구분한 뒤 해결 방법을 제시하세요."],
+["Which boxes should we replace?", "어느 상자들을 교체해야 하죠?", "운송 중 파손된 상자들이에요.", "The boxes [damaged] in transit need replacing.", "damage", "were damaged", "파손된 물건의 종류와 위치를 바꿔 지정해 보세요."],
+["What concerns you about the report?", "보고서에서 어떤 점이 마음에 걸리세요?", "걱정되는 건 자료가 부족하다는 점이에요.", "[What] worries me is the lack of data.", "Which it", "That what", "그 걱정을 뒷받침하는 예를 하나 들어 보세요."],
+["What matters most to our customers?", "고객에게 가장 중요한 건 뭔가요?", "고객이 필요한 건 명확한 정보예요.", "What our customers [need] is clear information.", "needs", "needing", "이 주장을 뒷받침할 자료를 제안해 보세요."],
+["Will you still join us if it rains?", "비가 와도 참여하실 건가요?", "비가 오더라도 갈 거예요.", "I'll go [even if] it rains.", "despite", "in spite of", "상황을 하나 더 가정하고 내 결정을 말해 보세요."],
+["Was the trip worth it?", "여행이 그만한 가치가 있었어요?", "비용이 많이 들었지만 즐거웠어요.", "[Even though] it was expensive, I enjoyed it.", "Despite", "In spite of", "상대의 생각을 인정한 뒤 내 의견을 말해 보세요."],
+["Will the report be ready by noon?", "정오까지 보고서가 준비될까요?", "네, 그때까지 끝내 놓을 거예요.", "Yes, we'll have [finished] it by then.", "finish", "finishing", "다른 마감 시각을 정하고 그 전에 끝낼 일을 알려 주세요."],
+["What will be ready before the guests arrive?", "손님들이 도착하기 전에 뭐가 준비될까요?", "손님들이 도착할 때쯤이면 식탁을 차려 놓을 거예요.", "We'll have set the table by the time they [arrive].", "arrives", "arriving", "순서를 바꿔 두 가지 준비의 완료 시점을 확인하세요."],
+["The main hall is closed. Any ideas?", "대강당이 닫혔어요. 다른 생각이 있어요?", "회의실이 비어 있다면 그곳을 사용할 수 있어요.", "If the meeting room is free, we could [use] it.", "used", "using", "장소와 시간을 함께 바꿔 제안하고 가능한지 물어보세요."],
+["The event has been moved to Sunday.", "행사가 일요일로 옮겨졌어요.", "새 일정에 행사가 몇 시에 시작하는지 확인해 주시겠어요?", "Could you confirm [what time it starts] now?", "what time does it start", "what time it start", "상대와 역할을 바꿔 변경 이유와 장소를 알리고 마지막으로 일정을 확인하세요."]];
+// Two activities in each of the four scheduled parts. The clock never gates progression.
+const stageTimes=[[2,3],[10,15],[10,15],[2,3]];
+const paceMinutes=stageTimes.flat().reduce((a,b)=>a+b,0);
+const practiceType=(w,l,k)=>k===0?(l?'recall':'sounds'):k===3?'conversation':['vocab','listening','grammar','reading'][schedule(w,l)[k-1]];
+function partsFor(w,l,k){
+ const [one,two]=stageTimes[k];
+ const d=DB[w],v={
+  sounds:[[w<8?'소리 익히기':'표현 듣기','듣고 찾기'],[d.sound[1],'세 가지 소리를 구별해 고르고, 들은 표현을 두 번씩 따라 하세요.']],
+  recall:[['단어 점검','뜻에서 영어로'],['세 단어의 뜻을 고르고 소리 내어 읽어 보세요.','다른 세 표현은 뜻부터 보여 주세요. 입으로 말한 뒤 영어 카드를 골라요.']],
+  vocab:[['카드 6장','뜻과 철자'],['각 카드를 듣고 뜻을 떠올려요. 헷갈린 카드는 복습 노트에 넣으세요.','뜻을 보고 영어 표현을 고른 뒤, 글자나 단어를 배열해 여섯 표현을 완성해요. 정답을 가리고 다시 써 보세요.']],
+  listening:[['내용 듣기','듣고 뜻 찾기'],['세 문제를 듣고 답의 단서가 된 말을 짚어요.','들은 말로 빈칸을 채우고, 다음 세 문장의 뜻을 골라요. 천천히 따라 한 뒤 원래 속도로 말해 보세요.']],
+  grammar:[['규칙과 조립','새 문장 만들기'],[d.rule[0]+' 표현으로 예문 두 개를 조립해요.','두 문장의 빈칸을 채우고 단어를 조립해요. 마지막에는 다른 상황에 같은 규칙을 적용해 보세요.']],
+  reading:[['본문과 질문','뜻과 문장 순서'],['해석을 가리고 한 줄씩 읽은 뒤, 두 질문의 답을 본문에서 찾아요.','한글 뜻을 읽고 해당 영어 문장을 찾아요. 글의 순서를 떠올리며 이어질 문장을 골라요. 번갈아 읽고 한 문장으로 요약해 보세요.']],
+  conversation:[['역할 나누기','상황 바꾸기'],[l?d.tips[2]:'선생님과 학생이 대사를 나눠 대본을 보고 한 번, 가리고 한 번 말해요.',scenes30[2*w+l][6]]]
+ }[practiceType(w,l,k)];
+ const v2=(EXTRA[w]&&EXTRA_TIPS[practiceType(w,l,k)])||v;return [one,two].map((minutes,i)=>({minutes,label:v2[0][i],tip:v2[1][i]}))
+}
+const blankPace=()=>({ms:Array(8).fill(0),part:[0,0,0,0],tries:[[],[],[],[]],round:[0,0,0,0]});
+function restorePace(old){
+ const p=blankPace();if(!old||typeof old!=='object')return p;
+ const check=(val,cap)=>Number.isSafeInteger(val)&&val>=0&&val<=cap?val:0;
+ p.ms=p.ms.map((_,i)=>check(old.ms?.[i],86400000));
+ p.part=p.part.map((_,i)=>check(old.part?.[i],1));
+ p.round=p.round.map((_,i)=>check(old.round?.[i],999));
+ p.tries=p.tries.map((_,i)=>Array.isArray(old.tries?.[i])?old.tries[i].slice(0,80).filter(v=>v===1||v===2):[]);
+ return p
+}
+const paceAll=p=>p?.ms?.reduce((a,b)=>a+b,0)||0;
+function paceFormat(ms){
+ const n=Math.max(0,Math.floor(ms/1000));
+ return String(Math.floor(n/60)).padStart(2,'0')+':'+String(n%60).padStart(2,'0')
+}
+let running30=null,ended30=null;
+const paceNow=()=>performance.now();
+function paceCount(){
+ const t=running30;if(!t)return;
+ const now=paceNow(),delta=t.last===null?0:Math.max(0,Math.round(now-t.last));
+ if(!t.paused&&t.last!==null){
+  t.p.ms[t.slot]=Math.min(86400000,t.p.ms[t.slot]+delta);
+  t.unsaved+=delta
+ }
+ t.last=t.paused||document.hidden?null:now
+}
+function paceStore(){
+ const t=running30;
+ if(!t||!t.unsaved||view!=='study'||current()!==t.s||temp.replay)return;
+ if(student()&&(failed||pendingUpdate))return;
+ save()
+}
+function paceExit(persist=true){
+ if(!running30)return;
+ paceCount();if(persist)paceStore();
+ clearInterval(running30.interval);running30=null
+}
+function paceVisibility(){
+ if(!running30)return;
+ paceCount();
+ if(document.hidden)paceStore();
+ pacePaint()
+}
+function pacePaint(){
+ const t=running30;if(!t||!$('elapsed30'))return;
+ const elapsed=paceAll(t.p),slot=t.slot,all=paceMinutes*60000;
+ const want=stageTimes[slot>>1][slot%2]*60000;
+ const left=want-t.p.ms[slot];
+ $('elapsed30').textContent=paceFormat(elapsed);
+ for(const h of [0,1]){const out=$('watch60-'+h);if(out)out.textContent=clockOf(t.s,h)}
+ $('fill30').style.width=Math.min(100,100*elapsed/all)+'%';
+ $('left30').textContent=t.paused?'일시정지 중':left>0?'활동 '+paceFormat(Math.ceil(left/1000)*1000)+' 남음':'권장 시간 도달';
+ $('timer30').classList.toggle('paused',t.paused);
+ const btn30=$('toggler30');
+ if(btn30.dataset.paused!==String(t.paused)){
+  btn30.dataset.paused=String(t.paused);
+  btn30.innerHTML=icon(t.paused?'play':'pause30')+(t.paused?'계속하기':'일시정지');
+  btn30.setAttribute('aria-label',t.paused?'수업 시간 다시 재기':'수업 시간 일시정지')
+ }
+ if(!t.notice&&elapsed>=all){t.notice=true;say('60분 동안 공부했어요. 연습은 계속할 수 있어요.')}
+ else if(!t.notice){const h=slot>>2;if(halfTime(t.p,h)>=1800000&&!t.reached[h]){t.reached[h]=true;say(halfName(h)+' 30분을 채웠어요. 연습을 더 해도 돼요.')}}
+}
+function paceAttach(){
+ if(view!=='study'||!current()){paceExit(false);return}
+ const s=current(),p=s.pace??=blankPace(),slot=s.step*2+p.part[s.step];
+ if(running30?.s!==s){
+  paceExit(false);
+  running30={s,p,slot,reached:[0,1].map(h=>halfTime(p,h)>=1800000),paused:false,unsaved:0,last:document.hidden?null:paceNow(),notice:paceAll(p)>=paceMinutes*60000};
+  running30.interval=setInterval(()=>{
+   paceCount();pacePaint();
+   if(running30?.unsaved>=(student()?120000:20000))paceStore()
+  },500)
+ }else{
+  paceCount();running30.slot=slot
+ }
+ pacePaint()
+}
+Object.assign(icons,{pause30:'<path stroke-width="4" d="M8 5v14M16 5v14"/>'});
+function timer30(){
+ return `<div class="clock30" id="timer30"><div class="time30">${icon('clock')}<strong role="timer" id="elapsed30" aria-label="공부한 시간">00:00</strong><span> / ${paceMinutes}분</span></div><div class="bar30"><div id="fill30"></div></div><span id="left30"></span>${btn('일시정지','pause30','hold30','','id="toggler30"')}${btn('수업 순서','plan30','plan30','guide')}</div>`
+}
+function showPacePlan(teacherView=false){
+ const w=S.week,l=teacherView?guideTab:lesson;
+ const s=!teacherView&&view==='study'?current():null,parts=stepNames(w,l);
+ let start=0;
+ const rows=parts.map((name,k)=>{
+  const tasks=partsFor(w,l,k),end=start+stageTimes[k][0]+stageTimes[k][1];
+  const row=`${k%2===0?`<h3 class="guide60">${halfName(k>>1,w,l)} · 30분 <small>${when(weekPlan(w),2*l+(k>>1))}</small></h3>`:""}<div class="line30 ${s?.step===k?'present30':''}"><div class="lineHead30"><span>${start}–${end}분</span><b>${E(name)}</b>${s?.step===k?'<small>지금</small>':''}</div>${tasks.map((a,j)=>`<div class="lineTask30"><b>${a.minutes}분</b><div><strong>${a.label}</strong><p>${E(a.tip)}</p></div></div>`).join('')}</div>`;
+  start=end;return row
+ }).join('');
+ const [q,ko,ans,example]=scenes30[w*2+l];
+ showModal(teacherView?'선생님 수업 가이드':'60분 수업 순서',`<p class="eyebrow">${w+1}주차 · ${E(DB[w].title)} · ${teacherView?'회당 60분':(l+1)+'회차'}</p>
+ ${teacherView?`<div class="tabs">${[0,1].map(i=>btn((i+1)+'회차 '+lineName(w,i),'guideTab:'+i,l===i?'sel':'')).join('')}</div>`:''}
+ ${rows}
+ ${teacherView?`<div class="callout"><b>역할극에서 건넬 말</b>${sentence([q,ko])}<p>예시 답변</p>${sentence([example.replace(/[\[\]]/g,''),ans])}<p>${E(DB[w].tips[l])}</p></div>${btn('스케줄 짜기 보기','planner','tint','cal')}`:`<p class="paceInfo">처음 진단과 지난주 복습 시험은 수업 시간에 포함되지 않아요. 다른 탭으로 옮기거나 수업에서 나가면 시간 측정이 멈춰요. 60분이 지나도 계속 연습할 수 있어요.</p><div class="row">${btn('수업으로 돌아가기','close','primary')}</div>`}`)
+}
+function guide(){showPacePlan(true)}
+
+
+
+
+
+const shift30=(xs,n)=>xs.slice(n%xs.length).concat(xs.slice(0,n%xs.length));
+const shown30=s=>s.replace(/[\[\]]/g,'');
+const apply60=`I [am] Jina.|저는 지나예요.|is|are
+It is [a] pen.|그건 펜 한 자루예요.|an|two
+This [is] my uncle.|이분은 제 삼촌이에요.|am|are
+I [like] cold milk.|저는 찬 우유를 좋아해요.|likes|liking
+[Do] you have a key?|열쇠가 있나요?|Does|Is
+How much [is] this mug?|이 머그잔은 얼마예요?|are|do
+What [time] is it now?|지금 몇 시예요?|times|o'clock
+[It's] windy today.|오늘은 바람이 불어요.|It|Its
+I eat breakfast [at] seven.|저는 일곱 시에 아침을 먹어요.|on|in
+I'd [like] a hot tea, please.|따뜻한 차 한 잔 주세요.|likes|liking
+Can I [have] a clean spoon?|깨끗한 숟가락 하나 주시겠어요?|has|to have
+Where [is] the nearest bank?|가장 가까운 은행은 어디인가요?|are|does
+Does this bus [go] to City Hall?|이 버스는 시청에 가나요?|goes|going
+Could you [repeat] the address?|주소를 다시 말씀해 주시겠어요?|repeats|repeating
+Are you free [on] Monday?|월요일에 시간 있으세요?|at|in
+I [called] my aunt last night.|어젯밤에 이모에게 전화했어요.|call|calling
+I'm going to [bake] bread this weekend.|이번 주말에 빵을 구울 거예요.|baked|baking
+May I [leave] a message?|메시지를 남겨도 될까요?|leaves|to leave
+I have a reservation [under] my name.|제 이름으로 예약했어요.|between|during
+Let's [meet] by the window.|창가에서 만나요.|meeting|to meet
+My sister often [walks] to work.|제 여동생은 자주 걸어서 출근해요.|walk|walking
+How [many] eggs do we need?|달걀이 몇 개 필요해요?|much|long
+This road is shorter [than] the other one.|이 길이 다른 길보다 더 짧아요.|then|as
+This hotel is the [quietest] of the three.|이 호텔이 세 곳 중 가장 조용해요.|quieter|more quiet
+Would you mind [opening] the door?|문을 열어 주시겠어요?|open|to open
+He [has] to take out the trash.|그가 쓰레기를 내놓아야 해요.|have|having
+I'm [making] dinner right now.|저는 지금 저녁을 만들고 있어요.|make|made
+We used to [live] near the river.|우리는 예전에 강 근처에서 살았어요.|lived|living
+I [visited] Jeju last May.|저는 지난 5월에 제주도에 다녀왔어요.|have visited|visit
+I've studied English [since] March.|3월부터 영어를 공부해 왔어요.|for|during
+The parcel hasn't arrived [yet].|소포가 아직 도착하지 않았어요.|ago|last
+I was [driving] when you called.|전화하셨을 때 저는 운전하고 있었어요.|drove|drive
+If it [rains] tomorrow, we'll meet inside.|내일 비가 오면 실내에서 만날 거예요.|rain|raining
+We took a taxi [because] we were late.|늦어서 택시를 탔어요.|because of|despite
+I enjoy [taking] pictures of birds.|저는 새 사진 찍는 걸 좋아해요.|to take|take
+Do you know where [the bridge is]?|다리가 어디에 있는지 아세요?|is the bridge|does the bridge
+I met the woman [who] found my wallet.|제 지갑을 찾아 준 여성분을 만났어요.|where|whose
+The receipt must be [shown] at the counter.|영수증을 계산대에서 보여 주셔야 해요.|show|showing
+Mina said she [would] call me the next day.|미나는 다음 날 제게 전화하겠다고 했어요.|will have|had been
+By the time I arrived, the bus had [left].|제가 도착했을 때 버스는 이미 떠난 뒤였어요.|leave|leaving
+If I [had] more time, I would travel more.|시간이 더 있다면 여행을 더 자주 다닐 텐데요.|have had|having
+She might [be] on the train.|그분은 기차에 타고 있을지도 몰라요.|is|being
+We can agree as [long] as delivery is free.|배송이 무료라면 동의할 수 있어요.|many|often
+The first plan saves time, [whereas] the second saves money.|첫 번째 안은 시간을 아끼는 반면 두 번째 안은 비용을 아껴요.|despite|because of
+We've [been] practicing every evening for a month.|한 달 동안 매일 저녁 연습해 왔어요.|being|be
+If I had left earlier, I would [have caught] the train.|더 일찍 나섰다면 기차를 탔을 텐데요.|had caught|have catch
+We could [try] a shorter meeting next time.|다음에는 회의 시간을 줄여 보면 어떨까요?|trying|to try
+The chairs [damaged] in transit were replaced.|운송 중 파손된 의자는 교체됐어요.|damage|were damaged
+What we need [is] a clear explanation.|우리에게 필요한 건 명확한 설명이에요.|be|being
+Even [if] the cost rises, we'll keep the same price.|비용이 오르더라도 가격은 그대로 유지할 거예요.|despite|because of
+By Friday, we will have [sent] all the invitations.|금요일까지 초대장을 모두 보낸 상태일 거예요.|send|sending
+If the event moves indoors, could you tell me where [we should meet]?|행사가 실내로 바뀌면 어디서 만나야 할지 알려 주시겠어요?|should we meet|we should to meet`.split('\n');
+function extend60(deck,kind,d,w,l){
+ if(kind==='vocab'){
+  for(const {en,ko} of [...deck].reverse()){
+   const joiner=en.includes(' ')?' ':'';
+   deck.push({kind:'build',spell:true,question:ko,tip:joiner?'단어를 차례로 눌러 표현을 완성하세요.':'알파벳을 눌러 단어를 완성하세요. 틀린 글자는 한 번 더 누르면 빠져요.',pieces:en.split(joiner),joiner,en,ko})
+  }
+ }else if(kind==='listening'){
+  const rows=d.read.slice(0,3);
+  for(const [en,ko] of shift30(rows,w+1)){
+   deck.push({kind,korean:true,question:'어떤 뜻으로 한 말일까요?',tip:'문장을 듣고 알맞은 뜻을 고른 뒤, 소리를 따라 말해요.',audio:en,choices:[ko,...rows.map(t=>t[1]).filter(v=>v!==ko)],en,ko})
+  }
+ }else if(kind==='grammar'){
+  const [line,ko,a,b]=apply60[w].split('|'),en=shown30(line),answer=line.match(/\[(.+?)\]/)[1];
+  deck.push({kind,question:line.replace(/\[.+?\]/,'_____'),tip:ko,choices:[answer,a,b],en,ko});
+  deck.push({kind:'build',question:ko,tip:'힌트 없이 문장을 다시 만들어 보세요. 완성하면 주어, 장소 또는 시간을 바꿔 말해요.',pieces:en.split(' '),en,ko})
+ }else if(kind==='reading'){
+  for(let i=1;i<d.read.length;i++){
+   const [en,ko]=d.read[i],question=d.read[i-1][0];
+   const rest=[...d.read,...DB[(w+1)%DB.length].read].map(r=>r[0]);
+   const choices=[en,...[...new Set(rest)].filter(x=>x!==question&&x!==en).slice(0,2)];
+   deck.push({kind,question,tip:'본문에서 이 문장 바로 다음에 나온 문장을 고르세요. 두 문장을 이어 읽어 보세요.',choices,en,ko})
+  }
+ }
+}
+
+const EXTRA_TIPS={
+  vocab:[['단어 14개','뜻·철자·예문'],['카드 6장을 확인한 뒤 새 표현 8개와 예문을 소리 내어 두 번씩 읽어요.','뜻 고르기, 철자 맞추기, 예문 빈칸을 차례로 풀어요. 정답마다 소리 내어 두 번 읽어 주세요.']],
+  listening:[['문제와 대화 2편','듣고 답하기'],['세 문제를 푼 뒤 대화 두 편을 대본 없이 먼저 듣고, 대본을 보며 한 줄씩 따라 말해요.','빈칸, 대화 내용, 알맞은 대답, 받아쓰기 순서로 풀어요. 틀린 문장은 천천히 다시 들어요.']],
+  grammar:[['규칙과 예문','부정·질문 만들기'],['두 문장을 조립한 뒤 이번 주 규칙을 넓힌 예문을 읽어요. 내 이야기로 바꿔 말해 보세요.','빈칸 채우기, 부정문과 질문으로 바꾸기, 문장 조립을 차례로 풀어요.']],
+  reading:[['짧은 글과 지문 2편','내용 확인'],['짧은 글의 질문 두 개를 푼 뒤 지문 두 편을 해석 없이 먼저 읽어요. 막힌 줄만 해석을 확인하세요.','뜻과 순서를 찾고, 지문별 질문 네 개를 풀어요. 마지막에 지문 하나를 골라 소리 내어 읽어요.']]
+ };
+// 주차별 보강 자료. 키는 0부터 시작하는 주차 번호예요.
+const EXTRA={0:{
+ count:{words:14,read:3,qs:10},
+ words:[
+  ['hello','안녕하세요','Hello, I\'m Mina.','안녕하세요, 저는 미나예요.'],
+  ['good morning','좋은 아침이에요','Good morning, Sam!','좋은 아침이에요, 샘!'],
+  ['thank you','고맙습니다','Thank you, Mina.','고마워요, 미나.'],
+  ['bye','잘 가요, 안녕히 계세요','Bye, Coco!','코코, 안녕!'],
+  ['friend','친구','This is my friend, Sam.','이쪽은 제 친구 샘이에요.'],
+  ['teacher','선생님','I\'m a teacher.','저는 선생님이에요.'],
+  ['student','학생','I\'m a student.','저는 학생이에요.'],
+  ['happy','행복한, 기쁜','I\'m happy today.','저는 오늘 행복해요.']
+ ],
+ dialogs:[
+  {title:'대화 1 · 아침에 만난 두 사람',lines:[
+   ['Jina','Good morning! I\'m Jina. What\'s your name?','좋은 아침이에요! 저는 지나예요. 이름이 뭐예요?'],
+   ['Ben','Hi, Jina. I\'m Ben.','안녕하세요, 지나. 저는 벤이에요.'],
+   ['Jina','Are you a student, Ben?','벤은 학생이에요?'],
+   ['Ben','Yes, I am. Are you a student, too?','네, 맞아요. 지나도 학생이에요?'],
+   ['Jina','No, I\'m not. I\'m a teacher.','아니요. 저는 선생님이에요.'],
+   ['Ben','Nice to meet you, Jina!','만나서 반가워요, 지나!']]},
+  {title:'대화 2 · 사람을 잘못 봤어요',lines:[
+   ['Mina','Hello! Are you Sam?','안녕하세요! 샘이세요?'],
+   ['Tom','No, I\'m not. I\'m Tom.','아니요. 저는 톰이에요.'],
+   ['Mina','Oh, sorry! I\'m Mina.','아, 미안해요! 저는 미나예요.'],
+   ['Tom','That\'s okay. Are you from Busan, Mina?','괜찮아요. 미나는 부산에서 왔어요?'],
+   ['Mina','Yes, I am. Where are you from?','네, 맞아요. 톰은 어디에서 왔어요?'],
+   ['Tom','I\'m from Canada.','저는 캐나다에서 왔어요.']]}
+ ],
+ patterns:[
+  ['이름',[['My name is Mina.','제 이름은 미나예요.']],'이름 앞에는 a를 붙이지 않아요.'],
+  ['하는 일',[['I\'m a student.','저는 학생이에요.'],['I\'m a teacher.','저는 선생님이에요.']],'한 사람의 직업이나 신분 앞에는 a를 붙여요.'],
+  ['출신',[['I\'m from Busan.','저는 부산에서 왔어요.']],'from 뒤에 도시나 나라 이름을 말해요.'],
+  ['기분',[['I\'m happy today.','저는 오늘 행복해요.']],'기분을 나타내는 말 앞에는 a가 없어요.'],
+  ['아니라고 말하기',[['I\'m not a teacher.','저는 선생님이 아니에요.']],'am 바로 뒤에 not을 넣어요.'],
+  ['질문하고 답하기',[['Are you a student?','학생이에요?'],['Yes, I am.','네, 맞아요.'],['No, I\'m not.','아니요.']],'you를 쓸 때는 am이 are로 바뀌어요. 짧게 ‘네’라고 답할 때는 Yes, I\'m.으로 줄이지 않아요.']
+ ],
+ passages:[
+  {title:'지문 1 · 미나의 소개 글',lines:[
+   ['Hello! My name is Mina.','안녕하세요! 제 이름은 미나예요.'],
+   ['I am from Busan.','저는 부산에서 왔어요.'],
+   ['I am a student.','저는 학생이에요.'],
+   ['This is my friend, Sam.','이쪽은 제 친구 샘이에요.'],
+   ['Sam is from Canada.','샘은 캐나다에서 왔어요.'],
+   ['He is a teacher.','그는 선생님이에요.'],
+   ['This is my cat, Coco.','얘는 제 고양이 코코예요.'],
+   ['Coco is happy today.','코코는 오늘 기분이 좋아요.']]},
+  {title:'지문 2 · 첫 수업 날',lines:[
+   ['Good morning! I am Jina.','좋은 아침이에요! 저는 지나예요.'],
+   ['I am not a student.','저는 학생이 아니에요.'],
+   ['I am a teacher.','저는 선생님이에요.'],
+   ['This is my class.','여기는 우리 반이에요.'],
+   ['This is Ben.','이쪽은 벤이에요.'],
+   ['He is a new student.','그는 새로 온 학생이에요.'],
+   ['Ben is from London.','벤은 런던에서 왔어요.'],
+   ['Nice to meet you, Ben!','만나서 반가워요, 벤!']]}
+ ],
+ drills:{
+  vocab:[
+   ['pick','안녕하세요','hello','happy','bye'],
+   ['pick','좋은 아침이에요','good morning','thank you','nice to meet you'],
+   ['pick','고맙습니다','thank you','good morning','hello'],
+   ['pick','헤어질 때 하는 인사','bye','hi','name','잘 가요'],
+   ['pick','친구','friend','teacher','student'],
+   ['pick','선생님','teacher','student','friend'],
+   ['pick','학생','student','friend','teacher'],
+   ['pick','행복한, 기쁜','happy','hat','hello'],
+   ['spell','안녕하세요','hello'],['spell','친구','friend'],['spell','행복한, 기쁜','happy'],['spell','학생','student'],['spell','고맙습니다','thank you'],
+   ['gap','Good [morning], Sam!','좋은 아침이에요, 샘!','name','friend'],
+   ['gap','[Nice] to meet you.','만나서 반가워요.','Name','Bye'],
+   ['gap','My [name] is Mina.','제 이름은 미나예요.','hat','cat'],
+   ['gap','This is my [friend], Sam.','이쪽은 제 친구 샘이에요.','happy','hello'],
+   ['gap','I\'m a [teacher].','저는 선생님이에요.','student','friend'],
+   ['gap','I\'m [happy] today.','저는 오늘 행복해요.','name','bye']
+  ],
+  listening:[
+   ['dialog',0,'지나는 무슨 일을 하나요?','선생님이에요','학생이에요','의사예요',4],
+   ['dialog',0,'벤은 누구인가요?','학생','선생님','지나의 동생',3],
+   ['dialog',0,'두 사람은 언제 만났나요?','아침','저녁','밤',0],
+   ['dialog',1,'미나가 만난 사람의 이름은 무엇인가요?','톰','샘','벤',1],
+   ['dialog',1,'미나는 어디에서 왔나요?','부산','서울','캐나다',[3,4]],
+   ['dialog',1,'톰은 어디에서 왔나요?','캐나다','부산','런던',5],
+   ['reply','What\'s your name?','I\'m Ben.','저는 벤이에요.','Yes, I am.','Thank you.','이름을 물었으니 I\'m 뒤에 이름을 말해요.'],
+   ['reply','Nice to meet you.','Nice to meet you, too.','저도 만나서 반가워요.','No, I\'m not.','I\'m from Busan.','같은 인사 끝에 too를 붙여 답해요.'],
+   ['reply','Are you a student?','Yes, I am.','네, 맞아요.','I\'m Mina.','Good morning!','Are you로 물으면 Yes나 No로 답해요.'],
+   ['reply','Where are you from?','I\'m from Canada.','저는 캐나다에서 왔어요.','I\'m a teacher.','I\'m Sam.','where는 ‘어디’를 묻는 말이에요.'],
+   ['dictate','I\'m from Busan.','저는 부산에서 왔어요.'],
+   ['dictate','No, I\'m not.','아니요.'],
+   ['dictate','What\'s your name?','이름이 뭐예요?'],
+   ['dictate','Are you a teacher?','선생님이세요?'],
+   ['dictate','This is my friend, Sam.','이쪽은 제 친구 샘이에요.']
+  ],
+  grammar:[
+   ['gap','I\'m [a] student.','저는 학생이에요.','an','am','한 사람의 신분을 말할 때 student 앞에 a를 붙여요.'],
+   ['gap','I\'m [from] Busan.','저는 부산에서 왔어요.','a','on','출신을 말할 때 from을 써요.'],
+   ['gap','I\'m [not] a teacher.','저는 선생님이 아니에요.','no','isn\'t','I\'m 뒤에 not을 넣으면 ‘아니에요’가 돼요.'],
+   ['gap','My name [is] Mina.','제 이름은 미나예요.','am','are','주어가 my name이면 is를 써요. am은 I와 함께 써요.'],
+   ['gap','[Are] you Mina?','미나예요?','Am','Is','you에게 물을 때는 Are로 시작해요.'],
+   ['gap','Yes, I [am].','네, 맞아요.','is','are','I와 짝이 되는 말은 am이에요.'],
+   ['gap','I\'m [happy].','저는 행복해요.','a happy','happy a','기분을 나타내는 말 앞에는 a를 붙이지 않아요.'],
+   ['change','I\'m a student.','‘저는 학생이 아니에요’로 바꾼 문장을 고르세요.','I\'m not a student.','저는 학생이 아니에요.','I not am a student.','I\'m no a student.','not은 am 바로 뒤에 와요.'],
+   ['change','You are a teacher.','질문으로 바꾼 문장을 고르세요.','Are you a teacher?','선생님이세요?','You a teacher are?','Is you a teacher?','질문할 때는 are가 you 앞으로 나와요.'],
+   ['change','Are you from Busan?','‘네’라고 답한 문장을 고르세요.','Yes, I am.','네, 맞아요.','Yes, I\'m.','Yes, I are.','짧은 대답에서는 I am을 줄이지 않아요.'],
+   ['build','I\'m a teacher.','저는 선생님이에요.'],
+   ['build','My name is Ben.','제 이름은 벤이에요.'],
+   ['build','I\'m happy today.','저는 오늘 행복해요.'],
+   ['build','Are you a student?','학생이에요?'],
+   ['build','I\'m not from Busan.','저는 부산에서 오지 않았어요.'],
+   ['build','Are you from Canada?','캐나다에서 왔어요?']
+  ],
+  reading:[
+   ['text',0,'미나는 어디에서 왔나요?','부산','서울','캐나다',1],
+   ['text',0,'샘은 무슨 일을 하나요?','선생님','학생','요리사',5],
+   ['text',0,'캐나다에서 온 사람은 누구인가요?','샘','미나','지나',4],
+   ['text',0,'글의 내용과 같은 것은 무엇인가요?','미나는 학생이에요','샘은 학생이에요','코코는 강아지예요',2],
+   ['text',1,'지나는 누구인가요?','선생님','학생','벤의 누나',2],
+   ['text',1,'벤은 누구인가요?','새로 온 학생','선생님','지나의 동생',5],
+   ['text',1,'벤은 어디에서 왔나요?','런던','부산','캐나다',6],
+   ['text',1,'지나가 하지 않은 말은 무엇인가요?','저는 부산에서 왔어요','여기는 우리 반이에요','만나서 반가워요, 벤',3,'지나는 반과 벤을 소개하고 인사했어요. 자기가 어디에서 왔는지는 말하지 않았어요.'],
+   ['match','그는 선생님이에요.','He is a teacher.','He is a new student.','I am a teacher.'],
+   ['match','샘은 캐나다에서 왔어요.','Sam is from Canada.','Ben is from London.','I am from Busan.'],
+   ['match','저는 학생이 아니에요.','I am not a student.','I am a student.','He is a new student.'],
+   ['match','코코는 오늘 기분이 좋아요.','Coco is happy today.','This is my cat, Coco.','This is my class.'],
+   ['build','This is my friend, Sam.','이쪽은 제 친구 샘이에요.'],
+   ['build','He is a new student.','그는 새로 온 학생이에요.'],
+   ['build','My name is Mina.','제 이름은 미나예요.']
+  ]
+ }
+}};
+Object.assign(EXTRA,{"1":{"words":[["bag","가방","It's a bag.","가방이에요."],["cup","컵","It's my cup.","제 컵이에요."],["chair","의자","My bag is on the chair.","제 가방은 의자 위에 있어요."],["pencil","연필","It's a pencil.","연필이에요."],["phone","전화기","My phone is on the desk.","제 전화기는 책상 위에 있어요."],["window","창문","It's a big window.","큰 창문이에요."],["apple","사과","It's an apple.","사과예요."],["umbrella","우산","It's an umbrella.","우산이에요."]],"dialogs":[{"title":"대화 1 · 책상 위 물건 묻기","lines":[["Mina","What's this?","이건 뭐예요?"],["Sam","It's a pencil.","연필이에요."],["Mina","Is it your pencil?","샘 연필이에요?"],["Sam","Yes, it is.","네, 맞아요."],["Mina","Is this your phone, too?","이것도 샘 전화기예요?"],["Sam","No, it isn't. My phone is in my bag.","아니요. 제 전화기는 가방 안에 있어요."]]},{"title":"대화 2 · 우산 찾기","lines":[["Jina","Is this a bag?","이건 가방이에요?"],["Ben","No, it isn't. It's an umbrella.","아니요. 우산이에요."],["Jina","Is it your umbrella?","벤 우산이에요?"],["Ben","No, it's Mina's umbrella.","아니요, 미나 우산이에요."],["Jina","Where is your umbrella?","벤 우산은 어디에 있어요?"],["Ben","It's on the chair.","의자 위에 있어요."]]}],"patterns":[["물건 하나 말하기",[["It's a chair.","의자예요."],["It's a phone.","전화기예요."]],"자음 소리로 시작하는 물건 하나 앞에는 a를 붙여요."],["모음 소리 앞의 an",[["It's an apple.","사과예요."],["It's an umbrella.","우산이에요."]],"apple, umbrella처럼 모음 소리로 시작하면 an을 써요."],["아니라고 말하기",[["It isn't a pencil.","연필이 아니에요."]],"is 뒤에 not을 넣어요. is not은 isn't로 줄여요."],["질문하고 답하기",[["Is it your bag?","당신 가방이에요?"],["Yes, it is.","네, 맞아요."],["No, it isn't.","아니요."]],"질문할 때는 Is가 it 앞으로 나와요."]],"passages":[{"title":"지문 1 · 미나의 책상","lines":[["This is my desk.","이것은 제 책상이에요."],["It is a big desk.","큰 책상이에요."],["My phone is on the desk.","제 전화기는 책상 위에 있어요."],["My cup is on the desk, too.","제 컵도 책상 위에 있어요."],["This is my chair.","이것은 제 의자예요."],["My bag is on the chair.","제 가방은 의자 위에 있어요."],["An apple is in my bag.","제 가방 안에 사과가 하나 있어요."],["It is for my friend, Sam.","제 친구 샘에게 줄 거예요."]]},{"title":"지문 2 · 교실에서 찾은 물건","lines":[["This is my class.","여기는 우리 반이에요."],["A pencil is on my desk.","연필 하나가 제 책상 위에 있어요."],["It isn't my pencil.","그건 제 연필이 아니에요."],["It is Ben's pencil.","그건 벤의 연필이에요."],["An umbrella is on the chair.","우산 하나가 의자 위에 있어요."],["It is Jina's umbrella.","그건 지나의 우산이에요."],["Where is my umbrella?","제 우산은 어디에 있을까요?"],["It is in my bag!","제 가방 안에 있네요!"]]}],"drills":{"vocab":[["pick","가방","bag","cup","pencil"],["pick","컵","cup","chair","phone"],["pick","의자","chair","pencil","window"],["pick","연필","pencil","phone","apple"],["pick","전화기","phone","window","umbrella"],["pick","창문","window","apple","bag"],["pick","사과","apple","umbrella","cup"],["pick","우산","umbrella","bag","chair"],["spell","컵","cup"],["spell","연필","pencil"],["spell","전화기","phone"],["spell","사과","apple"],["spell","우산","umbrella"],["gap","It's my [cup].","제 컵이에요.","chair","ten"],["gap","My bag is on the [chair].","제 가방은 의자 위에 있어요.","cup","pencil"],["gap","It's a [pencil].","연필이에요.","phone","window"],["gap","My [phone] is on the desk.","제 전화기는 책상 위에 있어요.","chair","window"],["gap","It's an [apple].","사과예요.","cup","bag"],["gap","It's an [umbrella].","우산이에요.","phone","chair"]],"listening":[["dialog",0,"미나가 처음 물어본 물건은 무엇인가요?","연필","펜","책",[1]],["dialog",0,"연필은 누구의 것인가요?","샘","미나","지나",[2,3]],["dialog",0,"샘의 전화기는 어디에 있나요?","가방 안","책상 위","의자 위",[5]],["dialog",1,"지나가 가리킨 물건은 무엇인가요?","우산","가방","의자",[1]],["dialog",1,"그 우산은 누구의 것인가요?","미나","벤","지나",[3]],["dialog",1,"벤의 우산은 어디에 있나요?","의자 위","가방 안","책상 위",[5]],["reply","What's this?","It's a cup.","컵이에요.","Yes, it is.","I'm Ben.","what으로 물으면 물건 이름을 말해요."],["reply","Is it a pen?","No, it isn't.","아니요.","It's on the desk.","I'm from Busan.","Is it으로 물으면 Yes나 No로 답해요."],["reply","Where is my book?","It's on the bed.","침대 위에 있어요.","It's a book.","Yes, it is.","where는 ‘어디’를 묻는 말이에요."],["mean","What's this?","이건 뭐예요?","아니요. 제 전화기는 가방 안에 있어요.","아니요. 우산이에요."],["mean","No, it isn't. My phone is in my bag.","아니요. 제 전화기는 가방 안에 있어요.","아니요. 우산이에요.","이건 뭐예요?"],["mean","No, it isn't. It's an umbrella.","아니요. 우산이에요.","이건 뭐예요?","아니요. 제 전화기는 가방 안에 있어요."],["dictate","It's a pencil.","연필이에요."],["dictate","Is it your pencil?","샘 연필이에요?"],["dictate","Yes, it is.","네, 맞아요."],["dictate","Is this your phone, too?","이것도 샘 전화기예요?"],["dictate","Is this a bag?","이건 가방이에요?"]],"grammar":[["gap","It's [a] desk.","책상이에요.","an","am","desk는 자음 소리로 시작해서 a를 써요."],["gap","It's [an] apple.","사과예요.","a","am","apple은 모음 소리로 시작해서 an을 써요."],["gap","It's [an] umbrella.","우산이에요.","a","is","umbrella의 첫소리는 모음이라 an을 써요."],["gap","It [is] a window.","창문이에요.","am","are","it과 짝이 되는 말은 is예요."],["gap","It [isn't] a pen.","펜이 아니에요.","not","no","is not을 줄이면 isn't예요."],["gap","[Is] it your cup?","당신 컵이에요?","Are","Am","it에 대해 물을 때는 Is로 시작해요."],["gap","[What's] this?","이건 뭐예요?","What","Is","What's는 What is의 줄임말이에요."],["change","It's a book.","‘책이 아니에요’로 바꾼 문장을 고르세요.","It isn't a book.","책이 아니에요.","It not is a book.","It's no book a.","is 바로 뒤에 not을 넣어요."],["change","It is a chair.","질문으로 바꾼 문장을 고르세요.","Is it a chair?","의자예요?","It a chair is?","Are it a chair?","질문할 때는 is가 it 앞으로 나와요."],["change","Is it a phone?","‘네’라고 답한 문장을 고르세요.","Yes, it is.","네, 맞아요.","Yes, it's.","Yes, I am.","짧은 대답에서는 it is를 줄이지 않아요."],["build","It's a chair.","의자예요."],["build","It's a phone.","전화기예요."],["build","It's an apple.","사과예요."],["build","It's an umbrella.","우산이에요."],["build","It isn't a pencil.","연필이 아니에요."],["build","Is it your bag?","당신 가방이에요?"]],"reading":[["text",0,"책상 위에 있는 것은 무엇인가요?","전화기와 컵","가방과 사과","책과 연필",[2,3]],["text",0,"가방은 어디에 있나요?","의자 위","책상 위","침대 위",[5]],["text",0,"가방 안에 무엇이 있나요?","사과","컵","전화기",[6]],["text",0,"사과는 누구에게 줄 건가요?","샘","벤","지나",[7]],["text",1,"연필은 누구의 것인가요?","벤","지나","글쓴이",[3]],["text",1,"의자 위에 있는 것은 무엇인가요?","우산","연필","가방",[4]],["text",1,"의자 위 우산은 누구의 것인가요?","지나","벤","샘",[5]],["text",1,"글쓴이의 우산은 어디에 있나요?","가방 안","책상 위","의자 위",[7]],["match","제 전화기는 책상 위에 있어요.","My phone is on the desk.","My cup is on the desk, too.","My bag is on the chair."],["match","이것은 제 의자예요.","This is my chair.","My bag is on the chair.","It is for my friend, Sam."],["match","그건 제 연필이 아니에요.","It isn't my pencil.","It is Ben's pencil.","It is Jina's umbrella."],["match","우산 하나가 의자 위에 있어요.","An umbrella is on the chair.","It is Jina's umbrella.","It is in my bag!"],["build","It is a big desk.","큰 책상이에요."],["build","My cup is on the desk, too.","제 컵도 책상 위에 있어요."],["build","An apple is in my bag.","제 가방 안에 사과가 하나 있어요."]]},"count":{"words":14,"read":3,"qs":10}},"2":{"words":[["brother","오빠·형·남동생","This is my brother, Tom.","이쪽은 제 남동생 톰이에요."],["grandmother","할머니","My grandmother is kind.","우리 할머니는 다정하세요."],["grandfather","할아버지","This is my grandfather.","이분은 우리 할아버지예요."],["baby","아기","The baby is happy.","아기가 기분이 좋아요."],["family","가족","This is my family.","우리 가족이에요."],["photo","사진","This is a family photo.","이건 가족사진이에요."],["tall","키가 큰","My dad is tall.","우리 아빠는 키가 커요."],["kind","친절한, 다정한","My mom is kind.","우리 엄마는 다정해요."]],"dialogs":[{"title":"대화 1 · 가족사진 보기","lines":[["Ben","Is this your family?","미나 가족이에요?"],["Mina","Yes, it is. This is my dad.","네, 맞아요. 이분은 우리 아빠예요."],["Ben","He's tall! Who's this?","키가 크시네요! 이분은 누구예요?"],["Mina","This is my grandmother.","우리 할머니예요."],["Ben","Is this your sister?","이 사람은 언니예요?"],["Mina","No, she isn't. She's my mom!","아니요. 우리 엄마예요!"]]},{"title":"대화 2 · 남동생 소개하기","lines":[["Jina","Sam, this is my brother.","샘, 이쪽은 제 남동생이에요."],["Sam","Nice to meet you. What's your name?","만나서 반가워요. 이름이 뭐예요?"],["Tom","I'm Tom. Nice to meet you, too.","톰이에요. 저도 만나서 반가워요."],["Sam","Are you a student, Tom?","톰은 학생이에요?"],["Tom","Yes, I am. I'm ten.","네, 맞아요. 열 살이에요."],["Jina","He's a good student!","좋은 학생이에요!"]]}],"patterns":[["가족 소개하기",[["This is my brother.","이쪽은 제 남동생이에요."],["This is my grandmother.","이분은 우리 할머니예요."]],"my 뒤에 가족을 부르는 말을 바로 붙여요."],["이름 말하기",[["His name is Tom.","그의 이름은 톰이에요."],["Her name is Jenny.","그녀의 이름은 제니예요."]],"남자의 이름은 his name, 여자의 이름은 her name이에요."],["he와 she로 이어 말하기",[["He is tall.","그는 키가 커요."],["She is kind.","그녀는 다정해요."]],"남자는 he, 여자는 she로 받고 is를 써요."],["질문하고 답하기",[["Who's this?","이분은 누구예요?"],["Is he your brother?","그가 남동생이에요?"],["Yes, he is.","네, 맞아요."]],"Who's는 Who is의 줄임말이에요."]],"passages":[{"title":"지문 1 · 우리 가족","lines":[["This is a family photo.","이건 가족사진이에요."],["This is my dad.","이분은 우리 아빠예요."],["He is tall.","아빠는 키가 커요."],["This is my mom.","이분은 우리 엄마예요."],["She is a teacher.","엄마는 선생님이에요."],["This is my brother, Tom.","이쪽은 제 남동생 톰이에요."],["He is ten.","톰은 열 살이에요."],["I love my family.","저는 우리 가족을 사랑해요."]]},{"title":"지문 2 · 할머니 댁에서","lines":[["This is my grandmother.","이분은 우리 할머니예요."],["Her name is Rose.","할머니 성함은 로즈예요."],["She is very kind.","할머니는 아주 다정하세요."],["This is her house.","여기는 할머니 댁이에요."],["It is big.","집이 커요."],["This is her cat, Max.","얘는 할머니 고양이 맥스예요."],["The baby is my sister, Amy.","아기는 제 여동생 에이미예요."],["Amy is happy today.","에이미는 오늘 기분이 좋아요."]]}],"drills":{"vocab":[["pick","오빠·형·남동생","brother","grandmother","baby"],["pick","할머니","grandmother","grandfather","family"],["pick","할아버지","grandfather","baby","photo"],["pick","아기","baby","family","tall"],["pick","가족","family","photo","kind"],["pick","사진","photo","tall","brother"],["pick","키가 큰","tall","kind","grandmother"],["pick","친절한, 다정한","kind","brother","grandfather"],["spell","할머니","grandmother"],["spell","아기","baby"],["spell","가족","family"],["spell","키가 큰","tall"],["spell","친절한, 다정한","kind"],["gap","My [grandmother] is kind.","우리 할머니는 다정하세요.","photo","baby"],["gap","This is my [grandfather].","이분은 우리 할아버지예요.","baby","photo"],["gap","The [baby] is happy.","아기가 기분이 좋아요.","photo","family"],["gap","This is my [family].","우리 가족이에요.","baby","photo"],["gap","My dad is [tall].","우리 아빠는 키가 커요.","kind","family"],["gap","My mom is [kind].","우리 엄마는 다정해요.","tall","photo"]],"listening":[["dialog",0,"두 사람은 무엇을 보고 있나요?","가족사진","이름표","달력",[0]],["dialog",0,"키가 큰 사람은 누구인가요?","미나의 아빠","미나의 할머니","미나의 엄마",[1,2]],["dialog",0,"벤이 언니라고 생각한 사람은 누구인가요?","미나의 엄마","미나의 할머니","미나의 친구",[4,5]],["dialog",1,"톰은 누구인가요?","지나의 남동생","샘의 남동생","지나의 친구",[0]],["dialog",1,"톰은 몇 살인가요?","열 살","여섯 살","아홉 살",[4]],["dialog",1,"지나는 톰을 어떻게 말하나요?","좋은 학생","키가 큰 학생","새로 온 학생",[5]],["reply","Who's this?","This is my dad.","우리 아빠예요.","It's a photo.","Yes, I am.","who로 물으면 누구인지 말해요."],["reply","What's his name?","His name is Tom.","이름은 톰이에요.","She's my mom.","He's tall.","his name을 물었으니 이름으로 답해요."],["reply","Is she your sister?","Yes, she is.","네, 맞아요.","Yes, he is.","Her name.","she로 물으면 대답에도 she를 써요."],["mean","Yes, it is. This is my dad.","네, 맞아요. 이분은 우리 아빠예요.","키가 크시네요! 이분은 누구예요?","아니요. 우리 엄마예요!"],["mean","He's tall! Who's this?","키가 크시네요! 이분은 누구예요?","아니요. 우리 엄마예요!","네, 맞아요. 이분은 우리 아빠예요."],["mean","No, she isn't. She's my mom!","아니요. 우리 엄마예요!","네, 맞아요. 이분은 우리 아빠예요.","키가 크시네요! 이분은 누구예요?"],["dictate","Is this your family?","미나 가족이에요?"],["dictate","This is my grandmother.","이분은 우리 할머니예요."],["dictate","Is this your sister?","이 사람은 언니예요?"],["dictate","Sam, this is my brother.","샘, 이쪽은 제 남동생이에요."],["dictate","Are you a student, Tom?","톰은 학생이에요?"]],"grammar":[["gap","This is [my] mom.","이분은 우리 엄마예요.","I","a my","‘나의’는 my예요. my와 a를 함께 쓰지 않아요."],["gap","[He] is my dad.","그는 우리 아빠예요.","She","His","아빠는 남자라서 he로 받아요."],["gap","[She] is my sister.","그녀는 제 여동생이에요.","He","Her","여동생은 여자라서 she로 받아요."],["gap","[His] name is Tom.","그의 이름은 톰이에요.","He","Her","‘그의’는 his예요."],["gap","[Her] name is Lisa.","그녀의 이름은 리사예요.","She","His","‘그녀의’는 her예요."],["gap","My brother [is] tall.","제 남동생은 키가 커요.","am","are","한 사람을 말할 때 is를 써요."],["gap","[Who's] this?","이분은 누구예요?","What","How's","누구인지 물을 때 who를 써요."],["change","He is my brother.","질문으로 바꾼 문장을 고르세요.","Is he my brother?","그가 제 남동생인가요?","He my brother is?","Are he my brother?","질문할 때는 is가 he 앞으로 나와요."],["change","She is tall.","‘그녀는 키가 크지 않아요’로 바꾼 문장을 고르세요.","She isn't tall.","그녀는 키가 크지 않아요.","She not tall.","She aren't tall.","is not을 줄이면 isn't예요."],["change","This is my dad. My dad is kind.","둘째 문장을 짧게 바꾼 것을 고르세요.","He is kind.","그는 다정해요.","She is kind.","His is kind.","아빠를 다시 말할 때 he를 써요."],["build","This is my grandmother.","이분은 우리 할머니예요."],["build","His name is Tom.","그의 이름은 톰이에요."],["build","Her name is Jenny.","그녀의 이름은 제니예요."],["build","He is tall.","그는 키가 커요."],["build","She is kind.","그녀는 다정해요."],["build","Is he your brother?","그가 남동생이에요?"]],"reading":[["text",0,"키가 큰 사람은 누구인가요?","아빠","엄마","톰",[1,2]],["text",0,"엄마의 직업은 무엇인가요?","선생님","의사","요리사",[4]],["text",0,"톰은 누구인가요?","글쓴이의 남동생","글쓴이의 아빠","글쓴이의 친구",[5]],["text",0,"톰은 몇 살인가요?","열 살","여섯 살","아홉 살",[6]],["text",1,"로즈는 누구인가요?","할머니","여동생","고양이",[0,1]],["text",1,"할머니는 어떤 분인가요?","다정해요","키가 커요","바빠요",[2]],["text",1,"맥스는 누구인가요?","할머니의 고양이","글쓴이의 동생","할머니의 친구",[5]],["text",1,"에이미는 누구인가요?","글쓴이의 여동생","할머니의 친구","글쓴이의 엄마",[6]],["match","아빠는 키가 커요.","He is tall.","This is my mom.","This is my brother, Tom."],["match","엄마는 선생님이에요.","She is a teacher.","This is my brother, Tom.","I love my family."],["match","할머니는 아주 다정하세요.","She is very kind.","This is her house.","This is her cat, Max."],["match","집이 커요.","It is big.","This is her cat, Max.","Amy is happy today."],["build","This is my dad.","이분은 우리 아빠예요."],["build","This is my mom.","이분은 우리 엄마예요."],["build","He is ten.","톰은 열 살이에요."]]},"count":{"words":14,"read":3,"qs":10}},"3":{"words":[["water","물","I like cold water.","저는 찬물을 좋아해요."],["juice","주스","I like apple juice.","저는 사과 주스를 좋아해요."],["cold","차가운","I like cold milk.","저는 찬 우유를 좋아해요."],["sweet","달콤한","This cake is sweet.","이 케이크는 달아요."],["sugar","설탕","I don't like sugar in my coffee.","저는 커피에 설탕 넣는 걸 좋아하지 않아요."],["bread","빵","I like bread and tea.","저는 빵과 차를 좋아해요."],["fruit","과일","I like fruit.","저는 과일을 좋아해요."],["drink","마시다, 음료","I drink tea at home.","저는 집에서 차를 마셔요."]],"dialogs":[{"title":"대화 1 · 무엇을 좋아해요?","lines":[["Mina","Do you like coffee, Ben?","벤, 커피 좋아해요?"],["Ben","No, I don't. I like tea.","아니요. 저는 차를 좋아해요."],["Mina","Do you like sugar in your tea?","차에 설탕 넣는 걸 좋아해요?"],["Ben","Yes, I do. I like sweet tea.","네. 저는 단 차를 좋아해요."],["Mina","Here is your tea.","차 여기 있어요."],["Ben","Thank you, Mina!","고마워요, 미나!"]]},{"title":"대화 2 · 어떤 주스를 줄까요?","lines":[["Sam","What do you like, Jina?","지나는 뭘 좋아해요?"],["Jina","I like juice.","저는 주스를 좋아해요."],["Sam","Apple juice or orange juice?","사과 주스요, 오렌지 주스요?"],["Jina","Apple juice, please. What do you like?","사과 주스요. 샘은 뭘 좋아해요?"],["Sam","I like cold water.","저는 찬물을 좋아해요."],["Jina","I like cold water, too.","저도 찬물을 좋아해요."]]}],"patterns":[["좋아하는 것 말하기",[["I like bread.","저는 빵을 좋아해요."],["I like cold water.","저는 찬물을 좋아해요."]],"좋아하는 것을 like 바로 뒤에 붙여요."],["좋아하지 않는 것 말하기",[["I don't like coffee.","저는 커피를 좋아하지 않아요."]],"like 앞에 don't를 넣어요."],["다른 사람 말하기",[["My mom likes tea.","우리 엄마는 차를 좋아해요."],["Sam likes milk.","샘은 우유를 좋아해요."]],"엄마나 샘처럼 다른 한 사람을 말할 때는 likes가 돼요."],["질문하고 답하기",[["Do you like fruit?","과일 좋아해요?"],["Yes, I do.","네, 좋아해요."],["No, I don't.","아니요, 안 좋아해요."]],"질문은 Do로 시작하고, 대답도 do나 don't로 해요."]],"passages":[{"title":"지문 1 · 내가 좋아하는 아침","lines":[["I like bread and fruit.","저는 빵과 과일을 좋아해요."],["I like hot coffee, too.","따뜻한 커피도 좋아해요."],["I don't like sugar in my coffee.","커피에 설탕 넣는 건 좋아하지 않아요."],["My sister likes cold milk.","제 여동생은 찬 우유를 좋아해요."],["My dad likes tea.","우리 아빠는 차를 좋아해요."],["He drinks tea every day.","아빠는 매일 차를 마셔요."],["My cat likes milk.","제 고양이는 우유를 좋아해요."],["But water is good for my cat.","하지만 제 고양이에게는 물이 좋아요."]]},{"title":"지문 2 · 친구들과 마시는 음료","lines":[["This is my friend, Ben.","이쪽은 제 친구 벤이에요."],["He likes apple juice.","벤은 사과 주스를 좋아해요."],["He doesn't like coffee.","벤은 커피를 좋아하지 않아요."],["This is Jina.","이쪽은 지나예요."],["She likes sweet tea.","지나는 단 차를 좋아해요."],["I don't like sweet drinks.","저는 단 음료를 좋아하지 않아요."],["I like cold water.","저는 찬물을 좋아해요."],["We all like cake!","우리는 모두 케이크를 좋아해요!"]]}],"drills":{"vocab":[["pick","물","water","juice","sweet"],["pick","주스","juice","cold","sugar"],["pick","차가운","cold","sweet","bread"],["pick","달콤한","sweet","sugar","fruit"],["pick","설탕","sugar","bread","drink"],["pick","빵","bread","fruit","water"],["pick","과일","fruit","drink","juice"],["pick","마시다, 음료","drink","water","cold"],["spell","주스","juice"],["spell","달콤한","sweet"],["spell","설탕","sugar"],["spell","과일","fruit"],["spell","마시다, 음료","drink"],["gap","I like apple [juice].","저는 사과 주스를 좋아해요.","bread","fruit"],["gap","I like [cold] milk.","저는 찬 우유를 좋아해요.","sweet","hot"],["gap","This cake is [sweet].","이 케이크는 달아요.","cold","water"],["gap","I don't like [sugar] in my coffee.","저는 커피에 설탕 넣는 걸 좋아하지 않아요.","bread","juice"],["gap","I like [fruit].","저는 과일을 좋아해요.","sweet","cold"],["gap","I [drink] tea at home.","저는 집에서 차를 마셔요.","bread","sweet"]],"listening":[["dialog",0,"벤이 좋아하는 것은 무엇인가요?","차","커피","우유",[1]],["dialog",0,"벤은 어떤 차를 좋아하나요?","단 차","찬 차","설탕 없는 차",[3]],["dialog",0,"미나가 벤에게 준 것은 무엇인가요?","차","설탕","커피",[4]],["dialog",1,"지나가 고른 주스는 무엇인가요?","사과 주스","오렌지 주스","포도 주스",[3]],["dialog",1,"샘이 좋아하는 것은 무엇인가요?","찬물","따뜻한 물","주스",[4]],["dialog",1,"두 사람이 모두 좋아하는 것은 무엇인가요?","찬물","커피","오렌지 주스",[4,5]],["reply","Do you like milk?","Yes, I do.","네, 좋아해요.","Yes, I am.","It's milk.","Do로 물으면 do로 답해요."],["reply","What do you like?","I like juice.","저는 주스를 좋아해요.","Yes, I do.","I'm Jina.","what으로 물으면 좋아하는 것을 말해요."],["reply","Tea or coffee?","Coffee, please.","커피 주세요.","Yes, please.","No, I'm not.","둘 중 하나를 골라 답해요."],["mean","No, I don't. I like tea.","아니요. 저는 차를 좋아해요.","네. 저는 단 차를 좋아해요.","저는 주스를 좋아해요."],["mean","Yes, I do. I like sweet tea.","네. 저는 단 차를 좋아해요.","저는 주스를 좋아해요.","아니요. 저는 차를 좋아해요."],["mean","I like juice.","저는 주스를 좋아해요.","아니요. 저는 차를 좋아해요.","네. 저는 단 차를 좋아해요."],["dictate","Do you like coffee, Ben?","벤, 커피 좋아해요?"],["dictate","Do you like sugar in your tea?","차에 설탕 넣는 걸 좋아해요?"],["dictate","Here is your tea.","차 여기 있어요."],["dictate","Thank you, Mina!","고마워요, 미나!"],["dictate","What do you like, Jina?","지나는 뭘 좋아해요?"]],"grammar":[["gap","I [like] bread.","저는 빵을 좋아해요.","am like","likes","I 뒤에는 like를 그대로 써요."],["gap","I [don't] like sugar.","저는 설탕을 좋아하지 않아요.","not","am not","‘좋아하지 않아요’는 don't like예요."],["gap","[Do] you like juice?","주스 좋아해요?","Are","Is","좋아하는지 물을 때 Do로 시작해요."],["gap","Yes, I [do].","네, 좋아해요.","am","like do","Do you로 물었으니 do로 답해요."],["gap","No, I [don't].","아니요, 안 좋아해요.","not","am not","부정으로 답할 때 don't를 써요."],["gap","My dad [likes] coffee.","우리 아빠는 커피를 좋아해요.","like","is like","다른 한 사람을 말할 때 likes를 써요."],["gap","What [do] you like?","뭘 좋아해요?","are","is","what 뒤에 do you를 이어요."],["change","I like tea.","‘좋아하지 않아요’로 바꾼 문장을 고르세요.","I don't like tea.","저는 차를 좋아하지 않아요.","I not like tea.","I'm not like tea.","like 앞에 don't를 넣어요."],["change","You like milk.","질문으로 바꾼 문장을 고르세요.","Do you like milk?","우유 좋아해요?","Are you like milk?","Like you milk?","문장 앞에 Do를 넣어요."],["change","I like fruit.","주어를 Mina로 바꾼 문장을 고르세요.","Mina likes fruit.","미나는 과일을 좋아해요.","Mina like fruit.","Mina is like fruit.","한 사람의 이름 뒤에는 likes를 써요."],["build","I like bread.","저는 빵을 좋아해요."],["build","I like cold water.","저는 찬물을 좋아해요."],["build","I don't like coffee.","저는 커피를 좋아하지 않아요."],["build","My mom likes tea.","우리 엄마는 차를 좋아해요."],["build","Sam likes milk.","샘은 우유를 좋아해요."],["build","Do you like fruit?","과일 좋아해요?"]],"reading":[["text",0,"글쓴이가 커피에 넣지 않는 것은 무엇인가요?","설탕","우유","물",[2]],["text",0,"여동생이 좋아하는 것은 무엇인가요?","찬 우유","따뜻한 커피","차",[3]],["text",0,"매일 차를 마시는 사람은 누구인가요?","아빠","여동생","글쓴이",[4,5]],["text",0,"고양이에게 좋은 것은 무엇인가요?","물","우유","주스",[7]],["text",1,"벤이 좋아하는 음료는 무엇인가요?","사과 주스","커피","단 차",[1]],["text",1,"단 차를 좋아하는 사람은 누구인가요?","지나","벤","글쓴이",[3,4]],["text",1,"글쓴이가 좋아하지 않는 것은 무엇인가요?","단 음료","찬물","케이크",[5]],["text",1,"모두가 좋아하는 것은 무엇인가요?","케이크","커피","주스",[7]],["match","커피에 설탕 넣는 건 좋아하지 않아요.","I don't like sugar in my coffee.","My sister likes cold milk.","He drinks tea every day."],["match","우리 아빠는 차를 좋아해요.","My dad likes tea.","He drinks tea every day.","But water is good for my cat."],["match","벤은 커피를 좋아하지 않아요.","He doesn't like coffee.","This is Jina.","I don't like sweet drinks."],["match","지나는 단 차를 좋아해요.","She likes sweet tea.","I don't like sweet drinks.","We all like cake!"],["build","I like hot coffee, too.","따뜻한 커피도 좋아해요."],["build","My sister likes cold milk.","제 여동생은 찬 우유를 좋아해요."],["build","My cat likes milk.","제 고양이는 우유를 좋아해요."]]},"count":{"words":14,"read":3,"qs":10}},"4":{"words":[["wallet","지갑","I have a wallet in my bag.","저는 가방 안에 지갑이 있어요."],["ticket","표","Do you have a ticket?","표가 있으세요?"],["map","지도","I have a map.","저는 지도가 있어요."],["mask","마스크","I have a mask, too.","저도 마스크가 있어요."],["snack","간식","Do you have a snack?","간식 있어요?"],["watch","손목시계","I don't have a watch.","저는 손목시계가 없어요."],["tissue","휴지","Do you have a tissue?","휴지 있어요?"],["need","필요하다","I need a pen.","저는 펜이 필요해요."]],"dialogs":[{"title":"대화 1 · 버스 타기 전에","lines":[["Jina","Do you have your ticket?","표 가지고 있어요?"],["Ben","Yes, I do. It's in my wallet.","네. 지갑 안에 있어요."],["Jina","Do you have a map?","지도도 있어요?"],["Ben","No, I don't. Do you have a map?","아니요. 지나는 지도 있어요?"],["Jina","Yes, I have a map on my phone.","네, 제 전화기에 지도가 있어요."],["Ben","Good! Here is the bus.","잘됐네요! 버스가 왔어요."]]},{"title":"대화 2 · 휴지 좀 있어요?","lines":[["Mina","Oh no! My coffee!","어떡해요! 내 커피!"],["Sam","Do you need a tissue?","휴지 필요해요?"],["Mina","Yes, please. Do you have a tissue?","네, 부탁해요. 휴지 있어요?"],["Sam","Yes, I do. Here you are.","네, 있어요. 여기요."],["Mina","Thank you. Do you have a pen, too?","고마워요. 펜도 있어요?"],["Sam","Sorry, I don't. I have a pencil.","미안해요, 없어요. 연필은 있어요."]]}],"patterns":[["있는 것 말하기",[["I have a wallet.","저는 지갑이 있어요."],["I have two pens.","저는 펜이 두 개 있어요."]],"have 뒤에 물건을 붙여요."],["없는 것 말하기",[["I don't have a map.","저는 지도가 없어요."]],"have 앞에 don't를 넣어요."],["다른 사람 말하기",[["Sam has a watch.","샘은 손목시계가 있어요."]],"다른 한 사람을 말할 때는 has로 바뀌어요."],["질문하고 답하기",[["Do you have a ticket?","표 있어요?"],["Yes, I do.","네, 있어요."],["No, I don't.","아니요, 없어요."]],"질문은 Do you have로 시작해요. 대답에서는 you가 I로 바뀌어요."],["필요한 것 말하기",[["I need a tissue.","저는 휴지가 필요해요."]],"need 뒤에도 물건을 바로 붙여요."]],"passages":[{"title":"지문 1 · 여행 가방","lines":[["I have a big bag.","저는 큰 가방이 있어요."],["My wallet is in the bag.","제 지갑은 가방 안에 있어요."],["My ticket is in my wallet.","제 표는 지갑 안에 있어요."],["I have a book for the bus.","버스에서 읽을 책도 있어요."],["I have a snack, too.","간식도 있어요."],["I don't have a map.","지도는 없어요."],["But Sam has a map.","하지만 샘이 지도를 가지고 있어요."],["Now I need my umbrella!","이제 우산만 있으면 돼요!"]]},{"title":"지문 2 · 엄마의 가방","lines":[["My mom has a small bag.","우리 엄마는 작은 가방이 있어요."],["She has her phone in it.","그 안에 전화기가 있어요."],["She has two keys.","열쇠가 두 개 있어요."],["She has a mask and a tissue.","마스크와 휴지도 있어요."],["She doesn't have a pen.","펜은 없어요."],["I have a pen for her.","제게 엄마가 쓸 펜이 있어요."],["She doesn't have a snack.","간식도 없어요."],["I have an apple for her, too!","엄마에게 줄 사과도 있어요!"]]}],"drills":{"vocab":[["pick","지갑","wallet","ticket","mask"],["pick","표","ticket","map","snack"],["pick","지도","map","mask","watch"],["pick","마스크","mask","snack","tissue"],["pick","간식","snack","watch","need"],["pick","손목시계","watch","tissue","wallet"],["pick","휴지","tissue","need","ticket"],["pick","필요하다","need","wallet","map"],["spell","표","ticket"],["spell","마스크","mask"],["spell","간식","snack"],["spell","휴지","tissue"],["spell","필요하다","need"],["gap","Do you have a [ticket]?","표가 있으세요?","watch","tissue"],["gap","I have a [map].","저는 지도가 있어요.","snack","mask"],["gap","I have a [mask], too.","저도 마스크가 있어요.","map","wallet"],["gap","Do you have a [snack]?","간식 있어요?","map","watch"],["gap","Do you have a [tissue]?","휴지 있어요?","map","wallet"],["gap","I [need] a pen.","저는 펜이 필요해요.","map","snack"]],"listening":[["dialog",0,"벤의 표는 어디에 있나요?","지갑 안","전화기 안","책 안",[1]],["dialog",0,"벤에게 없는 것은 무엇인가요?","지도","표","지갑",[2,3]],["dialog",0,"지나의 지도는 어디에 있나요?","전화기","가방","지갑",[4]],["dialog",1,"미나에게 먼저 필요한 것은 무엇인가요?","휴지","펜","컵",[1,2]],["dialog",1,"샘에게 없는 것은 무엇인가요?","펜","휴지","연필",[4,5]],["dialog",1,"샘이 가지고 있는 것은 무엇인가요?","연필","펜","지도",[5]],["reply","Do you have a key?","Yes, I do.","네, 있어요.","Yes, I am.","It's a key.","Do로 물으면 do로 답해요."],["reply","What do you need?","I need a pen.","펜이 필요해요.","Yes, I need.","No, I don't.","what으로 물으면 필요한 물건을 말해요."],["reply","Do you have a pen?","Sorry, I don't.","미안해요, 없어요.","Sorry, I'm not.","You're a pen.","없을 때는 I don't로 답해요."],["mean","Yes, I do. It's in my wallet.","네. 지갑 안에 있어요.","아니요. 지나는 지도 있어요?","네, 제 전화기에 지도가 있어요."],["mean","No, I don't. Do you have a map?","아니요. 지나는 지도 있어요?","네, 제 전화기에 지도가 있어요.","네. 지갑 안에 있어요."],["mean","Yes, I have a map on my phone.","네, 제 전화기에 지도가 있어요.","네. 지갑 안에 있어요.","아니요. 지나는 지도 있어요?"],["dictate","Do you have your ticket?","표 가지고 있어요?"],["dictate","Do you have a map?","지도도 있어요?"],["dictate","Do you need a tissue?","휴지 필요해요?"],["dictate","I have a wallet.","저는 지갑이 있어요."],["dictate","I have two pens.","저는 펜이 두 개 있어요."]],"grammar":[["gap","I [have] a key.","저는 열쇠가 있어요.","has","am have","I 뒤에는 have를 써요."],["gap","[Do] you have a pen?","펜 있어요?","Are","Is","가지고 있는지 물을 때 Do로 시작해요."],["gap","I [don't] have a cup.","저는 컵이 없어요.","not","am not","have 앞에 don't를 넣어요."],["gap","Yes, I [do].","네, 있어요.","am","is","Do you로 물었으니 do로 답해요."],["gap","Mina [has] a big bag.","미나는 큰 가방이 있어요.","have","is have","다른 한 사람을 말할 때 has를 써요."],["gap","Do you [have] a snack?","간식 있어요?","has","having","Do you 뒤에는 have를 써요."],["gap","I [need] a ticket.","저는 표가 필요해요.","am need","needs","I 뒤에는 need를 그대로 써요."],["change","I have a watch.","‘없어요’로 바꾼 문장을 고르세요.","I don't have a watch.","저는 손목시계가 없어요.","I not have a watch.","I don't has a watch.","have 앞에 don't를 넣어요."],["change","You have a mask.","질문으로 바꾼 문장을 고르세요.","Do you have a mask?","마스크 있어요?","Are you have a mask?","Do you has a mask?","문장 앞에 Do를 넣어요."],["change","I have a wallet.","주어를 Ben으로 바꾼 문장을 고르세요.","Ben has a wallet.","벤은 지갑이 있어요.","Ben have a wallet.","Ben is a wallet.","한 사람의 이름 뒤에는 has를 써요."],["build","I have a wallet.","저는 지갑이 있어요."],["build","I have two pens.","저는 펜이 두 개 있어요."],["build","I don't have a map.","저는 지도가 없어요."],["build","Sam has a watch.","샘은 손목시계가 있어요."],["build","Do you have a ticket?","표 있어요?"],["build","I need a tissue.","저는 휴지가 필요해요."]],"reading":[["text",0,"표는 어디에 있나요?","지갑 안","책 안","전화기 안",[2]],["text",0,"책은 어디에서 읽을 건가요?","버스","집","교실",[3]],["text",0,"지도를 가지고 있는 사람은 누구인가요?","샘","글쓴이","벤",[6]],["text",0,"글쓴이에게 아직 필요한 것은 무엇인가요?","우산","간식","지갑",[7]],["text",1,"엄마의 가방은 어떤가요?","작아요","커요","무거워요",[0]],["text",1,"엄마는 열쇠가 몇 개 있나요?","두 개","한 개","세 개",[2]],["text",1,"엄마에게 없는 것은 무엇인가요?","펜","마스크","전화기",[4]],["text",1,"글쓴이가 엄마에게 줄 것은 무엇인가요?","펜과 사과","열쇠와 휴지","책과 컵",[5,7]],["match","제 표는 지갑 안에 있어요.","My ticket is in my wallet.","I have a book for the bus.","I don't have a map."],["match","간식도 있어요.","I have a snack, too.","I don't have a map.","Now I need my umbrella!"],["match","열쇠가 두 개 있어요.","She has two keys.","She has a mask and a tissue.","I have a pen for her."],["match","펜은 없어요.","She doesn't have a pen.","I have a pen for her.","I have an apple for her, too!"],["build","My wallet is in the bag.","제 지갑은 가방 안에 있어요."],["build","I have a book for the bus.","버스에서 읽을 책도 있어요."],["build","But Sam has a map.","하지만 샘이 지도를 가지고 있어요."]]},"count":{"words":14,"read":3,"qs":10}},"5":{"words":[["hat","모자","How much is this hat?","이 모자는 얼마예요?"],["shoes","신발","How much are these shoes?","이 신발은 얼마예요?"],["four","숫자 4","It's four dollars.","4달러예요."],["five","숫자 5","It's five dollars.","5달러예요."],["twenty","숫자 20","It's twenty dollars.","20달러예요."],["cheap","값이 싼","This cup is cheap.","이 컵은 싸요."],["expensive","비싼","This bag is expensive.","이 가방은 비싸요."],["price","가격","It's a good price.","좋은 가격이에요."]],"dialogs":[{"title":"대화 1 · 모자 사기","lines":[["Clerk","Hello. Can I help you?","안녕하세요. 도와드릴까요?"],["Mina","Yes, please. How much is this hat?","네. 이 모자는 얼마예요?"],["Clerk","It's twenty dollars.","20달러예요."],["Mina","Oh, that's expensive. How much is that hat?","아, 비싸네요. 저 모자는 얼마예요?"],["Clerk","It's five dollars.","5달러예요."],["Mina","That's a good price. I'll take it.","좋은 가격이네요. 그걸로 할게요."]]},{"title":"대화 2 · 신발 가격 묻기","lines":[["Ben","Excuse me. How much are these shoes?","실례합니다. 이 신발은 얼마예요?"],["Clerk","They're fifteen dollars.","15달러예요."],["Ben","And how much is this shirt?","이 셔츠는 얼마예요?"],["Clerk","It's ten dollars.","10달러예요."],["Ben","I'll take the shoes, please.","신발로 할게요."],["Clerk","Thank you. Here you are.","감사합니다. 여기 있어요."]]}],"patterns":[["한 개의 가격 묻기",[["How much is this hat?","이 모자는 얼마예요?"],["How much is that bag?","저 가방은 얼마예요?"]],"물건이 하나면 is를 써요."],["여러 개의 가격 묻기",[["How much are these shoes?","이 신발은 얼마예요?"]],"신발처럼 두 짝이 한 쌍인 것은 여러 개로 봐서 are와 these를 써요."],["가격 말하기",[["It's one dollar.","1달러예요."],["It's five dollars.","5달러예요."],["They're twenty dollars.","20달러예요."]],"1달러만 dollar, 2달러부터는 dollars예요."],["느낌 말하고 사기",[["That's expensive.","비싸네요."],["I'll take it.","그걸로 할게요."]],"가격을 들은 뒤 이렇게 이어 말해요."]],"passages":[{"title":"지문 1 · 토요일 벼룩시장","lines":[["Welcome to our small market!","우리 작은 장터에 오신 걸 환영해요!"],["These books are two dollars.","이 책들은 2달러예요."],["This cup is one dollar.","이 컵은 1달러예요."],["This chair is twenty dollars.","이 의자는 20달러예요."],["It is big and very good.","크고 아주 좋아요."],["These shoes are five dollars.","이 신발은 5달러예요."],["They are cheap!","싸요!"],["Please come and see.","오셔서 구경하세요."]]},{"title":"지문 2 · 새 가방 사기","lines":[["I need a new bag.","저는 새 가방이 필요해요."],["This green bag is nice.","이 초록색 가방이 좋아요."],["How much is it?","얼마일까요?"],["It is fifty dollars.","50달러예요."],["That is expensive.","비싸네요."],["That small bag is fifteen dollars.","저 작은 가방은 15달러예요."],["I like it, and it is a good price.","마음에 들고 가격도 좋아요."],["I'll take the small bag.","작은 가방으로 할게요."]]}],"drills":{"vocab":[["pick","모자","hat","shoes","five"],["pick","신발","shoes","four","twenty"],["pick","숫자 4","four","five","cheap"],["pick","숫자 5","five","twenty","expensive"],["pick","숫자 20","twenty","cheap","price"],["pick","값이 싼","cheap","expensive","hat"],["pick","비싼","expensive","price","shoes"],["pick","가격","price","hat","four"],["spell","신발","shoes"],["spell","숫자 5","five"],["spell","숫자 20","twenty"],["spell","비싼","expensive"],["spell","가격","price"],["gap","How much are these [shoes]?","이 신발은 얼마예요?","price","cheap"],["gap","It's [four] dollars.","4달러예요.","five","three"],["gap","It's [five] dollars.","5달러예요.","four","twenty"],["gap","It's [twenty] dollars.","20달러예요.","five","four"],["gap","This bag is [expensive].","이 가방은 비싸요.","cheap","twenty"],["gap","It's a good [price].","좋은 가격이에요.","hat","shoes"]],"listening":[["dialog",0,"처음 물어본 모자는 얼마인가요?","20달러","5달러","10달러",[2]],["dialog",0,"미나는 처음 모자를 어떻게 생각했나요?","비싸다","싸다","작다",[3]],["dialog",0,"미나가 산 모자는 얼마인가요?","5달러","20달러","3달러",[4,5]],["dialog",1,"신발은 얼마인가요?","15달러","10달러","5달러",[1]],["dialog",1,"10달러인 물건은 무엇인가요?","셔츠","신발","모자",[2,3]],["dialog",1,"벤이 산 것은 무엇인가요?","신발","셔츠","가방",[4]],["reply","How much is this cup?","It's four dollars.","4달러예요.","It's a cup.","Yes, it is.","how much로 물으면 가격을 말해요."],["reply","Can I help you?","Yes, please.","네, 부탁해요.","I'm fine, please.","It's cheap.","도움이 필요하면 Yes, please로 답해요."],["reply","It's five dollars.","I'll take it.","그걸로 할게요.","Yes, I am.","How are you?","가격을 듣고 사겠다고 말할 수 있어요."],["mean","Hello. Can I help you?","안녕하세요. 도와드릴까요?","네. 이 모자는 얼마예요?","아, 비싸네요. 저 모자는 얼마예요?"],["mean","Yes, please. How much is this hat?","네. 이 모자는 얼마예요?","아, 비싸네요. 저 모자는 얼마예요?","안녕하세요. 도와드릴까요?"],["mean","Oh, that's expensive. How much is that hat?","아, 비싸네요. 저 모자는 얼마예요?","안녕하세요. 도와드릴까요?","네. 이 모자는 얼마예요?"],["dictate","It's twenty dollars.","20달러예요."],["dictate","It's five dollars.","5달러예요."],["dictate","They're fifteen dollars.","15달러예요."],["dictate","And how much is this shirt?","이 셔츠는 얼마예요?"],["dictate","It's ten dollars.","10달러예요."]],"grammar":[["gap","How [much] is this cup?","이 컵은 얼마예요?","many","price","가격은 how much로 물어요."],["gap","How much [is] that shirt?","저 셔츠는 얼마예요?","are","do","셔츠 하나라서 is를 써요."],["gap","How much [are] these shoes?","이 신발은 얼마예요?","is","am","these shoes는 여러 개라서 are를 써요."],["gap","It's ten [dollars].","10달러예요.","dollar","a dollar","2달러부터는 끝에 s를 붙여요."],["gap","It's one [dollar].","1달러예요.","dollars","a dollars","1달러에는 s를 붙이지 않아요."],["gap","[They're] five dollars.","(신발이) 5달러예요.","Its","He's","여러 개를 가리킬 때 they를 써요."],["gap","I'll [take] it.","그걸로 할게요.","takes","taking","I'll 뒤에는 take를 그대로 써요."],["change","How much is this hat?","this hat을 these hats로 바꾼 문장을 고르세요.","How much are these hats?","이 모자들은 얼마예요?","How much is these hats?","How many are these hats?","여러 개가 되면 is도 are로 바뀌어요."],["change","It's one dollar.","3달러로 바꾼 문장을 고르세요.","It's three dollars.","3달러예요.","It's three dollar.","It's dollars three.","숫자 뒤에 dollars를 붙여요."],["change","That's cheap.","‘비싸네요’로 바꾼 문장을 고르세요.","That's expensive.","비싸네요.","That's a expensive.","That expensive is.","expensive만 있을 때는 앞에 a를 붙이지 않아요."],["build","How much is that bag?","저 가방은 얼마예요?"],["build","How much are these shoes?","이 신발은 얼마예요?"],["build","It's one dollar.","1달러예요."],["build","It's five dollars.","5달러예요."],["build","They're twenty dollars.","20달러예요."],["build","I'll take it.","그걸로 할게요."]],"reading":[["text",0,"1달러인 물건은 무엇인가요?","컵","책","신발",[2]],["text",0,"가장 비싼 물건은 무엇인가요?","의자","신발","컵",[3]],["text",0,"신발은 얼마인가요?","5달러","2달러","20달러",[5]],["text",0,"의자는 어떤가요?","크고 좋아요","작고 싸요","낡았어요",[4]],["text",1,"글쓴이에게 필요한 것은 무엇인가요?","새 가방","새 신발","새 모자",[0]],["text",1,"초록색 가방은 얼마인가요?","50달러","15달러","5달러",[3]],["text",1,"초록색 가방을 사지 않은 이유는 무엇인가요?","비싸서","작아서","색이 싫어서",[4]],["text",1,"글쓴이가 고른 가방은 얼마인가요?","15달러","50달러","20달러",[5,7]],["match","이 컵은 1달러예요.","This cup is one dollar.","This chair is twenty dollars.","These shoes are five dollars."],["match","크고 아주 좋아요.","It is big and very good.","These shoes are five dollars.","Please come and see."],["match","얼마일까요?","How much is it?","It is fifty dollars.","That small bag is fifteen dollars."],["match","비싸네요.","That is expensive.","That small bag is fifteen dollars.","I'll take the small bag."],["build","These books are two dollars.","이 책들은 2달러예요."],["build","This chair is twenty dollars.","이 의자는 20달러예요."],["build","They are cheap!","싸요!"]]},"count":{"words":14,"read":3,"qs":10}},"6":{"words":[["now","지금","What time is it now?","지금 몇 시예요?"],["noon","정오, 낮 12시","I have lunch at noon.","저는 정오에 점심을 먹어요."],["thirty","숫자 30","It's nine thirty.","9시 30분이에요."],["early","이른, 일찍","You're early today.","오늘 일찍 왔네요."],["clock","시계","The clock is on the wall.","시계는 벽에 걸려 있어요."],["minute","분, 잠깐","Wait a minute, please.","잠깐만 기다려 주세요."],["morning","아침, 오전","It's eight in the morning.","오전 8시예요."],["evening","저녁","It's seven in the evening.","저녁 7시예요."]],"dialogs":[{"title":"대화 1 · 영화 시간","lines":[["Sam","What time is it now?","지금 몇 시예요?"],["Mina","It's six thirty.","6시 30분이에요."],["Sam","What time is the movie?","영화는 몇 시예요?"],["Mina","It's at seven o'clock.","7시예요."],["Sam","Good. We're early.","좋아요. 우리가 일찍 왔네요."],["Mina","Yes. Let's have some coffee.","네. 커피 마셔요."]]},{"title":"대화 2 · 수업에 늦었어요","lines":[["Ben","Is it nine o'clock?","지금 9시예요?"],["Jina","No, it's nine thirty.","아니요, 9시 30분이에요."],["Ben","Oh no! I'm late!","어떡해요! 늦었어요!"],["Jina","What time is your class?","수업이 몇 시예요?"],["Ben","It's at nine.","9시예요."],["Jina","Take my umbrella and go!","제 우산 가지고 가요!"]]}],"patterns":[["정각 말하기",[["It's three o'clock.","3시예요."]],"딱 떨어지는 시각에는 o'clock을 붙일 수 있어요."],["분까지 말하기",[["It's nine thirty.","9시 30분이에요."],["It's ten fifteen.","10시 15분이에요."]],"시와 분을 차례로 읽고 o'clock은 붙이지 않아요."],["시작 시각 말하기",[["The class is at six.","수업은 6시예요."],["The movie is at seven thirty.","영화는 7시 30분이에요."]],"수업이나 영화의 시각 앞에는 at을 써요."],["이르다, 늦다",[["I'm late.","저 늦었어요."],["We're early.","우리가 일찍 왔어요."]],"사람을 주어로 말해요."],["시각 묻기",[["What time is the movie?","영화는 몇 시예요?"]],"무엇의 시각인지 뒤에 붙여요."]],"passages":[{"title":"지문 1 · 오늘의 시간표","lines":[["It's eight in the morning.","오전 8시예요."],["My first class is at nine.","첫 수업은 9시예요."],["I have lunch at noon.","정오에 점심을 먹어요."],["My English class is at two thirty.","영어 수업은 2시 30분이에요."],["I go home at four.","4시에 집에 가요."],["My brother comes home at six.","남동생은 6시에 집에 와요."],["We have dinner at seven.","우리는 7시에 저녁을 먹어요."],["It's a busy day!","바쁜 하루예요!"]]},{"title":"지문 2 · 기차역에서","lines":[["It's ten fifteen now.","지금은 10시 15분이에요."],["The clock is on the wall.","시계는 벽에 걸려 있어요."],["My train is at ten thirty.","제 기차는 10시 30분이에요."],["I'm not late.","저는 늦지 않았어요."],["I have fifteen minutes.","15분이 있어요."],["My friend Ben isn't here.","친구 벤이 아직 없어요."],["Ben is late!","벤이 늦네요!"],["Oh, he's here now.","아, 이제 왔어요."]]}],"drills":{"vocab":[["pick","지금","now","noon","early"],["pick","정오, 낮 12시","noon","thirty","clock"],["pick","숫자 30","thirty","early","minute"],["pick","이른, 일찍","early","clock","morning"],["pick","시계","clock","minute","evening"],["pick","분, 잠깐","minute","morning","now"],["pick","아침, 오전","morning","evening","noon"],["pick","저녁","evening","now","thirty"],["spell","정오, 낮 12시","noon"],["spell","이른, 일찍","early"],["spell","시계","clock"],["spell","아침, 오전","morning"],["spell","저녁","evening"],["gap","I have lunch at [noon].","저는 정오에 점심을 먹어요.","now","early"],["gap","It's nine [thirty].","9시 30분이에요.","clock","noon"],["gap","You're [early] today.","오늘 일찍 왔네요.","clock","noon"],["gap","The [clock] is on the wall.","시계는 벽에 걸려 있어요.","minute","noon"],["gap","It's eight in the [morning].","오전 8시예요.","early","clock"],["gap","It's seven in the [evening].","저녁 7시예요.","early","clock"]],"listening":[["dialog",0,"지금은 몇 시인가요?","6시 30분","7시","7시 30분",[1]],["dialog",0,"영화는 몇 시에 시작하나요?","7시","6시","8시",[3]],["dialog",0,"두 사람은 어떤가요?","일찍 왔어요","늦었어요","길을 잃었어요",[4]],["dialog",1,"지금은 몇 시인가요?","9시 30분","9시","10시",[1]],["dialog",1,"벤의 수업은 몇 시인가요?","9시","9시 30분","10시",[4]],["dialog",1,"지나가 벤에게 준 것은 무엇인가요?","우산","시계","책",[5]],["reply","What time is it?","It's ten o'clock.","10시예요.","It's a clock.","At home.","시각을 물었으니 It's 뒤에 시각을 말해요."],["reply","What time is the class?","It's at three.","3시예요.","It's three dollars.","Yes, it is.","행사 시각에는 at을 써요."],["reply","Are we late?","No, we're early.","아니요, 일찍 왔어요.","It's a clock.","At nine.","Are we로 물으면 Yes나 No로 답해요."],["mean","Good. We're early.","좋아요. 우리가 일찍 왔네요.","네. 커피 마셔요.","아니요, 9시 30분이에요."],["mean","Yes. Let's have some coffee.","네. 커피 마셔요.","아니요, 9시 30분이에요.","좋아요. 우리가 일찍 왔네요."],["mean","No, it's nine thirty.","아니요, 9시 30분이에요.","좋아요. 우리가 일찍 왔네요.","네. 커피 마셔요."],["dictate","What time is it now?","지금 몇 시예요?"],["dictate","It's six thirty.","6시 30분이에요."],["dictate","What time is the movie?","영화는 몇 시예요?"],["dictate","It's at seven o'clock.","7시예요."],["dictate","Is it nine o'clock?","지금 9시예요?"]],"grammar":[["gap","What [time] is it?","지금 몇 시예요?","clock","hour","시각은 what time으로 물어요."],["gap","[It's] four o'clock.","4시예요.","Is","This","시각을 말할 때 It's로 시작해요."],["gap","It's eight [thirty].","8시 30분이에요.","thirty o'clock","o'clock thirty","분이 있으면 o'clock을 붙이지 않아요."],["gap","The class is [at] six.","수업은 6시예요.","on","to","시각 앞에는 at을 써요."],["gap","What time [is] the movie?","영화는 몇 시예요?","are","am","the movie는 하나라서 is를 써요."],["gap","[I'm] late.","저 늦었어요.","I","My","late 앞에는 am이 필요해요."],["gap","It's seven in the [evening].","저녁 7시예요.","early","clock","하루 중 때를 in the 뒤에 말해요."],["change","It is five o'clock.","질문으로 바꾼 문장을 고르세요.","Is it five o'clock?","5시예요?","It five o'clock is?","Are it five o'clock?","질문할 때는 is가 it 앞으로 나와요."],["change","It's six o'clock.","6시 30분으로 바꾼 문장을 고르세요.","It's six thirty.","6시 30분이에요.","It's six o'clock thirty.","It's thirty six.","시, 분 순서로 말해요."],["change","We're late.","‘우리는 늦지 않았어요’로 바꾼 문장을 고르세요.","We aren't late.","우리는 늦지 않았어요.","We isn't late.","We don't late.","are not을 줄이면 aren't예요."],["build","It's three o'clock.","3시예요."],["build","It's nine thirty.","9시 30분이에요."],["build","It's ten fifteen.","10시 15분이에요."],["build","The class is at six.","수업은 6시예요."],["build","The movie is at seven thirty.","영화는 7시 30분이에요."],["build","What time is the movie?","영화는 몇 시예요?"]],"reading":[["text",0,"첫 수업은 몇 시인가요?","9시","8시","12시",[1]],["text",0,"점심은 언제 먹나요?","정오","2시 30분","4시",[2]],["text",0,"영어 수업은 몇 시인가요?","2시 30분","2시","12시 30분",[3]],["text",0,"6시에 집에 오는 사람은 누구인가요?","남동생","글쓴이","엄마",[5]],["text",1,"지금은 몇 시인가요?","10시 15분","10시 30분","11시",[0]],["text",1,"시계는 어디에 있나요?","벽","책상 위","가방 안",[1]],["text",1,"기차는 몇 시인가요?","10시 30분","10시 15분","10시",[2]],["text",1,"늦은 사람은 누구인가요?","벤","글쓴이","샘",[6]],["match","정오에 점심을 먹어요.","I have lunch at noon.","My English class is at two thirty.","My brother comes home at six."],["match","4시에 집에 가요.","I go home at four.","My brother comes home at six.","It's a busy day!"],["match","제 기차는 10시 30분이에요.","My train is at ten thirty.","I'm not late.","My friend Ben isn't here."],["match","15분이 있어요.","I have fifteen minutes.","My friend Ben isn't here.","Oh, he's here now."],["build","My first class is at nine.","첫 수업은 9시예요."],["build","My English class is at two thirty.","영어 수업은 2시 30분이에요."],["build","We have dinner at seven.","우리는 7시에 저녁을 먹어요."]]},"count":{"words":14,"read":3,"qs":10}},"7":{"words":[["windy","바람이 부는","It's windy today.","오늘은 바람이 불어요."],["cloudy","흐린","It's cloudy this morning.","오늘 아침은 흐려요."],["warm","따뜻한","It's warm inside.","안은 따뜻해요."],["snow","눈, 눈이 오다","I like snow.","저는 눈을 좋아해요."],["weather","날씨","How's the weather?","날씨가 어때요?"],["outside","바깥에","It's hot outside.","밖은 더워요."],["jacket","재킷","Take a jacket.","재킷을 가져가세요."],["today","오늘","It's sunny today.","오늘은 맑아요."]],"dialogs":[{"title":"대화 1 · 공원에 갈까요?","lines":[["Mina","How's the weather today?","오늘 날씨 어때요?"],["Ben","It's sunny and warm.","맑고 따뜻해요."],["Mina","Great! Let's go to the park.","좋네요! 공원에 가요."],["Ben","Good idea. Do I need a jacket?","좋은 생각이에요. 재킷이 필요할까요?"],["Mina","Yes. It's windy at the park.","네. 공원은 바람이 불어요."],["Ben","Okay. I have my jacket.","알겠어요. 재킷 챙겼어요."]]},{"title":"대화 2 · 다른 도시의 날씨","lines":[["Sam","Hi, Jina! How's the weather in Busan?","안녕, 지나! 부산 날씨 어때요?"],["Jina","It's rainy. How's the weather in London?","비가 와요. 런던 날씨는 어때요?"],["Sam","It's cloudy, but it isn't rainy.","흐리지만 비는 안 와요."],["Jina","Is it cold?","추워요?"],["Sam","Yes, it's very cold.","네, 아주 추워요."],["Jina","Wear a coat, Sam!","외투 입어요, 샘!"]]}],"patterns":[["날씨 말하기",[["It's windy today.","오늘은 바람이 불어요."],["It's warm inside.","안은 따뜻해요."]],"날씨를 나타내는 말 앞에는 a가 없어요."],["두 가지 함께 말하기",[["It's sunny and warm.","맑고 따뜻해요."],["It's sunny, but it's cold.","맑지만 추워요."]],"비슷하면 and, 반대되면 but으로 이어요."],["아니라고 말하기",[["It isn't rainy.","비가 오지 않아요."]],"is 뒤에 not을 넣어요."],["날씨 묻기",[["How's the weather in Seoul?","서울 날씨는 어때요?"],["Is it hot outside?","밖이 더워요?"]],"How's는 How is의 줄임말이에요."],["챙기라고 말하기",[["Take an umbrella.","우산을 가져가세요."]],"동사로 바로 시작하면 ‘~하세요’라는 뜻이에요."]],"passages":[{"title":"지문 1 · 비 오는 날","lines":[["It's rainy today.","오늘은 비가 와요."],["It's windy, too.","바람도 불어요."],["I have a green umbrella.","저는 초록색 우산이 있어요."],["My sister has a big coat.","제 여동생은 큰 외투가 있어요."],["It's cold outside.","밖은 추워요."],["But it's warm at home.","하지만 집은 따뜻해요."],["We drink hot tea.","우리는 따뜻한 차를 마셔요."],["I like rainy days.","저는 비 오는 날이 좋아요."]]},{"title":"지문 2 · 주말 날씨 안내","lines":[["Good morning! Here is the weekend weather.","좋은 아침입니다! 주말 날씨를 알려 드립니다."],["On Saturday, it's cloudy in the morning.","토요일은 오전에 흐립니다."],["It's sunny in the afternoon.","오후에는 맑습니다."],["It's warm, so you don't need a coat.","따뜻해서 외투는 필요 없습니다."],["On Sunday, it's very cold.","일요일은 아주 춥습니다."],["There is snow in the evening.","저녁에는 눈이 옵니다."],["Please take a hat and a coat.","모자와 외투를 챙기세요."],["Have a good weekend!","좋은 주말 보내세요!"]]}],"drills":{"vocab":[["pick","바람이 부는","windy","cloudy","snow"],["pick","흐린","cloudy","warm","weather"],["pick","따뜻한","warm","snow","outside"],["pick","눈, 눈이 오다","snow","weather","jacket"],["pick","날씨","weather","outside","today"],["pick","바깥에","outside","jacket","windy"],["pick","재킷","jacket","today","cloudy"],["pick","오늘","today","windy","warm"],["spell","흐린","cloudy"],["spell","눈, 눈이 오다","snow"],["spell","날씨","weather"],["spell","재킷","jacket"],["spell","오늘","today"],["gap","It's [cloudy] this morning.","오늘 아침은 흐려요.","snow","jacket"],["gap","It's [warm] inside.","안은 따뜻해요.","snow","jacket"],["gap","I like [snow].","저는 눈을 좋아해요.","warm","cloudy"],["gap","How's the [weather]?","날씨가 어때요?","warm","windy"],["gap","Take a [jacket].","재킷을 가져가세요.","weather","warm"],["gap","It's sunny [today].","오늘은 맑아요.","jacket","weather"]],"listening":[["dialog",0,"오늘 날씨는 어떤가요?","맑고 따뜻해요","흐리고 추워요","비가 와요",[1]],["dialog",0,"두 사람은 어디에 가나요?","공원","가게","학교",[2]],["dialog",0,"재킷이 필요한 이유는 무엇인가요?","바람이 불어서","비가 와서","눈이 와서",[3,4]],["dialog",1,"부산의 날씨는 어떤가요?","비가 와요","맑아요","눈이 와요",[1]],["dialog",1,"런던의 날씨는 어떤가요?","흐리고 추워요","맑고 더워요","비가 오고 따뜻해요",[2,4]],["dialog",1,"지나가 샘에게 권한 것은 무엇인가요?","외투 입기","우산 사기","집에 가기",[5]],["reply","How's the weather?","It's cloudy.","흐려요.","I'm fine.","It's a coat.","날씨를 물었으니 It's 뒤에 날씨를 말해요."],["reply","Is it cold outside?","No, it's warm.","아니요, 따뜻해요.","Yes, I am.","It's outside.","Is it으로 물으면 Yes나 No로 답해요."],["reply","It's rainy today.","Take an umbrella.","우산을 가져가세요.","It's six o'clock.","I'm rainy.","비가 온다는 말에 어울리는 조언이에요."],["mean","Great! Let's go to the park.","좋네요! 공원에 가요.","좋은 생각이에요. 재킷이 필요할까요?","네. 공원은 바람이 불어요."],["mean","Good idea. Do I need a jacket?","좋은 생각이에요. 재킷이 필요할까요?","네. 공원은 바람이 불어요.","좋네요! 공원에 가요."],["mean","Yes. It's windy at the park.","네. 공원은 바람이 불어요.","좋네요! 공원에 가요.","좋은 생각이에요. 재킷이 필요할까요?"],["dictate","How's the weather today?","오늘 날씨 어때요?"],["dictate","It's sunny and warm.","맑고 따뜻해요."],["dictate","It's cloudy, but it isn't rainy.","흐리지만 비는 안 와요."],["dictate","Is it cold?","추워요?"],["dictate","Yes, it's very cold.","네, 아주 추워요."]],"grammar":[["gap","[It's] cloudy today.","오늘은 흐려요.","Is","Today's","날씨는 It's로 시작해요."],["gap","It's [windy] today.","오늘은 바람이 불어요.","wind","a windy","날씨를 나타낼 때 windy를 써요."],["gap","[How's] the weather?","날씨가 어때요?","What's","Who's","날씨가 어떤지 물을 때 how를 써요."],["gap","[Is] it cold outside?","밖이 추워요?","Are","Does","it에 대해 물을 때 Is로 시작해요."],["gap","It's sunny, [but] it's cold.","맑지만 추워요.","or","so","반대되는 내용은 but으로 이어요."],["gap","It [isn't] rainy.","비가 오지 않아요.","not","don't","is not을 줄이면 isn't예요."],["gap","[Take] a jacket.","재킷을 가져가세요.","Taking","Takes","‘~하세요’라고 할 때 동사를 그대로 써요."],["change","It is warm today.","질문으로 바꾼 문장을 고르세요.","Is it warm today?","오늘 따뜻해요?","It warm is today?","Does it warm today?","질문할 때는 is가 it 앞으로 나와요."],["change","It's sunny.","‘맑지 않아요’로 바꾼 문장을 고르세요.","It isn't sunny.","맑지 않아요.","It doesn't sunny.","It no sunny.","is 바로 뒤에 not을 넣어요."],["change","It's windy. It's cold.","한 문장으로 이은 것을 고르세요.","It's windy and cold.","바람이 불고 추워요.","It's windy cold and.","It's and windy cold.","비슷한 두 말을 and로 이어요."],["build","It's sunny and warm.","맑고 따뜻해요."],["build","It's sunny, but it's cold.","맑지만 추워요."],["build","It isn't rainy.","비가 오지 않아요."],["build","How's the weather in Seoul?","서울 날씨는 어때요?"],["build","Is it hot outside?","밖이 더워요?"],["build","Take an umbrella.","우산을 가져가세요."]],"reading":[["text",0,"오늘 날씨는 어떤가요?","비가 오고 바람이 불어요","맑고 더워요","눈이 와요",[0,1]],["text",0,"글쓴이의 우산은 무슨 색인가요?","초록색","빨간색","파란색",[2]],["text",0,"집은 어떤가요?","따뜻해요","추워요","조용해요",[5]],["text",0,"두 사람이 마시는 것은 무엇인가요?","따뜻한 차","찬 우유","커피",[6]],["text",1,"토요일 오전 날씨는 어떤가요?","흐려요","맑아요","눈이 와요",[1]],["text",1,"외투가 필요 없는 날은 언제인가요?","토요일","일요일","두 날 모두",[3]],["text",1,"눈은 언제 오나요?","일요일 저녁","토요일 오후","일요일 아침",[4,5]],["text",1,"일요일에 챙길 것은 무엇인가요?","모자와 외투","우산과 책","간식과 물",[6]],["match","저는 초록색 우산이 있어요.","I have a green umbrella.","My sister has a big coat.","But it's warm at home."],["match","밖은 추워요.","It's cold outside.","But it's warm at home.","I like rainy days."],["match","오후에는 맑습니다.","It's sunny in the afternoon.","It's warm, so you don't need a coat.","There is snow in the evening."],["match","일요일은 아주 춥습니다.","On Sunday, it's very cold.","There is snow in the evening.","Have a good weekend!"],["build","It's windy, too.","바람도 불어요."],["build","My sister has a big coat.","제 여동생은 큰 외투가 있어요."],["build","We drink hot tea.","우리는 따뜻한 차를 마셔요."]]},"count":{"words":14,"read":3,"qs":10}},"8":{"words":[["wash my face","세수하다","I wash my face at seven.","저는 7시에 세수해요."],["get dressed","옷을 입다","I get dressed after breakfast.","저는 아침을 먹고 옷을 입어요."],["lunch","점심 식사","I have lunch at noon.","저는 정오에 점심을 먹어요."],["dinner","저녁 식사","We have dinner at six.","우리는 6시에 저녁을 먹어요."],["shower","샤워","I take a shower at night.","저는 밤에 샤워해요."],["walk","걷다","I walk to work.","저는 걸어서 출근해요."],["go to bed","잠자리에 들다","I go to bed at eleven.","저는 11시에 잠자리에 들어요."],["after","~ 후에","I read a book after dinner.","저는 저녁을 먹고 책을 읽어요."]],"dialogs":[{"title":"대화 1 · 몇 시에 일어나요?","lines":[["Jina","What time do you get up, Sam?","샘은 몇 시에 일어나요?"],["Sam","I get up at six.","6시에 일어나요."],["Jina","That's early! What do you do first?","일찍 일어나네요! 제일 먼저 뭐 해요?"],["Sam","I walk in the park. Then I take a shower.","공원에서 걸어요. 그다음에 샤워해요."],["Jina","When do you have breakfast?","아침은 언제 먹어요?"],["Sam","At seven thirty. I go to work at eight.","7시 30분에요. 8시에 출근해요."]]},{"title":"대화 2 · 저녁에는 뭐 해요?","lines":[["Ben","What do you do after work, Mina?","미나는 퇴근하고 뭐 해요?"],["Mina","I go home and cook dinner.","집에 가서 저녁을 만들어요."],["Ben","What time do you have dinner?","저녁은 몇 시에 먹어요?"],["Mina","We have dinner at seven.","우리는 7시에 저녁을 먹어요."],["Ben","Do you go to bed early?","일찍 자요?"],["Mina","No, I don't. I go to bed at twelve.","아니요. 12시에 자요."]]}],"patterns":[["매일 하는 일 말하기",[["I have lunch at noon.","저는 정오에 점심을 먹어요."],["I go to bed at eleven.","저는 11시에 잠자리에 들어요."]],"시각은 문장 끝에 at과 함께 말해요."],["순서 말하기",[["I walk after dinner.","저는 저녁을 먹고 걸어요."]],"after 뒤에 앞서 한 일을 말해요."],["하지 않는 일 말하기",[["I don't have breakfast.","저는 아침을 먹지 않아요."]],"동사 앞에 don't를 넣어요."],["다른 사람 말하기",[["Sam gets up at six.","샘은 6시에 일어나요."],["Mina goes to work at nine.","미나는 9시에 출근해요."]],"다른 한 사람의 습관을 말할 때 동사에 s가 붙어요. go는 goes, have는 has가 돼요."],["질문하기",[["What time do you go to bed?","몇 시에 자요?"],["Do you walk every day?","매일 걸어요?"]],"시각을 물을 때 What time do you로 시작해요."]],"passages":[{"title":"지문 1 · 미나의 하루","lines":[["I get up at six thirty.","저는 6시 30분에 일어나요."],["I wash my face and get dressed.","세수하고 옷을 입어요."],["I have bread and coffee at seven.","7시에 빵과 커피를 먹어요."],["I walk to work.","걸어서 출근해요."],["I have lunch with my friend at noon.","정오에 친구와 점심을 먹어요."],["I go home at six.","6시에 집에 가요."],["I read a book after dinner.","저녁을 먹고 책을 읽어요."],["I go to bed at eleven.","11시에 자요."]]},{"title":"지문 2 · 내 친구 톰의 하루","lines":[["Tom works at night.","톰은 밤에 일해요."],["He gets up at two in the afternoon.","오후 2시에 일어나요."],["He has breakfast at three!","3시에 아침을 먹어요!"],["He walks his dog at four.","4시에 개를 산책시켜요."],["He has dinner at eight.","8시에 저녁을 먹어요."],["He goes to work at ten.","10시에 출근해요."],["He goes home in the morning.","아침에 집에 가요."],["He likes his job.","톰은 자기 일을 좋아해요."]]}],"drills":{"vocab":[["pick","세수하다","wash my face","get dressed","dinner"],["pick","옷을 입다","get dressed","lunch","shower"],["pick","점심 식사","lunch","dinner","walk"],["pick","저녁 식사","dinner","shower","go to bed"],["pick","샤워","shower","walk","after"],["pick","걷다","walk","go to bed","wash my face"],["pick","잠자리에 들다","go to bed","after","get dressed"],["pick","~ 후에","after","wash my face","lunch"],["spell","옷을 입다","get dressed"],["spell","저녁 식사","dinner"],["spell","샤워","shower"],["spell","잠자리에 들다","go to bed"],["spell","~ 후에","after"],["gap","I [get] dressed after breakfast.","저는 아침을 먹고 옷을 입어요.","walk","sleep"],["gap","I have [lunch] at noon.","저는 정오에 점심을 먹어요.","shower","sleep"],["gap","We have [dinner] at six.","우리는 6시에 저녁을 먹어요.","shower","sleep"],["gap","I take a [shower] at night.","저는 밤에 샤워해요.","lunch","walk"],["gap","I go to [bed] at eleven.","저는 11시에 잠자리에 들어요.","lunch","dinner"],["gap","I read a book [after] dinner.","저는 저녁을 먹고 책을 읽어요.","sleep","walk"]],"listening":[["dialog",0,"샘은 몇 시에 일어나나요?","6시","7시","8시",[1]],["dialog",0,"샘이 가장 먼저 하는 일은 무엇인가요?","공원에서 걷기","샤워하기","아침 먹기",[3]],["dialog",0,"샘은 몇 시에 출근하나요?","8시","7시 30분","9시",[5]],["dialog",1,"미나는 퇴근하고 집에서 무엇을 하나요?","저녁을 만들어요","공원에 가요","책을 사요",[1]],["dialog",1,"저녁은 몇 시에 먹나요?","7시","6시","12시",[3]],["dialog",1,"미나는 몇 시에 자나요?","12시","11시","10시",[5]],["reply","What time do you get up?","I get up at six.","6시에 일어나요.","It's six o'clock.","Yes, I do.","일어나는 시각은 I get up at으로 말해요."],["reply","Do you walk to work?","Yes, I do.","네, 그래요.","Yes, I am.","At nine.","Do로 물으면 do로 답해요."],["reply","When do you have lunch?","At noon.","정오에요.","At home, yes.","No, I don't.","when은 ‘언제’를 묻는 말이에요."],["mean","That's early! What do you do first?","일찍 일어나네요! 제일 먼저 뭐 해요?","공원에서 걸어요. 그다음에 샤워해요.","7시 30분에요. 8시에 출근해요."],["mean","I walk in the park. Then I take a shower.","공원에서 걸어요. 그다음에 샤워해요.","7시 30분에요. 8시에 출근해요.","일찍 일어나네요! 제일 먼저 뭐 해요?"],["mean","At seven thirty. I go to work at eight.","7시 30분에요. 8시에 출근해요.","일찍 일어나네요! 제일 먼저 뭐 해요?","공원에서 걸어요. 그다음에 샤워해요."],["dictate","What time do you get up, Sam?","샘은 몇 시에 일어나요?"],["dictate","I get up at six.","6시에 일어나요."],["dictate","When do you have breakfast?","아침은 언제 먹어요?"],["dictate","What do you do after work, Mina?","미나는 퇴근하고 뭐 해요?"],["dictate","I go home and cook dinner.","집에 가서 저녁을 만들어요."]],"grammar":[["gap","I get up [at] seven.","저는 7시에 일어나요.","on","in","시각 앞에는 at을 써요."],["gap","I [have] lunch at noon.","저는 정오에 점심을 먹어요.","has","am have","I 뒤에는 have를 써요."],["gap","Sam [gets] up at six.","샘은 6시에 일어나요.","get","is get","다른 한 사람의 습관에는 s를 붙여요."],["gap","What time [do] you get up?","몇 시에 일어나요?","are","does","you에게 물을 때 do를 써요."],["gap","I [don't] walk to work.","저는 걸어서 출근하지 않아요.","not","am not","동사 앞에 don't를 넣어요."],["gap","Mina [goes] to bed at ten.","미나는 10시에 자요.","go","going","go는 다른 한 사람을 말할 때 goes가 돼요."],["gap","I walk every [day].","저는 매일 걸어요.","days","at day","every 뒤에는 day를 그대로 써요."],["change","I get up at six.","‘6시에 일어나지 않아요’로 바꾼 문장을 고르세요.","I don't get up at six.","저는 6시에 일어나지 않아요.","I'm not get up at six.","I get not up at six.","동사 앞에 don't를 넣어요."],["change","I have dinner at seven.","주어를 Ben으로 바꾼 문장을 고르세요.","Ben has dinner at seven.","벤은 7시에 저녁을 먹어요.","Ben have dinner at seven.","Ben is dinner at seven.","have는 has로 바뀌어요."],["change","You go to work at nine.","질문으로 바꾼 문장을 고르세요.","Do you go to work at nine?","9시에 출근해요?","Are you go to work at nine?","Go you to work at nine?","문장 앞에 Do를 넣어요."],["build","I walk after dinner.","저는 저녁을 먹고 걸어요."],["build","I don't have breakfast.","저는 아침을 먹지 않아요."],["build","Sam gets up at six.","샘은 6시에 일어나요."],["build","Mina goes to work at nine.","미나는 9시에 출근해요."],["build","What time do you go to bed?","몇 시에 자요?"],["build","Do you walk every day?","매일 걸어요?"]],"reading":[["text",0,"미나는 몇 시에 일어나나요?","6시 30분","7시","6시",[0]],["text",0,"미나는 어떻게 출근하나요?","걸어서","버스로","택시로",[3]],["text",0,"점심은 누구와 먹나요?","친구","엄마","혼자",[4]],["text",0,"저녁을 먹고 하는 일은 무엇인가요?","책 읽기","산책하기","샤워하기",[6]],["text",1,"톰은 언제 일하나요?","밤","오전","점심때",[0]],["text",1,"톰은 몇 시에 일어나나요?","오후 2시","오전 2시","오후 4시",[1]],["text",1,"4시에 하는 일은 무엇인가요?","개 산책시키기","저녁 먹기","출근하기",[3]],["text",1,"톰은 언제 집에 가나요?","아침","저녁","정오",[6]],["match","7시에 빵과 커피를 먹어요.","I have bread and coffee at seven.","I walk to work.","I go home at six."],["match","정오에 친구와 점심을 먹어요.","I have lunch with my friend at noon.","I go home at six.","I go to bed at eleven."],["match","3시에 아침을 먹어요!","He has breakfast at three!","He walks his dog at four.","He goes to work at ten."],["match","8시에 저녁을 먹어요.","He has dinner at eight.","He goes to work at ten.","He likes his job."],["build","I wash my face and get dressed.","세수하고 옷을 입어요."],["build","I walk to work.","걸어서 출근해요."],["build","I read a book after dinner.","저녁을 먹고 책을 읽어요."]]},"count":{"words":14,"read":3,"qs":10}},"9":{"words":[["medium","중간 크기의","I'd like a medium coffee.","중간 크기 커피 주세요."],["sandwich","샌드위치","I'd like a sandwich, too.","샌드위치도 하나 주세요."],["cookie","쿠키","One cookie, please.","쿠키 하나 주세요."],["menu","메뉴판","Can I see the menu?","메뉴판 좀 볼 수 있을까요?"],["cream","크림","No cream, please.","크림은 빼 주세요."],["order","주문하다, 주문","I'd like to order now.","지금 주문할게요."],["for here","매장에서 (먹고 갈게요)","For here, please.","매장에서 먹고 갈게요."],["anything else","그 밖에 다른 것","Would you like anything else?","더 필요한 거 있으세요?"]],"dialogs":[{"title":"대화 1 · 점심 주문하기","lines":[["Clerk","Hi. What can I get for you?","안녕하세요. 뭘 드릴까요?"],["Jina","I'd like a sandwich, please.","샌드위치 하나 주세요."],["Clerk","Would you like a drink?","음료도 드릴까요?"],["Jina","Yes. A small iced tea, please.","네. 작은 아이스티 주세요."],["Clerk","For here or to go?","드시고 가세요, 포장이세요?"],["Jina","For here, please.","먹고 갈게요."]]},{"title":"대화 2 · 두 사람의 커피","lines":[["Clerk","Are you ready to order?","주문하시겠어요?"],["Ben","Yes. I'd like two lattes, please.","네. 라테 두 잔 주세요."],["Clerk","What size would you like?","크기는 어떻게 드릴까요?"],["Ben","One small and one large. Both hot, please.","하나는 작은 거, 하나는 큰 거요. 둘 다 따뜻하게요."],["Clerk","Anything else?","더 필요하신 건요?"],["Ben","One cookie, please. That's all.","쿠키 하나 주세요. 그게 다예요."]]}],"patterns":[["주문하기",[["I'd like a sandwich, please.","샌드위치 하나 주세요."],["I'd like two coffees, please.","커피 두 잔 주세요."]],"원하는 것 뒤에 please를 붙이면 부드럽게 들려요."],["크기와 온도 붙이기",[["I'd like a large iced latte.","큰 아이스 라테 한 잔 주세요."]],"크기, 온도, 음료 이름 순서로 말해요."],["하고 싶은 일 말하기",[["I'd like to order now.","지금 주문할게요."]],"I'd like 뒤에 동작이 오면 to를 넣어요."],["빼 달라고 말하기",[["No cream, please.","크림은 빼 주세요."]],"빼고 싶은 것 앞에 no를 붙여요."],["점원의 질문 알아듣기",[["Would you like a drink?","음료도 드릴까요?"],["What size would you like?","크기는 어떻게 드릴까요?"]],"Would you like는 ‘~ 드릴까요?’라는 뜻이에요."]],"passages":[{"title":"지문 1 · 작은 카페 안내문","lines":[["Welcome to Coco's Cafe!","코코네 카페에 오신 걸 환영해요!"],["We open at eight every morning.","매일 아침 8시에 문을 열어요."],["A small coffee is three dollars.","작은 커피는 3달러예요."],["A large coffee is five dollars.","큰 커피는 5달러예요."],["We have sandwiches and cookies, too.","샌드위치와 쿠키도 있어요."],["Order a sandwich and get a free cookie.","샌드위치를 주문하면 쿠키를 무료로 드려요."],["You can order for here or to go.","드시고 가거나 포장할 수 있어요."],["We close at six.","6시에 문을 닫아요."]]},{"title":"지문 2 · 친구들의 주문","lines":[["I'm at a cafe with my friends.","저는 친구들과 카페에 있어요."],["Sam would like a large iced coffee.","샘은 큰 아이스커피를 원해요."],["Jina doesn't like coffee.","지나는 커피를 좋아하지 않아요."],["She would like a hot tea.","지나는 따뜻한 차를 원해요."],["Ben would like a sandwich and some water.","벤은 샌드위치와 물을 원해요."],["I'd like a small latte with no cream.","저는 크림을 뺀 작은 라테로 할래요."],["We'd like two cookies, too.","쿠키도 두 개 주문할 거예요."],["Now I'm ready to order!","이제 주문할 준비가 됐어요!"]]}],"drills":{"vocab":[["pick","중간 크기의","medium","sandwich","menu"],["pick","샌드위치","sandwich","cookie","cream"],["pick","쿠키","cookie","menu","order"],["pick","메뉴판","menu","cream","for here"],["pick","크림","cream","order","anything else"],["pick","주문하다, 주문","order","for here","medium"],["pick","매장에서 (먹고 갈게요)","for here","anything else","sandwich"],["pick","그 밖에 다른 것","anything else","medium","cookie"],["spell","샌드위치","sandwich"],["spell","메뉴판","menu"],["spell","크림","cream"],["spell","매장에서 (먹고 갈게요)","for here"],["spell","그 밖에 다른 것","anything else"],["gap","I'd like a [sandwich], too.","샌드위치도 하나 주세요.","cream","menu"],["gap","One [cookie], please.","쿠키 하나 주세요.","cream","medium"],["gap","Can I see the [menu]?","메뉴판 좀 볼 수 있을까요?","cream","cookie"],["gap","No [cream], please.","크림은 빼 주세요.","medium","menu"],["gap","For [here], please.","매장에서 먹고 갈게요.","order","now"],["gap","Would you like [anything] else?","더 필요한 거 있으세요?","menu","order"]],"listening":[["dialog",0,"지나가 주문한 음식은 무엇인가요?","샌드위치","쿠키","케이크",[1]],["dialog",0,"지나가 고른 음료는 무엇인가요?","작은 아이스티","큰 아이스티","작은 커피",[3]],["dialog",0,"지나는 어디에서 먹나요?","매장","집","공원",[5]],["dialog",1,"라테는 몇 잔 주문했나요?","두 잔","한 잔","세 잔",[1]],["dialog",1,"라테는 어떤 상태로 주문했나요?","둘 다 따뜻하게","둘 다 차갑게","한 잔만 차갑게",[3]],["dialog",1,"음료 말고 더 주문한 것은 무엇인가요?","쿠키","샌드위치","케이크",[5]],["reply","What size would you like?","Medium, please.","중간 크기로 주세요.","To go, please.","I like coffee.","size를 물었으니 크기를 말해요."],["reply","For here or to go?","To go, please.","포장해 주세요.","Yes, please.","A large, please.","둘 중 하나를 골라 답해요."],["reply","Anything else?","No, that's all.","아니요, 그게 다예요.","Yes, I am.","It's hot.","더 주문할 게 없을 때 쓰는 말이에요."],["mean","Hi. What can I get for you?","안녕하세요. 뭘 드릴까요?","네. 작은 아이스티 주세요.","네. 라테 두 잔 주세요."],["mean","Yes. A small iced tea, please.","네. 작은 아이스티 주세요.","네. 라테 두 잔 주세요.","안녕하세요. 뭘 드릴까요?"],["mean","Yes. I'd like two lattes, please.","네. 라테 두 잔 주세요.","안녕하세요. 뭘 드릴까요?","네. 작은 아이스티 주세요."],["dictate","I'd like a sandwich, please.","샌드위치 하나 주세요."],["dictate","Would you like a drink?","음료도 드릴까요?"],["dictate","For here or to go?","드시고 가세요, 포장이세요?"],["dictate","For here, please.","먹고 갈게요."],["dictate","Are you ready to order?","주문하시겠어요?"]],"grammar":[["gap","[I'd] like a latte, please.","라테 한 잔 주세요.","I'm","I","a latte를 주문할 때 I'd like를 써요."],["gap","I'd [like] a cookie.","쿠키 하나 주세요.","likes","liking","I'd 뒤에는 like를 그대로 써요."],["gap","I'd like [to order] now.","지금 주문할게요.","order","ordering","I'd like 뒤에 동작이 오면 to를 넣어요."],["gap","I'd like two [lattes].","라테 두 잔 주세요.","latte","a latte","두 잔이라서 끝에 s를 붙여요."],["gap","[Would] you like a drink?","음료도 드릴까요?","Are","Is","정중하게 권할 때 Would you like를 써요."],["gap","What size [would] you like?","크기는 어떻게 드릴까요?","are","is","what size 뒤에 would you를 이어요."],["gap","For here or [to] go?","드시고 가세요, 포장이세요?","for","at","‘포장’은 to go예요."],["change","I like coffee.","‘커피 한 잔 주세요’로 바꾼 문장을 고르세요.","I'd like a coffee.","커피 한 잔 주세요.","I'm like a coffee.","I'd likes a coffee.","지금 원하는 것은 I'd like로 말해요."],["change","I'd like a tea.","‘작은 아이스티’로 바꾼 문장을 고르세요.","I'd like a small iced tea.","작은 아이스티 한 잔 주세요.","I'd like an iced small tea.","I'd like a tea small iced.","크기를 온도보다 먼저 말해요."],["change","I would like a sandwich.","짧게 줄인 문장을 고르세요.","I'd like a sandwich.","샌드위치 하나 주세요.","I'll like a sandwich.","I'm like a sandwich.","I would를 줄이면 I'd예요."],["build","I'd like two coffees, please.","커피 두 잔 주세요."],["build","I'd like a large iced latte.","큰 아이스 라테 한 잔 주세요."],["build","I'd like to order now.","지금 주문할게요."],["build","No cream, please.","크림은 빼 주세요."],["build","Would you like a drink?","음료도 드릴까요?"],["build","What size would you like?","크기는 어떻게 드릴까요?"]],"reading":[["text",0,"카페는 몇 시에 문을 여나요?","8시","6시","9시",[1]],["text",0,"큰 커피는 얼마인가요?","5달러","3달러","8달러",[3]],["text",0,"쿠키를 무료로 받으려면 무엇을 주문하나요?","샌드위치","큰 커피","케이크",[5]],["text",0,"안내문의 내용과 같은 것은 무엇인가요?","포장할 수 있어요","쿠키는 팔지 않아요","저녁 8시에 닫아요",[6]],["text",1,"샘이 원하는 것은 무엇인가요?","큰 아이스커피","작은 라테","따뜻한 차",[1]],["text",1,"지나가 차를 고른 이유는 무엇인가요?","커피를 좋아하지 않아서","추워서","커피가 비싸서",[2,3]],["text",1,"샌드위치를 원하는 사람은 누구인가요?","벤","샘","지나",[4]],["text",1,"쿠키는 몇 개 주문하나요?","두 개","한 개","네 개",[6]],["match","작은 커피는 3달러예요.","A small coffee is three dollars.","A large coffee is five dollars.","Order a sandwich and get a free cookie."],["match","샌드위치와 쿠키도 있어요.","We have sandwiches and cookies, too.","Order a sandwich and get a free cookie.","We close at six."],["match","지나는 커피를 좋아하지 않아요.","Jina doesn't like coffee.","She would like a hot tea.","I'd like a small latte with no cream."],["match","벤은 샌드위치와 물을 원해요.","Ben would like a sandwich and some water.","I'd like a small latte with no cream.","Now I'm ready to order!"],["build","We open at eight every morning.","매일 아침 8시에 문을 열어요."],["build","A large coffee is five dollars.","큰 커피는 5달러예요."],["build","Sam would like a large iced coffee.","샘은 큰 아이스커피를 원해요."]]},"count":{"words":14,"read":3,"qs":10}}});
+const BASE_DECK={"0":[12,7,6,5],"1":[12,7,6,5],"2":[12,7,6,7],"3":[12,7,6,5],"4":[12,7,6,5],"5":[12,7,6,7],"6":[12,7,6,5],"7":[12,7,6,7],"8":[12,7,6,7],"9":[12,7,6,7]};
+function deckMore(w,kind){
+ const x=EXTRA[w],rows=x?.drills[kind];if(!rows)return [];
+ const full=s=>s.replace(/[\[\]]/g,'');
+ return rows.map(r=>{
+  const [t,...a]=r;
+  if(t==='pick')return {kind,question:a[0],tip:'뜻을 보고 영어로 먼저 말한 뒤 카드를 골라요.',choices:a.slice(1,4),en:a[1],ko:a[4]||a[0]};
+  if(t==='spell'){const joiner=a[1].includes(' ')?' ':'';return {kind:'build',spell:true,question:a[0],tip:joiner?'단어를 차례로 눌러 표현을 완성하세요.':'알파벳을 눌러 단어를 완성하세요. 틀린 글자는 한 번 더 누르면 빠져요.',pieces:a[1].split(joiner),joiner,en:a[1],ko:a[0]}}
+  if(t==='gap'){const ans=a[0].match(/\[(.+?)\]/)[1];return {kind,question:a[0].replace(/\[.+?\]/,'_____'),tip:a[1],choices:[ans,a[2],a[3]],en:full(a[0]),ko:a[1],why:a[4]}}
+  if(t==='change')return {kind,question:a[0],tip:a[1],choices:[a[2],a[4],a[5]],en:a[2],ko:a[3],why:a[6]};
+  if(t==='build')return {kind:'build',question:a[1],tip:'단어를 순서대로 눌러 영어 문장을 완성하세요. 완성하면 소리 내어 두 번 읽어요.',pieces:a[0].split(' '),en:a[0],ko:a[1]};
+  if(t==='match')return {kind,question:a[0],tip:'지문에 나온 문장이에요. 뜻이 같은 영어 문장을 고르고 소리 내어 읽어요.',choices:a.slice(1,4),en:a[1],ko:a[0]};
+  if(t==='dictate')return {kind:'build',audio:a[0],question:'들은 문장을 완성하세요',tip:'두 번 듣고 단어를 순서대로 눌러요. 어려우면 천천히 들어 보세요.',pieces:a[0].split(' '),en:a[0],ko:a[1]};
+  if(t==='mean')return {kind,korean:true,audio:a[0],question:'어떤 뜻으로 한 말일까요?',tip:'문장을 듣고 알맞은 뜻을 고른 뒤, 소리를 따라 말해요.',choices:a.slice(1,4),en:a[0],ko:a[1]};
+  if(t==='reply')return {kind,korean:false,plainQ:true,audio:a[0],script:a[0],question:'알맞은 대답을 고르세요',tip:'상대의 말을 듣고 어울리는 대답을 골라요.',choices:[a[1],a[3],a[4]],en:a[1],ko:a[2],why:a[5]};
+  if(t==='dialog'){const L=x.dialogs[a[0]].lines,at=[a[5]].flat().map(i=>L[i]);return {kind,korean:true,audio:L.map(l=>l[1]).join(' '),script:L.map(l=>l[0]+': '+l[1]).join('\n'),question:a[1],tip:'대화 '+['1을','2를'][a[0]]+' 다시 듣고 답을 골라요.',choices:a.slice(2,5),en:at.map(l=>l[1]).join(' '),ko:at.map(l=>l[2]).join(' '),why:'정답의 근거가 되는 말이에요.'}}
+  const P=x.passages[a[0]];return {kind,korean:true,passage:P,question:a[1],tip:'지문에서 근거가 되는 문장을 찾은 뒤 골라요.',choices:a.slice(2,5),en:[a[5]].flat().map(i=>P.lines[i][0]).join(' '),ko:[a[5]].flat().map(i=>P.lines[i][1]).join(' '),why:a[6]||'정답의 근거가 되는 문장이에요.'}
+ })
+}
+function coreMore(w,kind){
+ const x=EXTRA[w];if(!x)return '';
+ const box=(title,lead,body)=>`<section class="more30"><h2>${title}</h2><p class="paceCap">${lead}</p>${body}</section>`;
+ if(kind==='vocab')return box('새 표현 8개','표현을 두 번 따라 읽고, 예문까지 이어서 읽어 보세요.',x.words.map(v=>`<div class="wordEx30">${sentence([v[0],v[1]])}${sentence([v[2],v[3]])}</div>`).join(''));
+ if(kind==='listening')return x.dialogs.map((g,i)=>{const on=temp['dlg'+i];return box(g.title,'대본 없이 두 번 들어 보세요. 그다음 대본을 보며 한 줄씩 따라 말해요.',`<div class="row">${play(g.lines.map(l=>l[1]).join(' '),false,'tint small','전체 듣기')}${btn(on?'대본 가리기':'대본 보기','reveal:dlg'+i,'outline small','eye')}</div>${g.lines.map((l,j)=>`<div class="englishRow"><div class="grow"><span class="tiny">${j+1}. ${l[0]}</span>${on?`<br><b class="en" lang="en">${l[1]}</b><p>${l[2]}</p>`:''}</div>${on?hear(l[1]):btn('','hear','icon hear','volume',`aria-label="${j+1}번째 줄 듣기" data-en="${escapeText(l[1])}"`)}</div>`).join('')}`)}).join('');
+ if(kind==='grammar')return box('예문 더 말해 보기','예문을 듣고 따라 읽은 뒤, 내 이야기로 바꿔 말해 보세요.',x.patterns.map(([name,rows,note])=>`<div class="wordEx30"><h3>${name}</h3>${rows.map(r=>sentence(r)).join('')}<p class="paceCap">${note}</p></div>`).join(''));
+ if(kind==='reading')return x.passages.map((g,i)=>{const on=temp['psg'+i];return box(g.title,'먼저 해석 없이 끝까지 읽어 보세요. 두 번째는 한 줄씩 듣고 따라 읽어요.',`<div class="reading">${g.lines.map(r=>sentence(r,!!on)).join('')}</div><div class="row" style="margin-top:14px">${play(g.lines.map(r=>r[0]).join(' '),false,'tint small','전체 듣기')}${btn(on?'해석 가리기':'해석 보기','reveal:psg'+i,'outline small','eye')}</div>`)}).join('');
+ return ''
+}
+const memory30=new Map();
+function drills30(w,l,k){
+ const d=DB[w],kind=practiceType(w,l,k),hash=w+'-'+l+'-'+kind;
+ if(memory30.has(hash))return memory30.get(hash);
+ const words=d.words;
+ function picks(values,at){
+  const row=values[at],pool=values.filter((v,j)=>at!==j);
+  return [row,...shift30(pool,at+1).slice(0,2)]
+ }
+ let deck=[];
+ if(kind==='sounds'){
+  const sounds=d.sound[2].slice(1);
+  deck=shift30([2,0,1],w).map(i=>({kind,question:'어떤 소리가 들렸나요?',tip:'먼저 듣고 골라 보세요. 정답을 들은 뒤 두 번씩 따라 말해요.',audio:sounds[i],choices:picks(sounds,i),en:sounds[i],ko:words.find(v=>v[0]===sounds[i])?.[1]||d.sound[0]}))
+ }else if(kind==='vocab'||kind==='recall'){
+  deck=(kind==='recall'?[4,1,2]:shift30([3,0,5,2,1,4],w)).map(i=>{
+   let [en,ko]=words[i];
+   if(w===13&&en==='speak')ko='말하다 · 말을 하거나 언어를 구사하다';
+   if(w===13&&en==='say')ko='말하다 · 특정한 내용을 입 밖에 내다';
+   return {kind,question:ko,tip:'뜻을 보고 영어로 먼저 말한 뒤 카드를 골라요.',choices:picks(words.map(v=>v[0]),i),en,ko}
+  })
+ }else if(kind==='reading'){
+  const lines=d.read.map(v=>v[0]);
+  deck=shift30(d.read.map(([en,ko],i)=>({kind,question:ko,tip:'뜻이 같은 문장을 찾아요. 정답을 들은 뒤 화면을 가리고 읽어 보세요.',choices:picks(lines,i),en,ko})).reverse(),w+1)
+ }else if(kind==='listening'){
+  const key=s=>s.replace(/[’]/g,"'").toLowerCase();
+  const used=new Set(d.ear.map(v=>key(v[0]))),pairs=[];
+  for(let p of [...d.talk,...d.read]){
+   if(!used.has(key(p[0]))){pairs.push(p);used.add(key(p[0]))}
+  }
+  const tokens=s=>s.match(/[a-zA-Z]+(?:[’'-][a-zA-Z]+)*/g)||[];
+  const pick=s=>tokens(s).sort((a,b)=>b.length-a.length)[0];
+  const pool=[...pairs.map(p=>pick(p[0])),...words.map(p=>pick(p[0])),...d.ear.map(p=>pick(p[0]))].filter(Boolean);
+  deck=pairs.slice(0,4).map(([en,ko],i)=>{
+   const gap=pick(en),other=[];
+   for(let v of shift30(pool,w+i+1)){
+    if(tokens(en).some(x=>key(x)===key(v))||other.some(x=>key(x)===key(v)))continue;
+    other.push(v);if(other.length===2)break
+   }
+   const choices=[gap,...other.map(v=>gap[0]===gap[0].toUpperCase()?v[0].toUpperCase()+v.slice(1):v.toLowerCase())];
+   return {kind,question:en.replace(gap,'_____'),tip:'빈칸에 들린 말을 골라요. 한 번은 천천히, 그다음은 원래 속도로 따라 말해요.',audio:en,choices,en,ko}
+  })
+ }else if(kind==='grammar'){
+  const rows=scenes30.slice(w*2,w*2+2);
+  for(const [, ,ko,src,a,b] of rows){
+   const answer=src.match(/\[([^\]]+)\]/)[1];
+   deck.push({kind,question:src.replace('['+answer+']','_____'),tip:ko,choices:[answer,a,b],en:shown30(src),ko})
+  }
+  for(const [, ,ko,src] of [...rows].reverse()){
+   const en=shown30(src);
+   deck.push({kind:'build',question:ko,tip:'단어를 순서대로 눌러 영어 문장을 완성하세요. 고른 단어를 다시 누르면 빠져요.',pieces:en.split(' '),en,ko})
+  }
+ }else{
+  const [cue,meaning,ko,src,,,task]=scenes30[2*w+l],en=shown30(src);
+  deck=[
+   {kind,cue,meaning,question:ko,tip:'상대의 말을 듣고 아래 내용을 영어로 대답해 보세요.',en,ko},
+   {kind,cue,meaning,question:task,tip:'역할을 바꾸고 나만의 말로 대화를 이어 가세요.',en,ko,own:true}
+  ]
+ }
+ extend60(deck,kind,d,w,l);deck.push(...deckMore(w,kind));
+ memory30.set(hash,deck);
+ return deck
+}
+function runInfo30(s,k=s.step){
+ const qs=drills30(S.week,lesson,k),a=s.pace.tries[k];
+ const repeats=qs.map((_,i)=>i).filter(i=>a[i]===2);
+ const pos=a.length,idx=pos<qs.length?pos:repeats[pos-qs.length];
+ return {qs,a,repeats,pos,idx,q:qs[idx],done:idx===undefined,again:pos>=qs.length}
 }
 function ready(s){
+ const basic=coreReady(s);
+ return basic.map((ok,k)=>!!ok&&((s.grandfather||0)>k||runInfo30(s,k).done))
+}
+function practiceSummary30(info){
+ const {qs,a,repeats}=info;
+ const speakUp=qs[0].kind==='conversation';
+ const wrong=repeats.filter((v,j)=>a[qs.length+j]===2);
+ return `<div class="wrapup30"><span class="mark30">${icon('check')}</span><div><h2>${speakUp?'두 가지 방법으로 말했어요.':'연습을 마쳤어요.'}</h2>
+ <p>${speakUp?'마지막으로 예시를 듣고 내 대답과 비교해 보세요.':`처음 ${qs.length-repeats.length} / ${qs.length} 정답${repeats.length?`　·　다시 풀어 ${repeats.length-wrong.length}개 더 맞혔어요.`:''}`}</p></div></div>
+ <div class="summary30">${qs.map((x,i)=>speakUp&&i?'':`<div class="reviewRow30">${wrong.includes(i)?'<small>다시 연습</small>':''}${sentence([x.en,x.ko])}</div>`).join('')}</div>
+ <div class="row">${btn('한 번 더 연습','drillRepeat','outline small','refresh')}</div>`
+}
+function order30(s,info){
+ const seed=key()+s.step*3+s.pace.round[s.step]+(info.again?1:0);
+ return shift30((seed+info.idx)%2?[1,0,2]:[0,2,1],seed+info.pos)
+}
+function drillHeader30(info){
+ const label=info.again?'다시 풀기':info.q.kind==='conversation'?(info.idx?'내 말로 바꾸기':'새로운 상황'):'연습';
+ const i=info.again?info.pos-info.qs.length:info.pos,n=info.again?info.repeats.length:info.qs.length;
+ return `<div class="count30"><span>${label}　${i+1} / ${n}</span><div>${Array.from({length:n},(_,k)=>`<i class="${k<i?'filled':k===i?'now':''}"></i>`).join('')}</div></div>`
+}
+function speak30(q){
+ const sample=temp.model30;
+ return `<div class="scene30"><p class="paceCap">${q.tip}</p><div class="cue30"><div class="tiny">상대방</div>
+ ${sentence([q.cue,q.meaning],!!temp.showKo30)}
+ ${btn(temp.showKo30?'뜻 가리기':'뜻 보기','cue30','asideBtn')}</div>
+ <div class="reply30"><div class="tiny">내 차례</div><h2>${E(q.question)}</h2></div>
+ ${sample?`<div class="model30" role="status"><b>${q.own?'기본 표현':'예시 답변'}</b>${sentence([q.en,q.ko])}<p>${q.own?'기본 표현에서 내용이나 조건을 바꿔 보세요. 정답은 여러 가지예요.':'예시를 듣고 내 말로 한 번 더 대답해 보세요.'}</p></div>`:''}
+ <div class="row">${btn(sample?'예시 가리기':q.own?'힌트 보기':'예시 답변 보기','model30','outline small','eye')}</div>
+ <label class="check"><input type="checkbox" id="spoken30" ${temp.spoken30?'checked':''}><span>${q.own?'새 내용을 넣어 대화를 이어 갔어요.':'소리 내어 대답했어요.'}</span></label></div>`
+}
+function makeLine30(q){
+ const used=temp.join30||[],answered=!!temp.answer30;
+ const tile=(j,i,t)=>btn(E(q.pieces[j]),t+':'+i,'wordtile en','',answered?'disabled':'');
+ const order=shift30(q.pieces.map((_,i)=>i).reverse(),q.pieces.length>3?2:0);
+ return `<div class="puzzle"><h2>${E(q.question)}</h2><p class="paceCap">${q.tip}</p>${q.audio?`<div class="drillListen">${player(q.audio,'tint small')}</div>`:''}
+ <div class="slot">${used.map((j,i)=>tile(j,i,'remove30')).join('')||'<span class="tiny">여기에 답을 완성하세요.</span>'}</div>
+ <div class="pool">${order.filter(j=>!used.includes(j)).map(j=>tile(j,j,'add30')).join('')}</div>
+ ${answered?'':`<div class="row">${btn('정답 확인','test30','primary small','check',q.pieces.length!==used.length?'disabled':'')}${btn('다시 놓기','reset30','outline small','refresh')}</div>`}</div>`
+}
+function exercise30(s){
+ const info=runInfo30(s);
+ if(info.done)return practiceSummary30(info);
+ const {q}=info,answered=!!temp.answer30,good=temp.answer30===1;
+ const header=drillHeader30(info);
+ if(q.kind==='conversation')return header+speak30(q);
+ const options=q.choices?order30(s,info).map((id,j)=>{
+  const on=temp.answer30===id+1;
+  return btn(`<i>${j+1}</i><span class="grow ${q.korean?``:`en`}" lang="${q.korean?`ko`:`en`}">${E(q.choices[id])}</span>${answered&&id===0?icon('check'):on?icon('x'):''}`,'choice30:'+(id+1),'option drillOption '+(answered?(id===0?'good':on?'bad':''):''),'',answered?'disabled':'')
+ }).join(''):'';
+ let prompt=q.kind==='build'?makeLine30(q):`${q.passage?`<details class="psg30" ${answered?'':'open'}><summary>${q.passage.title}</summary><p lang="en">${q.passage.lines.map(x=>E(x[0])).join(' ')}</p></details>`:''}<h2 ${!q.korean&&!q.plainQ&&!(q.kind==='reading'&&/[가-힣]/.test(q.question))&&['listening','grammar','reading'].includes(q.kind)?'lang="en"':''}>${E(q.question)}</h2>
+ <p class="paceCap">${E(q.tip)}</p>
+ ${q.audio?`<div class="drillListen">${player(q.audio,'tint small')}${answered?'':btn(temp.transcript30?'대본 가리기':'대본 보기','transcript30','asideBtn')}</div>${temp.transcript30&&!answered?`<p class="cue30" lang="en">${E(q.script||q.en)}</p>`:''}`:''}
+ <div class="pick30">${options}</div>`;
+ const explain=q.spell?'글자 순서와 띄어쓰기를 확인하세요.':q.why?E(q.why):q.kind==='grammar'?E(db().rule[1]):q.kind==='build'?'단어의 순서와 첫 단어를 확인해 보세요.':'';
+ return header+prompt+(answered?`<div id="response30" class="feedback ${good?'good':'bad'}" role="status">
+ <b>${good?'맞았어요!':info.again?'정답을 다시 소리 내어 읽어 보세요.':'뒤에서 한 번 더 풀어 봐요.'}</b>
+ ${sentence([q.en,q.ko])}${explain?`<p>${explain}</p>`:''}<div class="row">${play(q.en,true,'outline small','천천히 듣기')}${btn(temp.veil30?'정답 다시 보기':'가리고 말하기','veil30','outline small','eye')}</div></div>`:'')
+}
+
+function clearExercise30(){
+ for(const id of ['answer30','model30','spoken30','showKo30','veil30','join30','transcript30','heard30'])delete temp[id]
+}
+function resetStepTemp30(){
+ temp={replay:temp.replay}
+}
+function veil30(q){
+ return `<div class="hidden30"><span class="mark30">${icon('speech')}</span><h2>이번엔 보지 않고 말해 보세요</h2>
+ <p>${E(q.kind==='sounds'?'들었던 소리를 떠올려 두 번 따라 해 보세요.':q.ko)}</p>
+ <div class="row">${btn('정답 다시 보기','veil30','tint','eye')}${play(q.en,true,'outline small','천천히 듣기')}</div></div>`
+}
+function showDrill30(s){
+ return temp.veil30&&temp.answer30?veil30(runInfo30(s).q):exercise30(s)
+}
+function phaseTabs30(s,parts){
+ const p=s.pace,k=s.step,on=p.part[k];
+ return `<div class="halves30" role="group" aria-label="활동 선택">${parts.map((a,i)=>btn(`<b>${i+1}</b><span>${a.label}</span><small>${a.minutes}분</small>`,'part30:'+i,'half30 '+(i===on?'selected':''),'',`aria-pressed="${i===on}" ${i&&!coreReady(s)[k]?'disabled':''}`)).join('')}</div>`
+}
+function canContinue30(s,info){
+ return info.done||!!temp.answer30||!!temp.spoken30
+}
+function footer30(s,parts,names){
+ const k=s.step,practicePart=s.pace.part[k],info=runInfo30(s);
+ const back=practicePart?btn('기본 활동','part30:0','outline small'):k%2?btn('이전 단계','step:'+(k-1),'outline small'):'';
+ let label,action,enabled;
+ if(!practicePart){
+  label=info.done?'연습 결과 보기':parts[1].label+' 시작';action='part30:1';enabled=coreReady(s)[k]
+ }else if(!info.done){
+  const isLast=info.pos+1===info.qs.length+info.repeats.length;
+  label=info.q.kind==='conversation'?(info.idx?'말하기 마치기':'한 번 더 말하기'):isLast?(temp.answer30>1&&!info.again?'다시 풀기':'연습 결과 보기'):info.pos+1===info.qs.length?'다시 풀기':'다음 연습';
+  action='next30';enabled=canContinue30(s,info)
+ }else{
+  label=k%2?(s.halves[1-(k>>1)]?'수업 완료하기':halfName(k>>1)+' 마치기'):names[k+1]+' 시작하기';action=k%2?'finish':'step:'+(k+1);
+  enabled=k%2?ready(s)[k-1]&&ready(s)[k]:ready(s)[k]
+ }
+ const note=temp.replay?'완료 기록은 그대로 유지돼요.':student()?'계정에 자동 저장':saved?'진도 자동 저장':'이 기기에서 저장할 수 없어요.';
+ return `<div class="foot ft30">${back}<span class="tiny">${note}</span>${btn(label,action,'primary',action==='finish'?'check':'',(!enabled?'disabled ':'')+'id="progressButton"')}</div>`
+}
+function study(){
+ const d=db(),s=current(),k=s.step,names=stepNames(S.week,lesson);
+ s.pace??=blankPace();
+ const parts=partsFor(S.week,lesson,k),part=s.pace.part[k];
+ const body=part?showDrill30(s):studyContent(d,s,k).replace(/^<div class="eyebrow">[^<]*· (?:5|25)분<\/div>/,'');
+ return `<div class="limit lesson30"><div class="between intro"><div><span class="meta">${S.week+1}주차　·　${lesson+1}회차　·　${lineName(S.week,lesson)} ${temp.replay?' · 다시 보기':''}</span><h1>${d.title}</h1></div>${btn('나가기','home','outline small','x')}</div>
+ ${timer30()}${halfBar60(s)}${subNav60(s,names)}
+ <section class="panel study" id="study">${phaseTabs30(s,parts)}<div class="activity30" id="activity30">${body}</div></section>${footer30(s,parts,names)}</div>`
+}
+function setPart30(s,n){
+ const k=s.step;if(n===s.pace.part[k]||![0,1].includes(n))return;
+ if(n&&!coreReady(s)[k]){say('기본 활동을 먼저 마쳐 주세요.');return}
+ paceCount();s.pace.part[k]=n;resetStepTemp30();save();render(true)
+}
+function paceCommand(a,n,s){
+ if(!s)return;
+ if(a==='plan30'){showPacePlan();return}
+ if(a==='pause30'){
+  const t=running30;if(!t)return;
+  paceCount();t.paused=!t.paused;
+  t.last=t.paused||document.hidden?null:paceNow();
+  if(t.paused){stop();paceStore()}
+  pacePaint();return
+ }
+ if(a==='part30'){setPart30(s,n);return}
+ const k=s.step,p=s.pace;
+ if(!p.part[k])return;
+ const info=runInfo30(s),q=info.q;
+ if(a==='drillRepeat'&&info.done){
+  p.tries[k]=[];p.round[k]=(p.round[k]+1)%1000;
+  clearExercise30();save();render(true);return
+ }
+ if(!q)return;
+ switch(a){
+  case 'cue30':temp.showKo30=!temp.showKo30;break;
+  case 'model30':temp.model30=!temp.model30;break;
+  case 'transcript30':temp.transcript30=!temp.transcript30;temp.heard30=true;break;
+  case 'veil30':temp.veil30=!temp.veil30;break;
+  case 'add30':
+   if(temp.answer30||!q.pieces?.[n]||temp.join30?.includes(n))return;
+   (temp.join30??=[]).push(n);break;
+  case 'remove30':if(temp.answer30)return;temp.join30?.splice(n,1);break;
+  case 'reset30':if(temp.answer30)return;temp.join30=[];break;
+  case 'test30':
+   if(temp.answer30||!q.pieces||temp.join30?.length!==q.pieces.length)return;
+   temp.answer30=temp.join30.map(j=>q.pieces[j]).join(q.joiner??' ')===q.en?1:2;break;
+  case 'choice30':
+   if(temp.answer30||!q.choices||![1,2,3].includes(n))return;
+   if(q.audio&&!temp.heard30){say('먼저 소리를 듣거나 대본을 확인해 주세요.');return}
+   temp.answer30=n;break;
+  case 'next30':
+   if(!canContinue30(s,info))return;
+   info.a.push(temp.answer30>1?2:1);clearExercise30();save();render(true);return;
+  default:return
+ }
+ render();
+ if(a==='test30'||a==='choice30'||(a==='veil30'&&!temp.veil30))anchor('#response30');
+ else if(a==='veil30')anchor('#activity30')
+}
+const paceActions=new Set('plan30 pause30 part30 drillRepeat cue30 model30 transcript30 veil30 add30 remove30 reset30 test30 choice30 next30'.split(' '));
+
+function coreReady(s){
  const ok=[s.seen.length===6,(s.ans.ear||[]).length===3,s.puzzles.length===2,(s.ans.read||[]).length===2];
  return [lesson?(s.ans.word||[]).length===3:true,...schedule(S.week,lesson).map(n=>ok[n]),goalList(S.week,lesson).every((_,i)=>s.checks[i])]
 }
 function studyContent(d,s,k){
  if(k===0)return lesson?quizStep('word',s):phonics(d);
  if(k===3)return talk(d,s);
- return [()=>cards(d,s),()=>quizStep('ear',s),()=>grammar(d,s),()=>reading(d)+quizStep('read',s)][schedule(S.week,lesson)[k-1]]()
+ return [()=>cards(d,s),()=>quizStep('ear',s),()=>grammar(d,s),()=>reading(d)+quizStep('read',s)][schedule(S.week,lesson)[k-1]]()+(coreReady(s)[k]?coreMore(S.week,practiceType(S.week,lesson,k)):'')
 }
 function end(){
  let n=key(),next=nextDue(n+1);if(next===-1)next=nextDue();
  const all=next<0;
- return `<div class="limit"><div class="panel finishBox">${finishMark()}<div class="eyebrow">${S.week+1}주차 · ${lesson+1}회차 완료</div><h2>${all?'내 수업을 모두 마쳤어요!':'오늘 수업을 마쳤어요!'}</h2><p>${all?'복습 노트에서 낯선 표현을 골라 대화해 보세요.':when(weekPlan(Math.floor(next/2)),next%2)+'에 다음 수업을 이어가세요.'}</p><b class="en" style="font-size:23px">${db().target}</b><div class="row">${btn('첫 화면','home','outline')}${all?btn('복습 노트','review','primary'):btn((Math.floor(next/2)+1)+'주차 '+(next%2+1)+'회차 준비','week:'+Math.floor(next/2),'primary')}</div></div><div style="margin-top:20px">${progress()}</div></div>`
-}
-function study(){
- const d=db(),s=current(),k=s.step,nm=stepNames(S.week,lesson),ok=ready(s);
- let content=studyContent(d,s,k);
- return `<div class="limit"><div class="between intro"><div><span class="meta">${S.week+1}주차　·　${lesson+1}회차　·　${lineName(S.week,lesson)} ${temp.replay?' · 다시 보기':''}</span><h1>${d.title}</h1></div>${btn('나가기','home','outline small','x')}</div>
- <div class="steps">${nm.map((t,i)=>btn('<i>'+(i<k?icon('check'):i+1)+'</i>'+t,'step:'+i,i===k?'here':i<k?'past':'','',i===k?'aria-current="step"':'')).join('')}</div>
- <section class="panel study" id="study">${content}</section><div class="foot">${k?btn('이전 단계','step:'+(k-1),'outline'):''}<span class="tiny">${temp.replay?'완료 기록은 그대로 유지돼요.':student()?'계정에 자동 저장':saved?'진도 자동 저장':'이 기기에서 저장할 수 없어요.'}</span>${btn(k===3?'수업 완료하기':(nm[k+1]+' 시작하기'),k===3?'finish':'step:'+(k+1),'primary',k===3?'check':'',!ok[k]?'disabled id="progressButton"':'id="progressButton"')}</div></div>`
+ return `<div class="limit"><div class="panel finishBox">${finishMark()}<div class="eyebrow">${S.week+1}주차 · ${lesson+1}회차 완료</div><h2>${all?'내 수업을 모두 마쳤어요!':'오늘 수업을 마쳤어요!'}</h2>${endTimes30()}<p>${all?'복습 노트에서 낯선 표현을 골라 대화해 보세요.':subjectTimes60(S.sessions[next]?.halves?.[0]?1:0,Math.floor(next/2),next%2)+'에 다음 수업을 이어가세요.'}</p><b class="en" style="font-size:23px">${db().target}</b><div class="row">${btn('첫 화면','home','outline')}${all?btn('복습 노트','review','primary'):btn((Math.floor(next/2)+1)+'주차 '+(next%2+1)+'회차 준비','week:'+Math.floor(next/2),'primary')}</div></div><div style="margin-top:20px">${progress()}</div></div>`
 }
 
 function review(){
@@ -865,21 +1770,142 @@ function result(){
  return `<div class="limit"><div class="pageHead"><h1>나의 진단 결과</h1>${btn('수업으로','home','outline small','book')}</div>
  <section class="panel study"><div class="between"><div class="eyebrow">종합 점수　${a.total} / 16</div><strong>${Math.round(100*a.total/16)}점</strong></div><h2>${a.start}주차부터 추천해요</h2><p>${DB[a.start-1].title} · ${labels52[which(a.start-1)]}</p>${scoreBars(a)}
  <div class="callout">${a.total===16?'네 영역이 모두 탄탄해요. 의견과 근거를 말하는 심화 대화에 도전하세요.':Math.min(...a.scores)===Math.max(...a.scores)?'네 영역을 고르게 연습해 보세요.':`이번 주에는 <b>${weak(a)}</b>부터 복습해 보세요.`} ${a.raw>a.start?'기초가 필요한 영역을 고려해 총점 기준보다 앞에서 시작해요.':''}</div>
- <div class="row">${btn(a.start+'주차 1회차 시작하기','acceptExam','primary','play')}${btn('다른 주차 선택','selectWeek','outline')}${btn('다시 진단하기','retest','soft','refresh')}</div>
+ <div class="row">${btn(a.start+'주차 '+(S.pendingHalf==null?'1회차':subjects[weekPlan(a.start-1).order[S.pendingHalf]])+' 시작하기','acceptExam','primary','play')}${btn('다른 주차 선택','selectWeek','outline')}${btn('다시 진단하기','retest','soft','refresh')}</div>
  <details><summary>추천 기준 보기</summary><p>각 영역 4문제에 같은 비중을 둡니다. 0~4개는 1주, 5~6개는 6주, 7~9개는 11·16·21주로 배정해요. 10개부터 정답 하나당 4주씩 올려 16개는 49주에서 시작해요. 한 영역에서 0개면 최대 6주, 1개면 최대 21주로 정해요. 이 앱의 수업 선택을 돕는 기준이에요.</p></details></section>
  <h2 class="group">문항별 해설</h2>${a.answers.map((ans,i)=>`<details class="panel sol"><summary>${i+1}. ${categories[i>>2]}　${ans===1?'정답':ans?'다시 보기':'모르는 문제'}　${exam[i][0]}</summary>${exam[i][6]?`<p class="en">${exam[i][6]}</p>`:''}<p>내 답　${exam[i][ans]&&ans?exam[i][ans]:'잘 모르겠어요'}</p><b>정답　${exam[i][1]}</b><p>${exam[i][5]}</p></details>`).join('')}</div>`;
 }
-function beginSession(n){
+const hasSubject=(s,h)=>!!s&&(s.halves?.[h]||s.done||s.pace?.ms.slice(h*4,h*4+4).some(x=>x>0)||s.pace?.tries.slice(2*h,2*h+2).some(x=>x.length>0)||s.cursors?.[h]===2*h+1);
+const halfTime=(p,h)=>p.ms.slice(h*4,h*4+4).reduce((a,b)=>a+b,0);
+const halfName=(h,w=S.week,l=lesson)=>subjects[schedule(w,l)[h]];
+const clockOf=(s,h)=>paceFormat(halfTime(s.pace,h));
+function loadHalves(s,old,i,plan){
+ s.halves=[0,1].map(h=>s.done||old.halves?.[h]===true);
+ s.cursors=[0,1].map(h=>[2*h,2*h+1].includes(old.cursors?.[h])?old.cursors[h]:2*h);
+ s.cursors[s.step>>1]=s.step;
+ s.grandfather=old.halves?([0,1,2,3].includes(old.grandfather)?old.grandfather:0):s.max;
+ if(!old.halves&&!s.done){
+  if(s.max>=2)s.halves[0]=true;
+  // Keep former retry answers separate from the newly appended activities.
+  for(let h=0;h<2;h++){
+   const subject=plan.order[(i%2)*2+h],k=1+h;
+   const originalSize=[6,4,4,DB[i>>1].read.length][subject];
+   s.pace.tries[k]=s.pace.tries[k].slice(0,originalSize)
+  }
+ }
+}
+function lessonPair60(w,l){
+ const p=weekPlan(w),s=S.sessions[w*2+l];
+ return `<section class="pair60"><div class="between"><div class="pairTitle60"><b class="sess ${l?'b':''}">${l+1}회차</b><strong>60분</strong>${badge(w*2+l)}</div>${btn(done(w*2+l)?'다시 보기':s?'이어하기':'시작하기','start:'+(w*2+l),'asideBtn small')}</div>
+ ${[0,1].map(h=>{
+  const i=2*l+h,id=p.order[i],finished=s&&(s.done||s.halves?.[h]),spent=s?.pace&&halfTime(s.pace,h);
+  return btn(`<span class="name60 field${id}">${icon(emblems[id])}<b>${subjects[id]}</b></span><span class="stamp60">${days[p.day[i]]}요일 ${p.time[i]}<small>${spent?paceFormat(spent)+' 공부함':'30분'}</small></span><span class="go60">${finished?'완료':hasSubject(s,h)?'이어하기':'시작'}${icon(finished?'check':'right')}</span>`,'subject60:'+(w*4+i),'lineItem60','','aria-label="'+subjects[id]+' '+when(p,i)+' '+(finished?'복습':hasSubject(s,h)?'이어하기':'시작')+'"')
+ }).join('')}</section>`
+}
+function halfBar60(s){
+ const h=s.step>>1;
+ return `<div class="switch60" role="group" aria-label="과목 선택">${schedule(S.week,lesson).map((id,j)=>
+  btn(`<span>${icon(s.halves[j]?'done':emblems[id])}${subjects[id]}</span><small><b id="watch60-${j}">${clockOf(s,j)}</b> / 30분</small>`,'jump60:'+j,'piece60 '+(j===h?'chosen60':''),'',`aria-pressed="${j===h}"`)).join('')}</div>`
+}
+function subNav60(s,names){
+ const k=s.step,start=k<2?0:2;
+ return `<div class="steps steps60">${[start,start+1].map((i,j)=>btn('<i>'+(i<k?icon('check'):j+1)+'</i><span>'+names[i]+'<small>'+(stageTimes[i][0]+stageTimes[i][1])+'분</small></span>','step:'+i,i===k?'here':i<k?'past':'','',i===k?'aria-current="step"':'')).join('')}</div>`
+}
+function step(n){
+ const s=current(),old=s.step;
+ if(n===old||![0,1,2,3].includes(n))return;
+ if((n>>1)!==(old>>1))return jumpHalf(n>>1);
+ if(n>old&&!ready(s)[old]){
+  if(coreReady(s)[old]&&!s.pace.part[old])setPart30(s,1);
+  else say('현재 단계의 활동을 먼저 마쳐 주세요.');
+  return
+ }
+ moveTo60(s,n)
+}
+function moveTo60(s,k){
+ paceCount();s.step=k;s.cursors[k>>1]=k;s.max=Math.max(k,s.max||0);
+ resetStepTemp30();if(!temp.replay)save();render(true)
+}
+function jumpHalf(h){
+ const s=current();if(!s||![0,1].includes(h)||(s.step>>1)===h)return;
+ moveTo60(s,s.cursors[h])
+}
+let lastHalf60=null;
+function finishHalf(){
+ const s=current(),h=s.step>>1,ok=ready(s);
+ if(s.step!==h*2+1||!ok[h*2]||!ok[h*2+1]){say('이 과목의 활동을 마쳐 주세요.');return}
+ const replay=!!temp.replay;
+ paceCount();paceExit(false);
+ s.halves[h]=true;
+ const next=1-h;
+ if(!s.halves[next]){
+  s.step=s.cursors[next];
+  if(!replay)save();
+  lastHalf60={h,n:key(),s,replay};
+  go('between60');return
+ }
+ ended30={n:key(),ms:[...s.pace.ms],replay};
+ if(!replay){s.done=true;save()}
+ lastHalf60=null;go('end')
+}
+function between60(){
+ const r=lastHalf60;
+ if(!r||r.n!==key())return home();
+ const {h,s}=r,other=1-h,p=weekPlan(S.week),index=lesson*2+other;
+ return `<div class="limit"><section class="panel finishBox halfDone60"><div class="mark30">${icon('check')}</div>
+ <div class="eyebrow">${S.week+1}주차 · ${lesson+1}회차</div><h2>${halfName(h)} 수업을 마쳤어요!</h2>
+ <p>공부한 시간 <b>${clockOf(s,h)}</b> · 회차 목표 60분 중 한 과목 완료</p>
+ <div class="next60"><span>${halfName(other)} · 30분</span><b>${when(p,index)}</b></div>
+ <div class="row">${btn('첫 화면','home','outline')}${btn(halfName(other)+' '+(hasSubject(s,other)?'이어하기':'시작하기'),'continue60','primary','play')}</div>
+ <p class="tiny">${r.replay?'다시 보기 중에도 이전 완료 기록은 유지돼요.':'지금 이어서 하거나 시간표에 맞춰 다음에 시작할 수 있어요.'}</p></section></div>`
+}
+function continue60(){
+ if(!lastHalf60||view!=='between60'||lastHalf60.n!==key())return;
+ const {n,replay,s,h}=lastHalf60;
+ lastHalf60=null;
+ if(replay){view='study';temp={replay:s};render(true)}
+ else beginSession(n,1-h)
+}
+function beginSession(n,h=null){
  if(n<0||n>103||!Number.isInteger(n))return;
+ paceExit();ended30=null;lastHalf60=null;
  if(modal.open)modal.close();
- if(fresh()&&!teacher()){go('diagnostic');return}
+ if(fresh()&&!teacher()){
+  S.pendingHalf=(h===0||h===1)?(n%2)*2+h:null;
+  go('diagnostic');return
+ }
  const w=Math.floor(n/2);
- if(!teacher()&&w>0&&S.weekly[w]?.length!==4&&!S.sessions[w*2]&&!S.sessions[w*2+1]){S.week=w;openWeekly(w,n);save();return}
- S.week=w;lesson=n%2;view='study';temp={};
+ if(!teacher()&&w>0&&S.weekly[w]?.length!==4&&!S.sessions[w*2]&&!S.sessions[w*2+1]){S.week=w;openWeekly(w,n,h);save();return}
+ S.week=w;lesson=n%2;view='study';temp={};S.pendingHalf=null;
  S.locks[S.week]??=clone(weekPlan(S.week));
  if(done(n))temp.replay=init();else if(!S.sessions[n])S.sessions[n]=init();
- save();render(true)
+ const s=current();
+ if(h===0||h===1)s.step=s.cursors[h];
+ else if(s.halves[s.step>>1]&&!s.halves[1-(s.step>>1)])s.step=s.cursors[1-(s.step>>1)];
+ if(!temp.replay)save();render(true)
 }
+function requestSubject(slot){
+ if(!Number.isInteger(slot)||slot<0||slot>=208)return;
+ beginSession(Math.floor(slot/2),slot%2)
+}
+function subjectTimes60(h,w=S.week,l=lesson){
+ const p=weekPlan(w),i=l*2+h;
+ return subjects[p.order[i]]+' · '+when(p,i)
+}
+function endTimes30(){
+ if(!ended30||ended30.n!==key())return '';
+ return `<div class="end30"><b>${ended30.replay?'다시 공부한 시간':'공부한 시간'}　${paceFormat(paceAll(ended30))} / 60분</b><div class="durations60">${[0,1].map(i=>`<span>${halfName(i)}<strong>${paceFormat(halfTime(ended30,i))}</strong></span>`).join('')}</div></div>`
+}
+
+
+
+
+
+
+
+
+
+
+
 function examAction(a,n){
  if(a==='choose'){
    if((S.attempt.length>>2)===1&&n!==0&&!temp.examHeard){say('먼저 음성을 들어 주세요.');return}
@@ -893,7 +1919,7 @@ function examAction(a,n){
    }else{save();render(true)}
  }else if(a==='prevExam'){
    if(S.attempt.length){temp={pick:S.attempt.pop(),examHeard:true};save();render(true)}
- }else if(a==='acceptExam'){S.week=S.entry=S.assessment.start-1;beginSession(S.week*2)}
+ }else if(a==='acceptExam'){S.week=S.entry=S.assessment.start-1;const slot=S.pendingHalf;beginSession(S.week*2+(slot==null?0:slot>>1),slot==null?null:slot%2)}
  else if(a==='retest'){showModal('다시 진단할까요?',`<p>기존의 수업 완료 기록과 복습 노트는 유지돼요. 16문항을 모두 풀면 새 추천 주차로 바뀌어요.</p><div class="row">${btn('닫기','close')}${btn('진단 시작','resetExam','primary')}</div>`)}
  else if(a==='resetExam'){S.attempt=[];save();go('diagnostic')}
  else return false;
@@ -902,78 +1928,181 @@ function examAction(a,n){
 const sel=(id,arr,val,attr='')=>`<div class="selectbox"><select id="${id}" ${attr}>${arr.map((v,i)=>`<option value="${i}" ${i===val?'selected':''}>${escapeText(v)}</option>`).join('')}</select>${icon('down')}</div>`;
 
 function sourcePlan(){
- if(staff())return roster.find(m=>m.id===targetPlan)?.plan||roomDoc.plan;
- if(student()&&link)return {...link.plan,...(S.myTime||{})};
- return S.plan
+ if(staff())return expandPlan(roster.find(r=>r.id===targetPlan)?.plan||roomDoc.plan);
+ return livePlan()
 }
+let draftBase='';
 function getDraft(){
  const id=staff()?targetPlan||'class':profile?.uid||'guest';
- if(!draft||draftFor!==id){draft=clone(sourcePlan());draftBase=JSON.stringify(draft);draftFor=id}
+ if(!draft||draftFor!==id){draft=sourcePlan();draftBase=JSON.stringify(draft);draftFor=id}
  return draft
 }
-function planIntro(p){
- let select='';
- if(staff())select=`<label class="field">적용 대상${sel('planFor',['반 전체',...roster.map(p=>p.name+' 학생')],roster.findIndex(m=>m.id===targetPlan)+1)}</label>`;
- return `${select}<div class="daysPick" aria-label="수업 요일 선택">${days.map((v,i)=>{const n=p.day.indexOf(i);return btn(`<b>${v}</b><span>${n===-1?'선택':n+1+'회'}</span>`,'toggleDay:'+i,'dayChoice day'+n+(n>=0&&moveDay===n?' moving':''),'',`aria-label="${v}요일 ${n===-1?'선택':(n+1)+'회차'}" aria-pressed="${n>=0}"`)}).join('')}</div>
- <div class="presets">${[[0,3],[1,4],[2,5],[5,6]].map(([a,b],n)=>btn(days[a]+' · '+days[b],'preset:'+n,p.day[0]===a&&p.day[1]===b?'tint small':'outline small')).join('')}</div>
- <p class="tiny">옮길 회차의 요일을 누르고 새 요일을 선택하거나 아래에서 직접 바꾸세요.</p>`
-}
-let moveDay=-1,draftBase='';
-function planClick(a,n){
- if(a!=='toggleDay'&&a!=='preset')return false;
- if(view!=='planner')return true;
- const p=getDraft();
- if(a==='preset'){p.day=[[0,3],[1,4],[2,5],[5,6]][n];moveDay=-1;render();return true}
- let at=p.day.indexOf(n);
- if(at>=0){moveDay=at;render();say((at+1)+'회차를 옮길 요일을 골라 주세요.');return true}
- let i=moveDay<0?(Math.abs(n-p.day[0])<=Math.abs(n-p.day[1])?0:1):moveDay;
- moveDay=-1;p.day[i]=n;p.day.sort((a,b)=>a-b);render();return true
-}
-async function savePlan(){
- const p=clone(getDraft());
- if(!validPlan(p))throw userError('요일과 시간을 확인해 주세요.');
- if(staff()){
-  if(targetPlan)await changeLink(roster.find(r=>r.id===targetPlan),{plan:p});
-  else{await cloud.updateDoc(groupRef(),{plan:p});S.plan=p;save()}
-  const one=!!targetPlan;targetPlan='';draft=null;go(one?'reports':'room');say(one?'개인 스케줄을 보냈어요.':'우리 반 스케줄을 저장했어요.');return
- }
- if(student()&&link)S.myTime={day:p.day,time:p.time};
- else S.plan=p;
- draft=null;save();go('home');say(S.locks[S.week]?'다음 주차부터 새 과목 순서를 적용해요.':'스케줄을 저장했어요.')
-}
-
-
 function planGrid(p){
- return `<div class="calendar">${days.map((day,i)=>{let j=p.day.indexOf(i);return `<div class="${j<0?'':'meet m'+j}"><b>${day}</b>${j>=0?`<span>${j+1}회</span>`:'<span>·</span>'}</div>`}).join('')}</div>`
+ const q=expandPlan(p);
+ return `<div class="calendar60" aria-label="요일별 시간표">${days.map((d,day)=>{
+   const slots=chronological(q).filter(i=>q.day[i]===day);
+   return `<div class="${slots.length?'has60':''}"><b>${d}</b><div>${slots.map(i=>`<i class="field${q.order[i]}" title="${subjects[q.order[i]]} ${q.time[i]}"></i>`).join('')||'·'}</div></div>`
+ }).join('')}</div>`
+}
+function weekRows(p,action=false,w=S.week){
+ const q=expandPlan(p);
+ return `<div class="sorted60">${chronological(q).map(i=>{
+  const subject=q.order[i],s=action&&S.sessions[w*2+(i>>1)],done=s&&(s.done||s.halves?.[i%2]);
+  const content=`<span class="weekday60">${days[q.day[i]]}</span><span class="badge60 field${subject}">${icon(emblems[subject])}${subjects[subject]}</span><span class="at60">${timeRange(q,i)}</span>`;
+  return action?btn(content+`<span class="go60">${done?'복습':s&&hasSubject(s,i%2)?'이어하기':'시작'} ${icon('right')}</span>`,'subject60:'+(w*4+i),'event60','','aria-label="'+subjects[subject]+' '+when(q,i)+' 수업 '+(done?'복습':'열기')+'"'):`<div class="event60">${content}</div>`
+ }).join('')}</div>`
 }
 function planner(){
- const r=selectedLink(),p=getDraft(),locked=student()&&!!link;
- return headerFor('한 주 스케줄',staff()?'반 전체 또는 학생 한 명을 골라 매주 같은 순서로 수업해요.':locked?'과목은 선생님이 정해요. 요일과 시간은 나에게 맞게 선택하세요.':'두 번의 수업에 네 과목을 배치하면 52주 동안 반복돼요.',btn(teacher()?'우리 반':'내 교실','room','tint small','group'))+`
- <div class="planLayout"><section class="panel planCard"><h2>주 2회 · 회당 30분</h2>${planIntro(p)}
- ${[0,1].map(i=>`<div class="planLine"><div class="slotTop"><b class="sess ${i?'b':''}">${i+1}회차</b>${sel('day'+i,days.map(x=>x+'요일'),p.day[i],`aria-label="${i+1}회차 요일" data-day="${i}" `)}<input type="time" required data-time="${i}" id="time${i}" aria-label="${i+1}회차 시간" value="${p.time[i]}" ></div>
- <div class="slots">${[i*2,i*2+1].map(k=>`<div class="slot color${p.order[k]}">${icon(emblems[p.order[k]])}<div><div class="tiny">${k%2?'두 번째':'첫 번째'} · 10분</div>${sel('pos'+k,subjects,p.order[k],`aria-label="${i+1}회차 ${k%2+1}번째 과목" data-slot="${k}" ${locked?'disabled':''}`)}</div></div>`).join('')}</div></div>`).join('')}
- <p class="tiny">${locked?'개인 시간은 이 계정에 저장돼요.':'과목을 고르면 원래 자리에 있던 과목과 서로 바뀌어요.'}</p>
- <div class="row">${btn(staff()?(targetPlan?'학생에게 보내기':'반 스케줄 저장'):'스케줄 저장','savePlan','primary','check')}${locked||staff()&&targetPlan?btn('기본 계획 따르기','dropPlan','outline'):btn('기본값으로','defaultPlan','outline','refresh')}</div></section>
- <aside><div class="panel planCard side"><div class="between"><h2>수업 순서</h2>${icon('clock')}</div>
- ${[0,1].map(i=>`<div class="sequence"><h3>${when(p,i)}</h3>${[i?(p.order.slice(0,2).includes(0)?'단어 복습':'단어 예습'):'파닉스 · 소리 연습',...p.order.slice(i*2,i*2+2).map(n=>subjects[n]),i?'실전 대화':'짝 대화'].map((v,n)=>`<div><span>${v}</span><b>${[5,10,10,5][n]}분</b></div>`).join('')}</div>`).join('')}</div>
- <div class="callout"><b>새 스케줄은 언제 적용되나요?</b><p>요일과 시간은 바로 바뀌고, 과목 순서는 시작 전인 주차에 적용돼요. 시간은 한국 기준이에요. 학생별 스케줄을 따로 설정하면 반 전체 스케줄보다 우선해요.</p></div></aside></div>`
+ const p=getDraft(),locked=student()&&!!link;
+ const personal=staff()&&!!targetPlan;
+ const sub=staff()?'반 전체 또는 학생 한 명의 시간표를 정하세요.':locked?'과목 순서는 선생님이 정해요. 개인 시간은 과목별로 바꿀 수 있어요.':'각 과목을 원하는 요일과 시간에 배치하세요. 매주 같은 시간표로 공부해요.';
+ return headerFor('한 주 스케줄',sub,btn(teacher()?'우리 반':'내 교실','room','tint small','group'))+`
+ <div class="layout60"><section class="panel planCard editor60">
+ <div class="between"><h2>과목별 시간 설정</h2><span class="total60">${icon('clock')} 과목당 30분</span></div>
+ ${staff()?`<label class="field">적용 대상${sel('planFor',['반 전체',...roster.map(p=>p.name+' 학생')],roster.findIndex(m=>m.id===targetPlan)+1)}</label>`:''}
+ <div class="presets60">${btn('화·금 1시간씩','preset60:0','tint small','cal')}${btn('하루 한 과목','preset60:1','outline small')}${!locked?btn('시간순 정렬','sort60','outline small'):''}</div>
+ <div class="heading60"><span>과목</span><span>요일</span><span>시작 시간</span><span>순서</span></div>
+ ${subjects.map((sub,id)=>{
+  const i=p.order.indexOf(id);
+  return `<div class="edit60">
+  <div class="name60 field${id}">${icon(emblems[id])}<b>${sub}</b></div>
+  <label><span>요일</span>${sel('day60-'+id,days.map(d=>d+'요일'),p.day[i],`aria-label="${sub} 요일" data-plan-day="${id}"`)}</label>
+  <label><span>시작 시간</span><input type="time" id="time60-${id}" data-plan-time="${id}" aria-label="${sub} 시작 시간" required value="${p.time[i]}"></label>
+  <label><span>순서</span>${sel('pos60-'+id,['1','2','3','4'],i,`aria-label="${sub} 학습 순서" data-plan-order="${id}" ${locked?'disabled':''}`)}</label>
+  </div>`
+ }).join('')}
+ <p class="hint60">${locked?'개인 시간은 내 계정에 저장돼요.':'순서 1·2는 1회차, 3·4는 2회차예요. 과목마다 다른 날에 공부할 수 있어요.'}</p>
+ <div class="notice60" id="planError60" role="alert" ${planConflict(p)?'':'hidden'}>${E(planConflict(p))}</div>
+ <div class="row">${btn(staff()?(personal?'학생에게 보내기':'반 스케줄 저장'):'스케줄 저장','savePlan','primary','check','id="save60" '+(planConflict(p)?'disabled':''))}${locked||personal?btn(locked?'선생님 시간표 따르기':'반 시간표 따르기','dropPlan','outline'):btn('기본값으로','defaultPlan','outline')}</div>
+ </section><aside class="panel planCard preview60"><div class="between"><h2>일주일 미리보기</h2><span class="week60">주 2시간</span></div>
+ <div id="preview60">${planPreview(p)}</div>
+ <div class="tip60">${icon('clock')}<p>한 회차는 두 과목을 합쳐 60분이에요. 날짜가 달라도 과목별로 시작하고 이어갈 수 있어요.</p></div>
+ <p class="hint60">한국 시간 기준이에요. 요일과 시간은 바로 바뀌고, 이미 시작한 주차는 과목 순서가 유지돼요.</p>
+ </aside></div>`
+}
+function planPreview(p){
+ return validPlan(p)?planGrid(p)+weekRows(p):'<p class="hint60">시작 시간을 입력하면 일정이 표시돼요.</p>'
+}
+function previewChange(p){
+ const note=$('planError60'),save=$('save60'),box=$('preview60');
+ if(!note||!box||!save)return;
+ const msg=planConflict(p);note.textContent=msg;note.hidden=!msg;save.disabled=!!msg;
+ box.innerHTML=planPreview(p)
+}
+function planClick(a,n){
+ if(!['preset60','sort60'].includes(a))return false;
+ if(view!=='planner')return true;
+ const p=getDraft();
+ if(a==='preset60'){
+  p.day=n?[0,1,3,4]:[1,1,4,4];p.time=n?Array(4).fill('19:00'):['19:00','19:30','19:00','19:30']
+ }else if(!(student()&&link)){
+  if(!validPlan(p)){say('먼저 시간을 모두 입력하세요.');return true}
+  draft=byOrder(p,chronological(p).map(i=>p.order[i]))
+ }
+ render();return true
 }
 function planChange(t){
  if(view!=='planner')return;
  if(t.id==='planFor'&&staff()){targetPlan=roster[Number(t.value)-1]?.id||'';draft=null;render();return}
- if(t.dataset.slot!=null&&student()&&link)return;
- const p=getDraft(),v=Number(t.value);
- if(t.dataset.slot!=null){
-  let a=+t.dataset.slot,b=p.order.indexOf(v);if(b<0)return;
-  [p.order[a],p.order[b]]=[p.order[b],p.order[a]];
- }else if(t.dataset.day!=null){
-  const i=+t.dataset.day;
-  if(p.day[1-i]===v)p.day[1-i]=p.day[i];p.day[i]=v;
-  if(p.day[0]>p.day[1]){p.day.reverse();say('월요일부터 이른 요일 순서로 정리했어요.')}
- }else if(t.dataset.time!=null){if(!t.value){t.value=p.time[+t.dataset.time];return}p.time[+t.dataset.time]=t.value}
- else return;
- render();$(t.id)?.focus?.({preventScroll:true})
+ const p=getDraft(),v=Number(t.value),d=t.dataset;
+ const sub=Number(d.planDay??d.planTime??d.planOrder),i=p.order.indexOf(sub);
+ if(i<0)return;
+ if(d.planDay!=null){p.day[i]=v}
+ else if(d.planTime!=null){p.time[i]=t.value}
+ else if(d.planOrder!=null){
+  if(student()&&link||![0,1,2,3].includes(v))return;
+  for(let field of ['order','time','day'])[p[field][v],p[field][i]]=[p[field][i],p[field][v]];
+  render();$(t.id)?.focus?.({preventScroll:true});return
+ }else return;
+ previewChange(p)
 }
+async function savePlan(){
+ if(view!=='planner')return;
+ const p=clone(getDraft()),err=planConflict(p);
+ if(err){previewChange(p);throw userError(err)}
+ if(staff()){
+  const plan=sharedPlan(p),one=!!targetPlan;
+  if(one)await changeLink(roster.find(r=>r.id===targetPlan),{plan});
+  else{await cloud.updateDoc(groupRef(),{plan});S.plan=p;save()}
+  targetPlan='';draft=null;go(one?'reports':'room');say(one?'학생에게 시간표를 보냈어요.':'우리 반 시간표를 저장했어요.');return
+ }
+ if(student()&&link)S.myTime=p;
+ else S.plan=p;
+ const changed=S.locks[S.week]&&p.order.some((id,i)=>id!==S.locks[S.week].order[i]);
+ draft=null;save();go('home');say(changed?'저장했어요. 새 순서는 아직 시작하지 않은 주차에 적용돼요.':'과목별 스케줄을 저장했어요.')
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 function stats(o){
  let counts=[[0,0],[0,0],[0,0],[0,0]];
  for(let s of Object.values(o.sessions)){
@@ -1038,6 +2167,8 @@ function syncBadge(){
 }
 function active(epoch){return epoch===requestNo}
 function clearRoom(){
+ lastHalf60=null;
+ paceExit(false);ended30=null;
  for(const f of unsubs)f();unsubs=[];reportOff?.();reportOff=null;clearTimeout(writeTimer);
  profile=null;link=null;roster=[];report=null;selected='';pendingUser=null;draft=null;dirty=false;failed=false;sendRunning=false;lastRev=0;pendingUpdate=null;syncBadge()
 }
@@ -1254,7 +2385,7 @@ function refreshFeed(kind){
   drawThread(true);topbar();return
  }
  topbar();
- if(['study','diagnostic','weekly','weekScore','end','review','course','result'].includes(view))return;
+ if(['study','diagnostic','weekly','weekScore','end','between60','review','course','result'].includes(view))return;
  if(view==='planner'&&kind!=='room'&&kind!=='seat'&&kind!=='guides'&&kind!=='people')return;
  if(view==='planner'&&['room','guides'].includes(kind)&&draft&&draftBase!==JSON.stringify(sourcePlan())){draft=null;say('스케줄이 변경되어 새로 불러왔어요.')}
  if(view==='home'&&!['room','people','guides','seat'].includes(kind))return;
@@ -1363,7 +2494,7 @@ async function enterGroup(create){
  if(codeOf(profile,teacher()?'student':'teacher')===code)throw userError('이미 다른 역할로 연결된 반이에요. 먼저 그 역할에서 나가 주세요.');
  const {uid,name}=profile,field=teacher()?'teacherRoom':'studentRoom',m=memberRef('people',uid,code);
  const b=cloud.writeBatch(cloud.db);
- if(create)b.set(groupRef(code),{title,owner:uid,closed:false,plan:S.plan,at:writeTime()});
+ if(create)b.set(groupRef(code),{title,owner:uid,closed:false,plan:sharedPlan(S.plan),at:writeTime()});
  else if(demoMode){
   const g=demoData()['hgRooms/'+code];
   if(!g||g.closed)throw userError('열려 있는 체험 반의 코드를 확인해 주세요.')
@@ -1504,7 +2635,7 @@ function groupJoin(){
  <label class="field">반 코드<input maxlength="32" id="roomCode" placeholder="선생님이 알려 준 16자리 코드" spellcheck="false" autocomplete="off"></label>
  ${teacher()?'':shareForm('firstShare','future')}
  <div class="row">${btn('참여 요청하기','joinRoom','primary','group')}</div></section>
- ${student()?`<aside class="panel planCard"><h2>나의 스케줄</h2><p>${when(S.plan,0)}　·　${when(S.plan,1)}</p>${planGrid(S.plan)}${btn('스케줄 짜기','planner','tint','cal')}</aside>`:''}</div>`
+ ${student()?`<aside class="panel planCard"><h2>나의 스케줄</h2>${planGrid(S.plan)}${weekRows(S.plan)}${btn('스케줄 짜기','planner','tint','cal')}</aside>`:''}</div>`
 }
 function noticeLabel(n){return `이름 변경 알림　${n.was} → ${n.name}`}
 function inbox(){
@@ -1526,7 +2657,7 @@ function room(){
  ${approvalList()}
  ${student()?scopePanel():''}
  <div class="planLayout"><section class="panel planCard"><div class="between"><h2>${staff()?'반 전체 스케줄':'이번 주 스케줄'}</h2>${btn('스케줄 짜기','planner','tint small','cal')}</div>
- ${planGrid(staff()?roomDoc.plan:p)}${[0,1].map(i=>{let a=staff()?roomDoc.plan:p;return `<div class="studentRow"><b>${when(a,i)}</b><span>${a.order.slice(i*2,i*2+2).map(n=>subjects[n]).join(' · ')}</span></div>`}).join('')}
+ ${planGrid(p)}${weekRows(p,true)}
  <div class="row">${btn('문자','messages','outline','message')}${btn('숙제','homework','outline','task')}${btn(staff()?'학생 현황':'오늘 수업',staff()?'reports':'home','primary',staff()?'group':'book')}</div></section>
  ${staff()?`<section class="panel planCard"><h2>반 구성원</h2>${people.filter(m=>!waiting(m.role)).map(m=>`<div class="studentRow"><b>${E(m.name)}</b><span>${m.id===roomDoc.owner?'담당 선생님':roleLabel(m.role)}</span></div>`).join('')}</section>`:
  `<section class="panel planCard"><h2>선생님의 지도 노트</h2><p>${E(link?.feedback||'도움이 필요하면 선생님에게 질문을 보내세요.')}</p>${link?.assign!=null?btn((link.assign+1)+'주차 보기','week:'+link.assign,'tint small'):''}<label class="field">선생님에게만 보낼 질문${noteBox('reply','질문을 입력해 주세요.',link?.question)}</label><div class="row">${btn('질문 보내기','sendReply','primary','message')}</div></section>`}</div>
@@ -1967,20 +3098,28 @@ async function perform(btn,fn){
  try{await fn()}catch(e){reportError(e)}finally{if(btn)btn.disabled=false;remoteBusy=false}
 }
 window.addEventListener('beforeunload',e=>{if(purging||student()&&(dirty||sendRunning)){e.preventDefault();e.returnValue=''}});
+document.addEventListener('visibilitychange',paceVisibility);
+window.addEventListener('pagehide',()=>{paceExit()});
+window.addEventListener('pageshow',()=>{if(view==='study')paceAttach()});
 document.addEventListener('visibilitychange',()=>{if(document.hidden&&student()&&dirty&&!failed)pushRecord()});
 function render(jump=false){
- stop();topbar();page.innerHTML=(['home','room','planner','reports','homework','messages'].includes(view)?accountLine():'')+({welcome,home,study,course,review,end,planner,room,diagnostic,result,weekly,weekScore,messages,homework,reports})[view]();
+ stop();topbar();page.innerHTML=(['home','room','planner','reports','homework','messages'].includes(view)?accountLine():'')+({welcome,home,study,course,review,end,between60,planner,room,diagnostic,result,weekly,weekScore,messages,homework,reports})[view]();
+ paceAttach();
  if(view==='messages'&&enrolled()){drawThread(false);topbar()}
  if(jump){page.focus({preventScroll:true});window.scrollTo({top:0,behavior:'instant'})}
 }
-function go(v){if(v!=='planner'){draft=null;targetPlan='';moveDay=-1}if(v==='course'&&view!=='course')catalog=which(S.week);if(modal.open)modal.close();view=v;temp={};practice='';tab=0;render(true)}
-function step(n){
- let s=current(),old=s.step,ok=ready(s);
- if(n===old)return;
- if(n>old&&!ok[old]&&n>(s.max||0)){say('현재 단계를 먼저 마쳐 주세요.');return}
- if(n>old+1&&n>(s.max||0)){say('단계 순서대로 연습해 주세요.');return}
- s.step=n;s.max=Math.max(n,s.max||0);temp={replay:temp.replay};save();render(true)
-}
+function go(v){if(view==='study'&&v!=='study')paceExit();if(v!=='planner'){draft=null;targetPlan=''}if(v==='course'&&view!=='course')catalog=which(S.week);if(modal.open)modal.close();view=v;temp={};practice='';tab=0;render(true)}
+
+
+
+
+
+
+
+
+
+
+
 function anchor(selector){
  const t=document.querySelector(selector);if(!t)return;let box=t.getBoundingClientRect();
  if(box.top<0||box.top>innerHeight-100)t.scrollIntoView({block:'start',behavior:'instant'})
@@ -2002,7 +3141,12 @@ function pin(w,i){
 document.addEventListener('click',ev=>{
  const b=ev.target.closest('button[data-do]');if(!b||b.disabled)return;
  const [a,x,y]=b.dataset.do.split(':'),n=Number(x),s=view==='study'?current():null;
+ if(a==='subject60'){requestSubject(n);return}
+ if(a==='jump60'&&s){jumpHalf(n);return}
+ if(a==='continue60'){continue60();return}
+ if(paceActions.has(a)){paceCommand(a,n,s);return}
  if(a==='hear'||a==='slow'){
+   if(s?.pace?.part[s.step]&&b.closest('.drillListen'))temp.heard30=true;
    if(view==='diagnostic'||view==='weekly')temp.examHeard=true;let q=b.closest('.quiz');if(q){if(practice)temp.heard=practice;else if(view==='study'&&s.step>0&&s.step<3&&schedule(S.week,lesson)[s.step-1]===1)temp.heard=S.week+'-ear-'+(s.ans.ear||[]).length}
    speak(b.dataset.en,b,a==='slow');return
  }
@@ -2050,20 +3194,23 @@ document.addEventListener('click',ev=>{
  case 'switch':case 'hide':case 'noKo':
    temp[a]=a==='hide'?!(temp.hide??!!lesson):!temp[a];if(a!=='noKo')db().talk.forEach((_,i)=>delete temp['show'+i]);render();break;
  case 'line':temp['show'+n]=true;render();break;
- case 'finish':
-   if(!ready(s).every(Boolean))return;
-   if(!temp.replay)s.done=true;
-   temp={};save();go('end');break;
+ case 'finish':if(s)finishHalf();break;
+
+
+
+
  case 'tab':tab=n;practice='';temp={};render(true);break;
  case 'cover':temp={cover:!temp.cover};render();break;
  case 'reveal':temp[x]=!temp[x];render();break;
  case 'retry':practice=x;temp={};render(true);break;
  }
 });
+document.addEventListener('input',ev=>{if(ev.target.dataset?.planTime!=null)planChange(ev.target)});
 document.addEventListener('change',ev=>{
  let t=ev.target;planChange(t);
  if(t.id==='chooseVoice'){S.voice=t.value;save()}
- if(t.dataset.goal!==undefined){let s=current();s.checks[+t.dataset.goal]=t.checked;save();$('progressButton').disabled=!ready(s)[3]}
+ if(t.id==='spoken30'&&view==='study'){temp.spoken30=t.checked;$('progressButton').disabled=!t.checked}
+ if(t.dataset.goal!==undefined){let s=current();s.checks[+t.dataset.goal]=t.checked;save();const blocked=!coreReady(s)[3];$('progressButton').disabled=blocked;const tab30=document.querySelector('.halves30 [data-do="part30:1"]');if(tab30)tab30.disabled=blocked}
 });
 modal.addEventListener('close',stop);
 modal.addEventListener('click',e=>{if(e.target===modal&&e.target.closest('dialog')===modal){const r=modal.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)modal.close()}});
