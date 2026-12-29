@@ -61,16 +61,16 @@ dialog{padding:0;background:#fff;color:var(--ink);width:min(580px,94vw);max-widt
 .levels,.scoregrid,.reportNums{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:20px 0}.level,.scoregrid>div,.reportNums>div{background:#f1f5f2;border-radius:15px;padding:16px;font-weight:650}.level.now{background:#def2e8;color:#145a40}.level .tiny{float:right}.level .bar,.scoregrid .bar{margin-top:10px;background:#dce8e1;height:7px}.scoregrid div:nth-child(2) .bar span{background:#9672cc}.scoregrid div:nth-child(3) .bar span{background:#eb9b3c}.scoregrid div:nth-child(4) .bar span{background:#599cd3}.exam h2{margin-bottom:22px;line-height:1.6}.option.chosen,.option:hover{border-color:#399573;background:#eef9f3;color:var(--deep)}.option.chosen i{background:#197552;color:white}.passage,.listenBox{padding:19px;background:#f1f7f2;border-radius:15px;font-size:20px;line-height:1.7;margin-bottom:20px}.listenBox .tiny{display:block;margin-top:9px}.sol{padding:16px 21px;margin:10px 0}.sol p{margin:9px 0}.sol p.en{font-size:18px}.planLayout{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:24px;align-items:start}.planCard{padding:clamp(20px,2.4vw,32px)}.planCard h2{font-size:22px}.planCard h2+p{margin:10px 0 18px}.planCard p{white-space:pre-wrap}.planCard .row{margin:17px 0 0}.planCard>.row+p{margin-top:10px}
 .calendar{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px;margin:18px 0 25px}.calendar>div{display:flex;flex-direction:column;text-align:center;font-size:15px;gap:4px;padding:10px 2px;border-radius:14px;color:#536960;background:#f3f6f3}.calendar .m0,.color0{color:#60449b;background:#f1ebff}.calendar .m1,.color2{color:#954c14;background:#fff1dc}.calendar .meet{font-weight:700}.calendar span{font-size:14px}.color1{color:#225d93;background:#e8f4ff}.color3{color:#14684f;background:#e0f6eb}
 .slotTop,.slots,.slot,.studentRow,.roster,.coachMsg,.offline{display:flex;align-items:center;gap:12px}.slotTop .sess{font-size:15px;white-space:nowrap}.slotTop .selectbox{width:110px}.slotTop .selectbox,.slot .selectbox{margin:0}.slotTop input{max-width:165px;width:145px}.slots{display:grid;grid-template-columns:1fr 1fr;margin:12px 0 14px}.slot{padding:16px;border-radius:17px;gap:15px}.slot>.ico{width:26px;height:26px}.slot>div{min-width:0;flex:1}.slot .tiny{color:inherit;opacity:.92}.slot select:disabled,.slotTop select:disabled,.slotTop input:disabled{opacity:1}.slot .selectbox select{appearance:none;background:transparent;border:none;font-weight:750;color:inherit;font-size:20px;border-radius:4px;padding:2px 26px 2px 0;min-height:34px}.slot .selectbox svg{right:0;color:inherit}.slot .selectbox option{background:#fff;color:var(--ink)}.planLine{border-top:1px solid var(--line);padding:21px 0 7px}.sequence{padding:20px 0 0}.sequence h3{color:var(--gr);font-size:18px;margin-bottom:6px}.sequence>div,.studentRow{display:flex;align-items:center;justify-content:space-between;padding:9px 0;border-bottom:1px solid #edf0ec}.sequence>div b{font-size:15px;color:var(--sub)}.classHead{margin:24px 0 15px}.planCard>.classHead{margin-top:0}.splitRoom{margin:23px 0}.roster{flex-wrap:wrap}.offline,.coachMsg{justify-content:space-between}.offline .row,.offline h2+p{margin:5px 0}.offline .row,.coachMsg button{flex:none}.coachMsg p{white-space:pre-wrap}.reportNums>div{padding:12px 7px;text-align:center}.reportNums strong{display:block;font-size:19px;color:var(--gr)}.reportNums span{font-size:14px;color:var(--sub)}.classTitle{margin-top:20px;font-size:19px;font-weight:bold}.classSub{margin:25px 0 8px}.studentRow b{color:#235f46;font-size:15px}.planCard details p{padding:10px 0;border-top:1px solid var(--line)}
-.field,legend{display:block;font-weight:700;color:var(--deep);margin:14px 0}.field input,.field textarea,.slotTop input,select{width:100%;padding:11px 12px;font:inherit;font-weight:500;color:var(--ink);background:white;border:1px solid #cad8cf;border-radius:12px;font-size:16px;line-height:1.4}.selectbox select{padding-right:36px}.slotTop input{padding:8px 10px}textarea{min-height:98px;resize:vertical}.field input,.field textarea{margin-top:7px}.field .tiny{font-weight:500;display:block;margin-top:5px}fieldset{padding:0;margin:0 0 8px;border:0}legend{margin:0 0 7px}fieldset label{display:inline-flex;gap:6px;align-items:center;margin-right:20px}input[type=radio]{accent-color:var(--gr);width:19px;height:19px}.formMsg,#authMsg{color:#914322;line-height:1.6}.invite{font-family:monospace;font-size:22px;letter-spacing:.08em;word-spacing:.2em;background:var(--mint);padding:17px;margin:15px 0;border-radius:15px;color:var(--deep);text-align:center;user-select:all}.setupList{padding:0 0 0 22px}.setupList li{margin-bottom:10px}.setupList a,.setupList a:visited{color:var(--gr)}.planCard details,.study details{margin-top:20px}.planCard summary,.study summary{color:var(--deep);font-weight:700}#syncBadge{display:block;margin:8px auto 0;color:#147557;font-size:14px;padding:6px 12px}#syncBadge[hidden]{display:none}#syncBadge.alert{background:#fff2da;color:#8c4217}.planCard .scoregrid{grid-template-columns:1fr 1fr}.planCard .scoregrid>div{padding:12px}.lesson .sub{display:block;font-size:15px}.slot .selectbox:focus-within{outline:2px solid var(--gr);outline-offset:3px}.planCard .selectbox{max-width:100%}.selectbox select{min-width:0;appearance:none}.note .phrase.long{font-size:clamp(21px,2.1vw,28px)}
+.field,legend{display:block;font-weight:700;color:var(--deep);margin:14px 0}.field input,.field textarea,.slotTop input,select{width:100%;padding:11px 12px;font:inherit;font-weight:500;color:var(--ink);background:white;border:1px solid #cad8cf;border-radius:12px;font-size:16px;line-height:1.4}.selectbox select{padding-right:36px}.slotTop input{padding:8px 10px}textarea{min-height:98px;resize:vertical}.field input,.field textarea{margin-top:7px}.field .tiny{font-weight:500;display:block;margin-top:5px}fieldset{padding:0;margin:0 0 8px;border:0}legend{margin:0 0 7px}fieldset label{display:inline-flex;gap:6px;align-items:center;margin-right:20px}input[type=radio]{accent-color:var(--gr);width:19px;height:19px}.formMsg,#authMsg{color:#914322;line-height:1.6}.invite{font-family:monospace;font-size:22px;letter-spacing:.08em;word-spacing:.2em;background:var(--mint);padding:17px;margin:15px 0;border-radius:15px;color:var(--deep);text-align:center;user-select:all}.planCard details,.study details{margin-top:20px}.planCard summary,.study summary{color:var(--deep);font-weight:700}#syncBadge{display:block;margin:8px auto 0;color:#147557;font-size:14px;padding:6px 12px}#syncBadge[hidden]{display:none}#syncBadge.alert{background:#fff2da;color:#8c4217}.planCard .scoregrid{grid-template-columns:1fr 1fr}.planCard .scoregrid>div{padding:12px}.lesson .sub{display:block;font-size:15px}.slot .selectbox:focus-within{outline:2px solid var(--gr);outline-offset:3px}.planCard .selectbox{max-width:100%}.selectbox select{min-width:0;appearance:none}.note .phrase.long{font-size:clamp(21px,2.1vw,28px)}
 @media(min-width:711px){.hero p br{display:inline}.hero p{font-size:18px}.heroCopy{max-width:54%}}
 @media(max-width:1000px){.top,.top nav{gap:18px}.topActions{gap:1px}.top nav button{font-size:15px}.brand{font-size:22px}.logo{width:40px;height:40px}.guide{padding:10px 11px;font-size:14px}.topActions .icon{min-width:35px}.slot{padding:12px;gap:10px}.slot>.ico{display:none}.planLayout{gap:15px;grid-template-columns:1.23fr 1fr}}
 @media(max-width:895px){.top{height:auto;flex-wrap:wrap;gap:4px;padding-top:10px}.top nav{width:100%;order:3;height:48px;gap:0;justify-content:space-around}.top nav button{flex:1;font-size:15px}.top nav button.on:after{left:9%;right:9%}.planLayout{grid-template-columns:minmax(0,1fr)}.slot>.ico{display:block}.courseSub{display:none}.lesson .sub{font-size:14px}.topActions{gap:5px}}
-@media(max-width:710px){.level{padding:10px 8px}.levels,.reportNums{gap:6px}.level .tiny{display:block;float:none}.level span{font-size:14px}.level .tiny{font-size:13px}.scoregrid{grid-template-columns:repeat(2,minmax(0,1fr))}.unitsNav{grid-template-columns:1fr 1fr;gap:7px}.unitsNav button{font-size:15px;padding:9px 6px}.hero h1{font-size:28px}.hero p br{display:block}.hero p{font-size:16px;margin:auto}.note .phrase.long{font-size:23px}.planCard{padding:19px 16px}.planCard h2{font-size:21px}.slot>.ico{width:20px;height:20px}.slot .tiny{font-size:13px}.auxrow{justify-content:space-between;gap:5px;margin:8px 0 16px}.auxrow button{font-size:14px}.offline,.coachMsg{align-items:stretch;flex-direction:column}.setupList{font-size:15px}.planCard .row{gap:7px}.planCard .row button{font-size:15px}.slotTop .selectbox{flex:1;min-width:84px;max-width:126px}.slotTop input{width:132px;min-width:101px}.courseSub{display:block}.slotTop{gap:8px}.slotTop .sess{font-size:14px}.field input{min-width:0}.courseBtn{padding:11px 9px}.pageHead h1{font-size:25px}.exam h2{font-size:21px}.slots{gap:8px}.planCard .slot .selectbox select{font-size:18px}.planCard .slot .selectbox .ico{width:18px}.top nav button{font-size:14px}.reportNums strong{font-size:16px}.calendar>div{font-size:14px}.calendar span{font-size:13px}}
+@media(max-width:710px){.level{padding:10px 8px}.levels,.reportNums{gap:6px}.level .tiny{display:block;float:none}.level span{font-size:14px}.level .tiny{font-size:13px}.scoregrid{grid-template-columns:repeat(2,minmax(0,1fr))}.unitsNav{grid-template-columns:1fr 1fr;gap:7px}.unitsNav button{font-size:15px;padding:9px 6px}.hero h1{font-size:28px}.hero p br{display:block}.hero p{font-size:16px;margin:auto}.note .phrase.long{font-size:23px}.planCard{padding:19px 16px}.planCard h2{font-size:21px}.slot>.ico{width:20px;height:20px}.slot .tiny{font-size:13px}.auxrow{justify-content:space-between;gap:5px;margin:8px 0 16px}.auxrow button{font-size:14px}.offline,.coachMsg{align-items:stretch;flex-direction:column}.planCard .row{gap:7px}.planCard .row button{font-size:15px}.slotTop .selectbox{flex:1;min-width:84px;max-width:126px}.slotTop input{width:132px;min-width:101px}.courseSub{display:block}.slotTop{gap:8px}.slotTop .sess{font-size:14px}.field input{min-width:0}.courseBtn{padding:11px 9px}.pageHead h1{font-size:25px}.exam h2{font-size:21px}.slots{gap:8px}.planCard .slot .selectbox select{font-size:18px}.planCard .slot .selectbox .ico{width:18px}.top nav button{font-size:14px}.reportNums strong{font-size:16px}.calendar>div{font-size:14px}.calendar span{font-size:13px}}
 @media(max-width:460px){.topActions .icon{min-width:31px}.topActions{gap:1px}.slot>.ico{display:none}.slot{padding:13px}.top nav button{font-size:14px;letter-spacing:-.06em}.brand{font-size:21px}.guide{padding:9px 10px}.lesson .sub{font-size:13px}.auxrow .ico{display:none}.planCard .row .primary{padding:11px 14px}.slotTop .selectbox select{padding:10px 27px 10px 9px;font-size:15px}.slotTop input{width:117px;font-size:15px;min-width:0}.slotTop .selectbox>.ico{right:6px}.calendar{gap:4px}.courseSub{font-size:13px}.intro .meta{font-size:13px}.slotTop .selectbox{min-width:80px}.hero p{font-size:15px}.top .logo{width:34px}.pageHead .outline{white-space:nowrap}.reportNums span{font-size:13px}.reportNums strong{font-size:15px}}
 @media(max-width:360px){.top nav button{font-size:13px}.guide .ico{display:none}.slotTop input{width:100px}.topActions .icon{min-width:29px}.slotTop .sess{padding:7px}.slot{padding:10px}.top .brand{font-size:20px}.slotTop .selectbox select{font-size:14px}.unitsNav button{font-size:14px}.planCard .row button{font-size:14px}.courseSub{display:none}.lesson .sub{font-size:12px}}
 @media(max-width:380px){.slotTop{gap:5px}.slotTop input{flex:1 0 119px;width:120px;padding:8px 4px;font-size:14px;max-width:142px}.slotTop .selectbox{flex:1 1 86px;max-width:95px}.slotTop .selectbox select{font-size:14px;padding-left:6px}.slotTop .sess{padding:6px;font-size:13px}}
 @media(max-width:330px){.slotTop{display:grid;grid-template-columns:1fr 1.25fr;gap:7px}.slotTop .sess{grid-column:1/-1;justify-self:start}.slotTop input{width:100%}}
-.fbProject{border-radius:17px;background:var(--mint);padding:18px 20px;margin:0 0 21px}.fbProject span{font-size:14px;color:#356458}.fbProject b{display:block;font-size:19px;font-family:var(--eng);color:var(--deep)}.fbProject p,.fbGuide p{font-size:15px;margin-top:8px}.fbGuide summary{cursor:pointer;font-weight:700;color:#1b6047}#rulesDump{font-size:14px;width:100%;padding:10px;background:#f5f7f5;border:1px solid var(--line);border-radius:12px}#copyMsg{font-size:14px;color:var(--gr)}.setupList a{text-decoration:underline}.offline .row{flex-wrap:wrap}.offline>.row{max-width:45%}.modalBody form .asideBtn{margin-right:10px}@media(max-width:710px){.offline>.row{max-width:100%}}
+.offline .row{flex-wrap:wrap}.offline>.row{max-width:45%}.modalBody form .asideBtn{margin-right:10px}@media(max-width:710px){.offline>.row{max-width:100%}}
 
 /* 한걸음영어 교실 */
 button, input, select, textarea {touch-action:manipulation}
@@ -89,14 +89,8 @@ body{background:#f8faf8}
 .loginIntro{margin:28px 0 23px}
 .loginIntro h2{font-size:26px;letter-spacing:-.055em}
 .loginIntro p{margin-top:6px;font-size:16px}
-.providers{display:grid;gap:12px}
-.provider{height:53px;border-radius:14px;position:relative;border:1px solid #d5ded8;transition:.18s;font-size:17px;color:#24382e}
-.provider:hover{transform:translateY(-2px);box-shadow:0 5px 11px #14331f12}
-.provider svg,.provider>b{position:absolute;left:21px;height:23px;width:23px}
-.provider>b{font:bold 23px/23px Arial,sans-serif;-webkit-text-stroke:1.5px}
-.naver{background:#03c75a;color:#fff;border-color:#03c75a;text-shadow:0 1px 3px #00612c4d}
-.apple{background:#151817;color:white;border-color:#151817}
-.email{color:var(--deep);background:#f6faf7;border-color:#d5e5da}
+.mailActions{display:grid;gap:12px}
+.mailActions button{width:100%;min-height:53px;font-size:17px}
 .loginLinks,.settingLinks{display:flex;justify-content:center;align-items:center;gap:12px 22px;flex-wrap:wrap}
 .loginLinks{margin-top:19px}.loginLinks button,.settingLinks button{font-size:15px;padding:5px 1px;color:#21674e}
 .settingLinks{justify-content:flex-start;border-top:1px solid var(--line);padding-top:16px;margin-top:21px}
@@ -153,11 +147,11 @@ body{background:#f8faf8}
 .coverArt .heroMeta{font-size:14px;gap:8px}.coverArt .heroMeta .tag{padding:4px 9px}
 .coverArt h1{font-size:32px;margin:13px 0 6px}.coverArt .introTxt p{font-size:15px}
 .loginCard{padding:20px 26px}.loginIntro{margin:17px 0}.loginIntro h2{font-size:23px}.loginIntro p{margin-top:2px}
-.providers{gap:10px}.loginLinks{margin-top:12px}
+.mailActions{gap:10px}.loginLinks{margin-top:12px}
 .quickStart{margin-top:16px;gap:8px;padding:16px 19px}.inclass nav{gap:0}
 }
 @media(max-width:560px){
-.top.attop{padding:10px 0}.attop .topActions{gap:8px}.attop .topActions .asideBtn{display:none}
+.top.attop{padding:10px 0}.attop .topActions{gap:8px}.attop .topActions .asideBtn{white-space:nowrap}
 .top.inclass .brand{font-size:18px;gap:3px}.inclass .brand .logo{width:28px;height:32px}
 .inclass .tool{padding:4px 5px;gap:2px;min-width:38px;font-size:14px}.tool .ico{height:18px;width:18px}
 .top.inclass nav button{font-size:14px;letter-spacing:-.055em}.top.inclass .topActions{gap:1px}
@@ -165,7 +159,7 @@ body{background:#f8faf8}
 .coverArt h1{font-size:clamp(22px,6.2vw,30px);margin:8px 0 0}.coverArt .introTxt p{display:none}
 .loginCard{padding:17px;border-radius:21px}.roles button{font-size:15px;padding:11px 0}
 .loginIntro{margin:14px 0}.loginIntro h2{font-size:21px}.loginIntro p{font-size:15px}
-.provider{font-size:16px;height:47px}.provider svg,.provider>b{height:21px;width:21px;left:15px}
+.mailActions button{font-size:16px;min-height:47px}
 .loginLinks{gap:12px}.loginLinks button{font-size:14px}.quickStart>div{gap:6px}.quickStart>div>span{margin:0;font-size:14px}
 .quickStart>div>strong{font-size:15px}.quickStart>div>.ico{width:17px;height:17px}
 .quickStart button,.quickStart.compact button{min-height:40px;padding:10px;font-size:14px}.quickStart{padding:14px 13px}
@@ -180,8 +174,6 @@ body{background:#f8faf8}
 
 
 /* 한걸음영어 · 미리 듣기 */
-.provider.kakao{border-radius:12px;background:#fee500;border-color:#fee500;color:rgba(0,0,0,.85)}
-.provider.kakao svg{fill:#000}
 .coverArt{gap:34px;padding-bottom:44px;justify-content:space-evenly;background:#def1e6}
 .hero{background:#def1e6;justify-content:space-between;gap:24px}
 .paperPad{position:relative;min-width:0;isolation:isolate;text-align:left;--pad:30px;--rail:16px;--paper:#fffef9}
@@ -217,7 +209,6 @@ body{background:#f8faf8}
 .sessionTicks li{color:var(--sub);font-size:15px;gap:6px}
 .sessionTicks li.filled{color:var(--gr);font-weight:700}
 .sessionTicks .ico,.markText .ico{width:20px;height:20px}
-.kakaoAddress{display:block;font-size:13px;overflow-wrap:anywhere;letter-spacing:0;word-break:break-all;user-select:all;padding:8px 10px;line-height:1.5;background:white;border:1px solid var(--line);border-radius:7px;margin:5px 0 10px}
 @media(max-width:980px){
  .coverArt{padding-bottom:34px}
  .paperPad{--pad:23px;--rail:12px}
@@ -287,6 +278,24 @@ body{background:#f8faf8}
 .mailCard.verified{background:#f4faf5;color:#19684b;font-weight:700;padding:12px 15px}
 .mailCard .ico{flex-shrink:0;color:#187455}
 .mailButtons .primary .ico{color:inherit}
+
+.loginErr{overflow-wrap:anywhere}
+.privacyPick{border:0;margin:21px 0 0;padding:0;min-width:0}
+.privacyPick legend{font-size:16px;font-weight:750;color:var(--deep);margin-bottom:9px}
+.privacyPick label{display:flex;align-items:flex-start;gap:11px;padding:12px 14px;border:1px solid var(--line);border-radius:14px;margin-bottom:8px;cursor:pointer;background:#fff}
+.privacyPick label:has(input:checked){border-color:var(--gr);background:#eef9f2}
+.privacyPick input[type=radio]{appearance:auto;flex-shrink:0;width:18px;height:18px;min-height:auto;padding:0;accent-color:var(--gr);margin:4px 0 0}
+.privacyPick small,.privacyRow p,.spaceMsg{display:block;font-size:14px;line-height:1.55;color:#50675d}
+.privacyPick small{margin-top:3px}
+.privacyRow,.approvalRow{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:13px}
+.privacyRow{padding:16px 23px;border-radius:17px;background:#fff;border:1px solid var(--line);margin-top:18px}
+.privacyRow p{margin-top:2px}
+.approvalRow{border-top:1px solid #cddfd7;margin-top:15px;padding:14px 0 0}
+.approvalRow .row{margin:0;gap:9px}
+.approvalRow .miniPill{margin-left:6px}
+.spaceMsg{padding:20px 0 5px}
+.mailWait{display:grid;gap:12px;border-top:1px solid var(--line);padding-top:22px}
+.mailWait p{margin:0 0 8px}
 </style></head><body>
 <header><div class="wrap top" id="top"></div></header>
 <button type="button" id="syncBadge" hidden data-do="account"></button>
@@ -392,7 +401,7 @@ const labels52=['파닉스 기초','소리와 생활 표현','일상에서 대�
 const bounds=[0,5,10,15,20,28,36,44,52],which=w=>bounds.findIndex(a=>a>w)-1;
 const clone=a=>JSON.parse(JSON.stringify(a)),pick=(a,fallback)=>Number.isInteger(a)&&a>=0&&a<52?a:fallback;
 const validPlan=p=>p&&Array.isArray(p.order)&&p.order.length===4&&[0,1,2,3].every(i=>p.order.includes(i))&&Array.isArray(p.day)&&p.day.length===2&&p.day.every(n=>Number.isInteger(n)&&n>=0&&n<=6)&&p.day[0]<p.day[1]&&Array.isArray(p.time)&&p.time.length===2&&p.time.every(v=>typeof v==='string'&&/^([01]\d|2[0-3]):[0-5]\d$/.test(v));
-const state=()=>({week:0,entry:0,sessions:{},locks:{},pins:{},mistakes:{},speed:.9,voice:'',plan:baseline(),assessment:null,attempt:[],localTip:'',localTask:null,weekly:{},myTime:null});
+const state=()=>({week:0,entry:0,sessions:{},locks:{},pins:{},mistakes:{},speed:.9,voice:'',plan:baseline(),assessment:null,attempt:[],localTip:'',localTask:null,weekly:{},reviewGrants:{},myTime:null});
 function restore(obj){
  let next=state();
  if(!obj||typeof obj!=='object')return next;
@@ -419,6 +428,7 @@ function restore(obj){
  for(let k of Object.keys(obj.mistakes||{}))if(/^([0-9]|[1-4]\d|5[01])-((word|ear)-[012]|read-[01])$/.test(k))next.mistakes[k]=true;
  const clean=a=>Array.isArray(a)&&a.length<=16&&a.every(x=>[0,1,2,3,4].includes(x))?a.slice():[];
  for(let w=1;w<=51;w++){const a=obj.weekly?.[w];if(Array.isArray(a)&&a.length<=4&&a.every(n=>[0,1,2,3].includes(n)))next.weekly[w]=a.slice()}
+ for(let w=1;w<=51;w++){let val=obj.reviewGrants?.[w];if(typeof val==='string'&&/^[0-9A-F]{24}$/.test(val))next.reviewGrants[w]=val}
  if(obj.myTime&&validPlan({...obj.myTime,order:[0,1,2,3]}))next.myTime={day:obj.myTime.day,time:obj.myTime.time};
  next.attempt=clean(obj.attempt).slice(0,15);
  if(clean(obj.assessment?.answers).length===16)next.assessment=assess(obj.assessment.answers);
@@ -445,10 +455,10 @@ const stepNames=(w,i)=>[i?(schedule(w,0).includes(0)?'단어 복습':'단어 예
 const fresh=()=>!S.assessment&&!S.legacy;
 const teacherName=()=>escapeText(link?.mentor||'선생님'), learnerName=()=>escapeText(student()?profile.name:'학생');
 const mineKey=()=>teacher()?'step52.teacher.'+profile.uid:KEY;
-function readGuest(){try{return restore(JSON.parse(localStorage.getItem(mineKey())||'{}'))}catch{saved=false;return state()}}
+function readGuest(){try{return restore(JSON.parse((demoMode?sessionStorage:localStorage).getItem(mineKey())||'{}'))}catch{saved=false;return state()}}
 function save(){
  if(student()){queueRecord();return}
- try{localStorage.setItem(mineKey(),JSON.stringify(S));saved=true}catch{saved=false}
+ try{(demoMode?sessionStorage:localStorage).setItem(mineKey(),JSON.stringify(S));saved=true}catch{saved=false}
 }
 function saveLabel(){
  if(student())return cloudStatus();
@@ -594,19 +604,16 @@ Object.assign(icons,{
  plus:'<path d="M4 12h16M12 4v16"/>',notice:'<path d="M4 17h16l-2-4V9a6 6 0 0 0-12 0v4zM10 21h4M12 2v1"/>',
  group:'<circle cx="9" cy="8" r="4"/><path d="M2 21v-2a7 6 0 0 1 14 0v2M16 5a3 3 0 0 1 0 6m2 3q4 1 4 6"/>'
 });
-const E=escapeText,roleLabel=r=>r==='teacher'?'선생님':r==='pending'?'승인 대기':'학생';
-const googleMark='<svg aria-hidden="true" viewBox="0 0 24 24"><path fill="#4285F4" d="M22.6 12.2q0-1.15-.2-2.2H12v4.2h6a5.4 5.4 0 0 1-2.3 3.5v2.8h3.6c2.1-2 3.3-4.8 3.3-8.3Z"/><path fill="#34A853" d="M12 23c3 0 5.55-1 7.35-2.6l-3.6-2.8q-1.5 1.1-3.75 1.1a6.65 6.65 0 0 1-6.24-4.6H2.1v2.86A11.1 11.1 0 0 0 12 23Z"/><path fill="#FBBC05" d="M5.76 14.1a6.6 6.6 0 0 1 0-4.2V7H2.1a11 11 0 0 0 0 10Z"/><path fill="#EA4335" d="M12 5.36c1.68 0 3.15.58 4.32 1.68l3.15-3.16A10.6 10.6 0 0 0 12 1a11 11 0 0 0-9.9 6l3.66 2.9A6.67 6.67 0 0 1 12 5.36Z"/></svg>';
-const appleMark='<svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M16.8 1c.1 1.3-.55 2.7-1.3 3.6-.9 1-2.2 1.7-3.6 1.6-.1-1.4.6-2.8 1.4-3.6.9-.9 2.4-1.6 3.5-1.6ZM20.8 8.5c-2.8 1.8-3.3 6.1.6 8-.45 1.42-1.2 2.64-2.1 4.02-1.12 1.6-2.22 2.6-3.8 2.37-1.67-.25-2.36-1.36-4.8-.48-1.84.7-2.98.9-4.4-.76-3.35-3.85-5.47-10.28-1.86-13.97 1.54-1.59 3.65-1.94 5.79-1.16 2.17.8 2.25.4 4.45-.23 2.6-.76 4.77.33 6.12 2.21Z"/></svg>';
+const E=escapeText,roleLabel=r=>r==='teacher'?'선생님':r==='pending'||r==='pendingStudent'?'승인 대기':'학생';
 let loginRole='student',requestedRole='',demoMode=false,realCloud=null,readyUser=null;
 const roleSelect=(v,long=true)=>`<div class="roles" role="group" aria-label="역할 선택">${['student','teacher'].map((r,i)=>btn(roleLabel(r)+(long?'으로 로그인':''),(long?'loginRole:':'editRole:')+i,v===r?'chosen':'','',`aria-pressed="${r===v}"`)).join('')}</div>`;
 const blankHint=(title,txt,act)=>`<section class="panel planCard emptyClass"><h2>${title}</h2><p>${txt}</p><div class="row">${act||''}</div></section>`;
-const kakaoMark='<svg aria-hidden="true" viewBox="61 16 14 14" fill="#000"><path d="M68.001 16.5225C64.4222 16.5225 61.5225 19.0037 61.5225 22.0641C61.5225 24.0312 62.7219 25.7596 64.5292 26.7423L63.9181 29.2113C63.8954 29.285 63.9132 29.364 63.9619 29.4184C63.9975 29.457 64.0461 29.478 64.0931 29.478C64.1337 29.478 64.1742 29.464 64.2082 29.4341L66.834 27.5144C67.2117 27.5723 67.6007 27.6039 67.9994 27.6039C71.5767 27.6039 74.478 25.1226 74.478 22.0623C74.478 19.002 71.5783 16.5225 68.001 16.5225Z"/></svg>';
 function welcome(){
  return `<div class="welcome"><section class="coverArt"><div class="introTxt"><div class="heroMeta"><span class="tag">52주 영어 교실</span>주 2회 <span class="dot"></span> 한 번에 30분</div><h1>오늘도 한 걸음,<br><span>영어로 말해요.</span></h1><p>첫 소리부터 일상 대화까지 함께 배워요.</p></div>${paperCard('phrase')}</section>
  <section class="loginCard"><div class="chooseRole">${roleSelect(loginRole)}</div><div class="loginIntro"><h2>${loginRole==='student'?'오늘의 수업을 시작해요':'우리 반 수업을 준비해요'}</h2><p>${loginRole==='student'?'수업과 숙제를 한곳에서 확인하세요.':'학생별 진도와 복습 결과를 확인하세요.'}</p></div>
- <div class="providers">${btn(googleMark+'구글로 로그인','social:0','provider google')}${btn(kakaoMark+'카카오로 로그인','social:3','provider kakao')}${btn('<b aria-hidden="true">N</b>네이버로 로그인','social:1','provider naver')}${btn('이메일로 로그인','email','provider email','email')}${btn(appleMark+'애플로 로그인','social:2','provider apple')}</div>
+ ${awaitingMail?`<div class="mailWait"><h3>이메일 인증 대기 중</h3><p>메일에서 링크를 누른 뒤 여기서 확인해 주세요.</p>${btn('인증 메일 확인 · 재전송','waitMail','primary','email')}${btn('로그아웃','logout','outline')}</div>`:`<div class="mailActions">${btn('이메일로 로그인','email','primary','email')}${btn('이메일 회원가입','signup','outline','user')}</div>
  <p class="formMsg loginErr" id="frontMsg" role="status">${mode==='problem'?'로그인 연결을 확인해 주세요.':''}</p>
- <div class="loginLinks">${btn('이메일 회원가입','signup','asideBtn')}${btn('기기에서 체험하기','demo','asideBtn')}</div>
+ <div class="loginLinks">${btn('비밀번호 찾기','forgot','asideBtn')}${btn('기기에서 체험하기','demo','asideBtn')}</div>`}
  </section></div><div class="quickStart"><div>${icon('cal')}<strong>한 주 스케줄</strong> <span>${when(S.plan,0)}　·　${when(S.plan,1)}</span></div>${btn('스케줄 짜기','planner','tint small')}${btn('로그인 없이 수업 보기','home','outline small')}</div>`
 }
 function topbar(){
@@ -616,13 +623,13 @@ function topbar(){
  const dot=n=>n>0?`<span class="unread">${n>99?'99+':n}</span>`:'';
  const tool=(t,a,ic,count=0)=>btn(`<span>${t}</span>`+dot(count),a,'tool '+(view===a?'active':''),ic);
  const msg=tool('문자','messages','message',unreadChat()),work=tool('숙제','homework','task',student()?outstanding():0);
- const end=profile? (teacher()?work+msg+tool('학생 현황','reports','group',alerts().length):msg+work)+tool('설정','account','gear'):entry?btn('수업 둘러보기','home','asideBtn','book')+btn('연결 안내','setup','guide','gear'):ib('guide','guide','선생님 가이드')+ib('gear','config','소리 설정')+btn('로그인','account','guide','user');
+ const end=profile? (teacher()?work+msg+tool('학생 현황','reports','group',alerts().length):msg+work)+tool('설정','account','gear'):entry?btn('수업 둘러보기','home','asideBtn','book'):ib('guide','guide','선생님 가이드')+ib('gear','config','소리 설정')+btn('로그인','account','guide','user');
  $('top').className='wrap top '+(entry?'attop':profile?'inclass':'');
  $('top').innerHTML=btn(logo+'한걸음영어',entry?'welcome':'home','brand')+(entry?'':`<nav aria-label="주 메뉴">${nav}</nav>`)+`<div class="topActions">${end}</div>`;
 }
 function accountLine(){
  if(!profile)return '';
- return `<div class="identity"><div><b>${E(profile.name)}</b> ${roleLabel(profile.role)} ${demoMode?'<span class="miniPill local">이 기기 체험</span>':''}</div>${btn(E(roomDoc?.title||'반 연결하기'),'room','asideBtn','group')}</div>`;
+ return `<div class="identity"><div><b>${E(profile.name)}</b> ${roleLabel(profile.role)} ${demoMode?'<span class="miniPill local">이 기기 체험</span>':''}</div>${btn(E(roomDoc?.title||(waiting(mySeat?.role)?'승인 대기 중':'반 연결하기')),'room','asideBtn','group')}</div>`;
 }
 function dashboardStrip(){
  const p=weekPlan(S.week);
@@ -719,7 +726,9 @@ function wAction(a,n){
   temp.pick=n;render();return true
  }
  if(a==='wnext'){
-  if(temp.pick===undefined||arr.length>=4)return true;arr.push(temp.pick);save();
+  if(temp.pick===undefined||arr.length>=4)return true;
+  if(!arr.length&&captureScope())S.reviewGrants[w]=mySeat.grant;
+  arr.push(temp.pick);save();
   temp.pick=undefined;temp.examHeard=false;if(arr.length===4)view='weekScore';render(true);return true
  }
  return false
@@ -997,11 +1006,10 @@ function feedback(r,o,local){
 function guestRoom(){
  const r=selectedLink(),o=teacher()?report:S;
  const start=`<div class="pageHead"><div><h1>${teacher()?'학생 지도':'내 교실'}</h1><p>${profile?escapeText(profile.name)+' · '+(teacher()?'교사':'학생')+' 계정':'현재 이 브라우저에서 혼자 공부하고 있어요.'}</p></div>${btn(profile?'내 계정':pendingUser?'계정 확인':'로그인','account','outline','user')}</div>`;
- if(!profile)return start+`<section class="panel planCard offline"><div><h2>선생님과 함께 공부하기</h2><p>${'선생님이 공유한 반 코드는 로그인한 다음 내 교실에서 입력하세요.'}</p></div><div class="row">${mode==='ready'&&!pendingUser?btn('회원가입','signup','primary','user'):mode==='problem'?btn('다시 열기','reopen','primary','refresh'):''}${btn('연결 안내','setup','outline','guide')}</div></section>
+ if(!profile)return start+`<section class="panel planCard offline"><div><h2>선생님과 함께 공부하기</h2><p>${'선생님이 공유한 반 코드는 로그인한 다음 내 교실에서 입력하세요.'}</p></div><div class="row">${mode==='ready'&&!pendingUser?btn('회원가입','signup','primary','user'):mode==='problem'?btn('다시 열기','reopen','primary','refresh'):''}</div></section>
  <div class="between classHead"><h2>한 기기에서 같이 공부하기</h2>${btn('수업 가이드','guide','tint small','guide')}</div>
  <div class="planLayout">${teacherPanel(o,'학생')}<div>${feedback(null,o,true)}<div class="callout">여기에 입력한 계획과 지도 내용은 이 브라우저 안에서만 보여요. 다른 기기로 전송되지 않아요.</div></div></div>`;
 }
-const securityRules="rules_version = '2';\nservice cloud.firestore {\n match /databases/{database}/documents {\n  function signed() { return request.auth != null; }\n  function uid() { return request.auth.uid; }\n  function mine(id) { return signed() && uid()==id; }\n  function delta(fields) { return request.resource.data.diff(resource.data).affectedKeys().hasOnly(fields); }\n  function only(fields) { return request.resource.data.keys().hasOnly(fields); }\n  function short(v,n) { return v is string && v.size()<=n; }\n  function text(v,n) { return short(v,n) && v.size()>0; }\n  function code(v) { return v is string && v.matches('^[0-9A-F]{16}$'); }\n  function member(id) { return get(/databases/$(database)/documents/hgMembers/$(id)).data; }\n  function selfAfter() { return getAfter(/databases/$(database)/documents/hgMembers/$(uid())).data; }\n  function room(c) { return get(/databases/$(database)/documents/hgRooms/$(c)).data; }\n  function roomAfter(c) { return getAfter(/databases/$(database)/documents/hgRooms/$(c)).data; }\n  function person(c,id) { return get(/databases/$(database)/documents/hgRooms/$(c)/people/$(id)).data; }\n  function open(c) { return signed() && room(c).closed==false; }\n  function owner(c) { return open(c) && room(c).owner==uid(); }\n  function inside(c) { return open(c) && person(c,uid()).role in ['teacher','student']; }\n  function staff(c) { return open(c) && person(c,uid()).role=='teacher'; }\n  function learner(c) { return open(c) && person(c,uid()).role=='student'; }\n  function studentOf(c,id) { return code(c) && staff(c) && person(c,id).role=='student'; }\n  function clock(t) { return t is string && t.matches('^([01][0-9]|2[0-3]):[0-5][0-9]$'); }\n  function validPlan(p) {\n   return p is map && p.keys().hasOnly(['day','time','order']) &&\n    p.order is list && p.order.size()==4 && p.order.hasAll([0,1,2,3]) &&\n    p.day is list && p.day.size()==2 && p.day[0] is int && p.day[1] is int &&\n    p.day[0]>=0 && p.day[0]<p.day[1] && p.day[1]<=6 && p.time is list &&\n    p.time.size()==2 && clock(p.time[0]) && clock(p.time[1]);\n  }\n  function changedRoom(field,roles) {\n   let old=resource.data.get(field,'');\n   let next=request.resource.data.get(field,'');\n   return old==next ||\n    ((old=='' || room(old).closed==true || !existsAfter(/databases/$(database)/documents/hgRooms/$(old)/people/$(uid()))) &&\n    (next=='' || (code(next) && roomAfter(next).closed==false &&\n      getAfter(/databases/$(database)/documents/hgRooms/$(next)/people/$(uid())).data.role in roles)));\n  }\n  match /hgMembers/{id} {\n   function valid() {\n    let r=request.resource.data;\n    return text(r.name,24) && r.role in ['student','teacher'] &&\n      (r.get('studentRoom','')=='' || r.get('studentRoom','')!=r.get('teacherRoom',''));\n   }\n   allow get: if mine(id);\n   allow create: if mine(id) && valid() && only(['name','role','ticket','studentRoom','teacherRoom']) &&\n    request.resource.data.ticket=='' && request.resource.data.studentRoom=='' && request.resource.data.teacherRoom=='';\n   allow update: if mine(id) && valid() && delta(['name','role','studentRoom','teacherRoom']) &&\n    changedRoom('studentRoom',['student']) && changedRoom('teacherRoom',['teacher','pending']);\n  }\n  match /hgRecords/{id} {\n   function record() {\n    let d=request.resource.data;\n    return only(['rev','updated','payload']) && d.rev is int && d.updated==request.time && short(d.payload,300000);\n   }\n   allow get: if mine(id) || (signed() && studentOf(member(id).get('studentRoom',''),id));\n   allow create: if mine(id) && record() && request.resource.data.rev==1;\n   allow update: if mine(id) && record() && request.resource.data.rev==resource.data.rev+1;\n  }\n  match /hgRooms/{c} {\n   allow get: if signed() && code(c);\n   allow create: if signed() && code(c) && only(['owner','title','plan','closed','at']) &&\n    request.resource.data.owner==uid() && text(request.resource.data.title,32) &&\n    request.resource.data.closed==false && request.resource.data.at==request.time &&\n    validPlan(request.resource.data.plan) && selfAfter().teacherRoom==c &&\n    getAfter(/databases/$(database)/documents/hgRooms/$(c)/people/$(uid())).data.role=='teacher';\n   allow update: if (owner(c) && delta(['closed']) && request.resource.data.closed==true) ||\n     (staff(c) && delta(['plan']) && validPlan(request.resource.data.plan));\n   match /people/{id} {\n    function validSeat() {\n     let p=selfAfter();\n     let r=request.resource.data;\n     return only(['name','role']) && text(r.name,24) && r.name==p.name && roomAfter(c).closed==false &&\n      ((r.role=='student' && p.studentRoom==c && roomAfter(c).owner!=id) ||\n       (p.teacherRoom==c && ((roomAfter(c).owner==id && r.role=='teacher') ||\n         (roomAfter(c).owner!=id && r.role=='pending'))));\n    }\n    allow get: if mine(id) || inside(c);\n    allow list: if inside(c);\n    allow create: if mine(id) && validSeat();\n    allow update: if (mine(id) && open(c) && delta(['name']) && request.resource.data.name==selfAfter().name) ||\n     (owner(c) && resource.data.role=='pending' && delta(['role']) && request.resource.data.role=='teacher');\n    allow delete: if mine(id) && open(c) && room(c).owner!=id &&\n     selfAfter().get('studentRoom','')!=c && selfAfter().get('teacherRoom','')!=c;\n   }\n   match /notices/{id} {\n    allow read: if staff(c);\n    allow create: if inside(c) && only(['was','uid','name','at']) && mine(request.resource.data.uid) &&\n     request.resource.data.was==person(c,uid()).name && request.resource.data.name==selfAfter().name &&\n     request.resource.data.name!=request.resource.data.was && request.resource.data.at==request.time &&\n     getAfter(/databases/$(database)/documents/hgRooms/$(c)/people/$(uid())).data.name==request.resource.data.name;\n   }\n   match /posts/{id} {\n    allow read: if inside(c);\n    allow create: if inside(c) && only(['uid','name','role','text','at']) && mine(request.resource.data.uid) &&\n      request.resource.data.role==person(c,uid()).role && request.resource.data.name==person(c,uid()).name &&\n      request.resource.data.at==request.time && text(request.resource.data.text,600);\n   }\n   match /guides/{id} {\n    function guide() {\n     let r=request.resource.data;\n     let p=r.get('plan',null);\n     let a=r.get('assign',null);\n     return only(['plan','assign','question','feedback']) && (p==null || validPlan(p)) &&\n      (a==null || (a is int && a>=0 && a<52)) && short(r.get('question',''),600) &&\n      short(r.get('feedback',''),600);\n    }\n    allow read: if (mine(id) && learner(c)) || staff(c);\n    allow create: if guide() && ((mine(id) && learner(c) && only(['question'])) ||\n      (studentOf(c,id) && only(['plan','assign','feedback'])));\n    allow update: if guide() && ((mine(id) && learner(c) && delta(['question'])) ||\n      (studentOf(c,id) && delta(['plan','assign','feedback'])));\n   }\n   match /tasks/{task} {\n    allow read: if inside(c);\n    allow create: if staff(c) && task.matches('^[0-9A-F]{24}$') && only(['uid','name','text','at','seq','due']) &&\n     mine(request.resource.data.uid) && request.resource.data.name==person(c,uid()).name &&\n     request.resource.data.at==request.time && text(request.resource.data.text,600) &&\n     request.resource.data.seq is int && request.resource.data.seq>=0 && request.resource.data.seq<20 &&\n     request.resource.data.due is string && request.resource.data.due.matches('^([0-9]{4}-[0-9]{2}-[0-9]{2})?$');\n   }\n   match /turnins/{key} {\n    function solution() {\n     let d=request.resource.data;\n     return only(['uid','task','text','at']) && mine(d.uid) && short(d.text,600) && d.at==request.time &&\n      d.task is string && d.task.matches('^[0-9A-F]{24}$') && key==d.task+'_'+uid() &&\n      exists(/databases/$(database)/documents/hgRooms/$(c)/tasks/$(d.task));\n    }\n    allow read: if staff(c) || (learner(c) && resource.data.uid==uid());\n    allow create, update: if learner(c) && solution();\n   }\n  }\n }\n}\n";
 const firebaseConfig=Object.freeze({
  apiKey:"AIzaSyAX4Nkx2TgoN17UZPhpUMjXwkKiRquOnj8",
  authDomain:"onestepenglish-5121a.firebaseapp.com",
@@ -1010,18 +1018,17 @@ const firebaseConfig=Object.freeze({
  messagingSenderId:"19816683210",
  appId:"1:19816683210:web:5f44c7091467ed46170633"
 });
-const fbConsole='https://console.firebase.google.com/project/'+firebaseConfig.projectId;
 let needProfile=false;
 let activeConfig=null,unsubs=[],reportOff=null,requestNo=0,lastRev=0,sendRunning=false,dirty=false,writeTimer,failed=false,signUpData=null,pendingUser=null,accountMessage='',authHook=null,configLoading=false;
 const ref=(kind,id)=>cloud.doc(cloud.db,'hg'+kind,id),userRef=kind=>ref(kind,profile.uid);
 
 function friendly(e){
  let code=e.code||'';
- return ({'auth/popup-closed-by-user':'로그인 창을 닫았어요.','auth/popup-blocked':'로그인 팝업을 허용해 주세요.','auth/unauthorized-domain':'Firebase Authentication의 승인된 도메인에 현재 웹 주소의 도메인을 추가하세요.','auth/account-exists-with-different-credential':'같은 이메일로 가입한 로그인 방법을 사용해 주세요.','auth/email-already-in-use':'이미 사용하는 이메일이에요. 로그인해 주세요.','auth/user-disabled':'사용이 중지된 계정이에요.','auth/invalid-email':'올바른 이메일을 입력해 주세요.','auth/invalid-credential':'이메일과 비밀번호를 확인해 주세요.','auth/wrong-password':'입력한 계정을 확인해 주세요.','auth/user-not-found':'계정을 확인해 주세요.','auth/configuration-not-found':'Firebase에서 Authentication 설정을 확인해 주세요. 교실 연결 안내에서 이메일/비밀번호 설정 화면을 열 수 있어요.','auth/operation-not-allowed':'Firebase Authentication에서 선택한 로그인 방법을 활성화해 주세요.','auth/weak-password':'더 안전한 비밀번호를 입력해 주세요.','auth/password-does-not-meet-requirements':'프로젝트의 비밀번호 요구 사항을 확인해 주세요.','auth/too-many-requests':'시도 횟수가 많아요. 잠시 후 다시 시도해 주세요.','auth/network-request-failed':'로그인 서버에 연결할 수 없어요. 인터넷 연결을 확인해 주세요.','auth/invalid-api-key':'웹 앱의 API 키를 확인해 주세요.','permission-denied':'접근 권한이 없어요. 교실 연결과 Firestore 보안 규칙을 확인해 주세요.','unavailable':'서버에 연결하지 못했어요. 인터넷 연결을 확인해 주세요.'})[code]||e.userText||'연결을 확인하지 못했어요. 인터넷과 Firebase 프로젝트 설정을 확인해 주세요.'
+ return ({'auth/email-already-in-use':'이미 사용하는 이메일이에요. 로그인해 주세요.','auth/user-disabled':'사용이 중지된 계정이에요.','auth/invalid-email':'올바른 이메일을 입력해 주세요.','auth/invalid-credential':'이메일과 비밀번호를 확인해 주세요.','auth/wrong-password':'입력한 계정을 확인해 주세요.','auth/user-not-found':'계정을 확인해 주세요.','auth/configuration-not-found':'지금은 로그인할 수 없어요. 잠시 후 다시 시도해 주세요.','auth/operation-not-allowed':'지금은 이메일 로그인을 이용할 수 없어요.','auth/weak-password':'더 안전한 비밀번호를 입력해 주세요.','auth/password-does-not-meet-requirements':'영문, 숫자, 기호를 섞어 더 긴 비밀번호를 입력해 주세요.','auth/too-many-requests':'시도 횟수가 많아요. 잠시 후 다시 시도해 주세요.','auth/network-request-failed':'로그인 서버에 연결할 수 없어요. 인터넷 연결을 확인해 주세요.','auth/invalid-api-key':'지금은 로그인할 수 없어요. 잠시 후 다시 시도해 주세요.','permission-denied':'현재 계정으로 접근할 수 없어요.','unavailable':'서버에 연결하지 못했어요. 인터넷 연결을 확인해 주세요.'})[code]||e.userText||'연결이 원활하지 않아요. 잠시 후 다시 시도해 주세요.'
 }
 const userError=msg=>Object.assign(new Error(msg),{userText:msg});
 function cloudStatus(){
- if(!student())return '';if(demoMode&&!failed)return '체험 기록은 이 브라우저에만 저장돼요.';
+ if(!student())return '';if(shareTrouble)return '반에 공유할 기록의 동기화를 확인하세요.';if(demoMode&&!failed)return '체험 기록은 이 탭을 닫으면 사라져요.';
  if(pendingUpdate)return '다른 기기에 새 기록이 있어요. 설정에서 저장할 기록을 선택해 주세요.';
  if(failed)return '동기화에 실패했어요. 설정에서 재시도해 주세요.';
  return dirty||sendRunning?'학습 기록을 동기화하고 있어요.':'계정에 학습 기록이 저장돼요.'
@@ -1040,7 +1047,10 @@ function parseRecord(doc){
  try{return {rev:r.rev||0,state:restore(JSON.parse(r.payload||'{}'))}}catch{throw userError('저장된 학습 기록을 읽지 못했어요.')}
 }
 function guestHasData(){let g=readGuest();return !!(g.assessment||g.attempt.length||Object.keys(g.pins).length||Object.keys(g.sessions).length)}
-function queueRecord(){
+let queuedScope=null;
+function queueRecord(share=true){
+ const chosen=share?captureScope():null;
+ queuedScope=dirty&&queuedScope?.grant!==chosen?.grant?null:chosen;
  dirty=true;failed=false;syncBadge();clearTimeout(writeTimer);
  if(!pendingUpdate)writeTimer=setTimeout(pushRecord,420)
 }
@@ -1054,15 +1064,18 @@ function mergeIncoming(rec){
 async function pushRecord(){
  if(!student()||!dirty||sendRunning||pendingUpdate)return;
  const epoch=requestNo,target=userRef('Records'),currentRev=lastRev,payload=JSON.stringify(S);
+ const captured=queuedScope;queuedScope=null;let change=null;
  sendRunning=true;dirty=false;syncBadge();
  try{
   await cloud.runTransaction(cloud.db,async tx=>{
    let snapshot=await tx.get(target);
    if((snapshot.data()?.rev||0)!==currentRev){throw userError('다른 기기에 새 진도가 있어요.')}
+   if(captured?.mode==='future')change=summarize(JSON.parse(payload),parseRecord(snapshot).state,captured.grant);
    tx.set(target,{payload,updated:cloud.serverTimestamp(),rev:currentRev+1})
   });
   if(!active(epoch))return;
   lastRev=currentRev+1;failed=false;
+  if(captured)await publishSummary(captured,change);
   if(pendingUpdate?.rev<=lastRev)pendingUpdate=null;
  }catch(e){
   if(!active(epoch))return;
@@ -1073,18 +1086,98 @@ async function pushRecord(){
   if(active(epoch)){sendRunning=false;syncBadge();if(dirty&&!failed&&!pendingUpdate)writeTimer=setTimeout(pushRecord,250)}
  }
 }
+const waiting=r=>r==='pendingStudent'||r==='pending';
+const shareOptions={future:'승인 후 새 기록만',all:'이전 기록 포함',off:'공유 안 함'};
+const scopeOf=p=>p?.grant&&['future','all'].includes(p.share)?p.share:'off';
+const choiceText={future:'이 반에서 공유를 시작한 뒤 진행한 수업과 새로 마친 복습만 보여요.',all:'반에 들어오기 전의 진도와 복습 결과도 포함해요.',off:'진도와 복습 결과는 나만 볼 수 있어요.'};
+function shareForm(key,chosen){
+ return `<fieldset class="privacyPick"><legend>선생님과 공유할 학습 기록</legend>${Object.entries(shareOptions).map(([k,title])=>`<label><input type="radio" name="${key}" value="${k}" ${chosen===k?'checked':''}><span><strong>${title}</strong><small>${choiceText[k]}</small></span></label>`).join('')}</fieldset>`
+}
+function choice(key){const val=document.querySelector(`input[name="${key}"]:checked`)?.value;return ['all','future','off'].includes(val)?val:'off'}
+function scopePanel(){
+ const scope=scopeOf(mySeat);
+ return `<div class="privacyRow"><div><strong>학습 기록 공유</strong><p>${shareOptions[scope]}</p></div>${btn('공유 범위 변경','shareDialog','outline small','gear')}</div>`
+}
+function shareDialog(){
+ if(!enrolled()||!student())return;
+ showModal('학습 기록 공유',`${shareForm('reviseShare',scopeOf(mySeat))}<p class="tiny">진도와 주차별 복습 답안을 이 반 선생님에게 보여 줘요. 범위를 바꾸면 이전 공유본을 지우고 적용해요. 개인 진도, 반 문자와 숙제 제출 내역은 유지돼요.</p><p class="formMsg" id="authMsg" role="status"></p><div class="row">${btn('취소','close','outline')}${btn('변경 사항 저장','saveShare','primary')}</div>`);
+ modal.dataset.group=viewCode
+}
+async function saveShare(){
+ if(!enrolled()||!student()||modal.dataset.group!==viewCode)return;
+ preventLoss();
+ const next=choice('reviseShare'),id=profile.uid;
+ if(next===scopeOf(mySeat)&&mySeat.grant){modal.close();return}
+ const batch=cloud.writeBatch(cloud.db);
+ batch.delete(memberRef('reports',id));
+ batch.update(memberRef('people',id),{share:next,grant:bytes(12)});
+ await batch.commit();modal.close();say('이 반에서 공유할 범위를 저장했어요.')
+}
+function summarize(data,previous=null,grant=null){
+ const lessons={},weekly={};
+ for(let i=0;i<104;i++){
+  const cur=data.sessions?.[i],old=previous?.sessions?.[i];
+  if(cur&&(!previous||!old||(!old.done&&cur.done)))lessons[i]=cur.done?2:1
+ }
+ for(let i=1;i<=51;i++){
+  const a=data.weekly?.[i];
+  if(a?.length===4&&(!previous||!previous.weekly?.[i]?.length||(data.reviewGrants?.[i]===grant&&previous.weekly[i].length<4)))weekly[i]=a.slice()
+ }
+ return {lessons,weekly}
+}
+function captureScope(){
+ return student()&&enrolled()&&scopeOf(mySeat)!=='off'?{client:cloud,code:viewCode,id:profile.uid,grant:mySeat.grant,mode:mySeat.share}:null
+}
+let shareTrouble=false;
+async function publishSummary(captured,changes){
+ if(!captured)return;
+ const {client,code,id,grant,mode}=captured;
+ const current=()=>client===cloud&&code===viewCode&&id===profile?.uid&&mySeat?.grant===grant&&enrolled();
+ if(!current())return;
+ if(mode==='future'&&(!changes||(!Object.keys(changes.lessons).length&&!Object.keys(changes.weekly).length)))return;
+ const path=memberRef('reports',id),seat=memberRef('people',id),privatePath=ref('Records',id);
+ try{
+  await client.runTransaction(client.db,async tx=>{
+   const person=(await tx.get(seat)).data();
+   if(!current()||person?.role!=='student'||person.grant!==grant||person.share!==mode)return;
+   const prev=(await tx.get(path)).data();
+   const existing=prev?.grant===grant?prev:{};
+   const data=mode==='all'?summarize(parseRecord(await tx.get(privatePath)).state):
+    {lessons:{...existing.lessons,...changes.lessons},weekly:{...existing.weekly,...changes.weekly}};
+   if(current())tx.set(path,{grant,...data,updated:client.serverTimestamp()})
+  });
+  if(current())shareTrouble=false
+ }catch{
+  if(current()){shareTrouble=true;say('개인 기록은 유지돼요. 선생님과 공유할 기록을 동기화하지 못했어요.')}
+ }
+}
+function sharedPanel(o,name){
+ const r=selectedLink();
+ const scope=scopeOf(r);
+ const header=`<section class="panel planCard"><div class="between"><h2>${E(name)}의 학습 기록</h2><span class="miniPill">${shareOptions[scope]}</span></div>`;
+ if(scope==='off')return header+`<p class="spaceMsg">이 학생은 학습 기록을 공유하지 않아요.</p></section>`;
+ if(!o||o.grant!==r.grant||(!Object.keys(o.lessons||{}).length&&!Object.keys(o.weekly||{}).length))return header+`<p class="spaceMsg">아직 공유된 수업이나 복습 결과가 없어요.</p></section>`;
+ const rows=[];
+ for(let w=51;w>=0;w--){
+  const pair=[o.lessons?.[w*2],o.lessons?.[w*2+1]];
+  if(pair.some(Boolean))rows.push(`<div class="studentRow"><b>${w+1}주차</b><span>${pair.map((v,i)=>`${i+1}회 ${v===2?'완료':v===1?'진행 중':'—'}`).join('　')}</span></div>`)
+ }
+ const weekly=restore({weekly:o.weekly}).weekly;
+ return header+`<div class="classTitle">공유된 수업 중 ${Object.values(o.lessons||{}).filter(x=>x===2).length}회 완료</div>${rows.join('')}${historyPanel({weekly})}</section>`
+}
 function observeRecord(id){
- reportOff?.();report=null;const epoch=requestNo;
- if(!id)return;
- reportOff=cloud.onSnapshot(ref('Records',id),doc=>{
-  if(!active(epoch)||id!==selected)return;
-  try{report=parseRecord(doc).state}catch(e){cloudFail(e);return}
-  if(view==='reports'&&$('reportArea')&&selectedLink())$('reportArea').innerHTML=teacherPanel(report,selectedLink().name)
- },e=>{if(active(epoch)&&id===selected){report=null;if(view==='reports')render();say('학생 연결 상태를 확인해 주세요.')}})
+ reportOff?.();reportOff=null;report=null;const epoch=requestNo,room=roomEpoch;
+ if(!id||!staff()||scopeOf(selectedLink())==='off')return;
+ const live=()=>active(epoch)&&room===roomEpoch&&id===selected&&staff();
+ const update=()=>{if(live()&&view==='reports'&&$('reportArea')&&selectedLink())$('reportArea').innerHTML=sharedPanel(report,selectedLink().name)};
+ reportOff=watchServer(memberRef('reports',id),doc=>{
+  if(!live()||doc.metadata.fromCache)return;
+  report=doc.data()||null;update()
+ },()=>{if(live()){report=null;update()}})
 }
 
-const localKey='hg52.lab.v2',safeRead=k=>{try{return localStorage.getItem(k)}catch{return null}},safeSave=(k,v)=>{try{localStorage.setItem(k,v)}catch{}};
-const demoData=()=>JSON.parse(safeRead(localKey)||'{}');
+const localKey='hg52.lab.v2',safeRead=k=>{try{return localStorage.getItem(k)}catch{return null}};
+const demoData=()=>JSON.parse(storedDemo());
 function localService(uid){
  const watches=new Set();
  const one=(path,d)=>({id:path.split('/').pop(),metadata:{fromCache:false,hasPendingWrites:false},data:()=>d[path],exists:()=>d[path]!=null});
@@ -1112,7 +1205,7 @@ function localService(uid){
   const api={get:async k=>read(k,demoData()),set:(k,d,opt)=>{changes.push([k,d,opt?.merge]);return api},update:(k,d)=>{changes.push([k,d,true]);return api},delete:k=>{changes.push([k,null]);return api},commit:async()=>{
    const d=demoData();
    for(const [k,v,merge] of changes){if(v===null)delete d[k];else d[k]=merge?{...d[k],...v}:v}
-   localStorage.setItem(localKey,JSON.stringify(d));queueMicrotask(signal)
+   sessionStorage.setItem(localKey,JSON.stringify(d));queueMicrotask(signal)
   }};
   return api
  }
@@ -1145,15 +1238,15 @@ const outstanding=()=>enrolled()?tasks.filter(t=>!receipt(t.id,profile.uid)).len
 function forgetClass(){
  roomEpoch++;subRoom.splice(0).forEach(f=>f());reportOff?.();reportOff=null;
  roomDoc=null;people=[];tasks=[];receipts=[];chat=[];guides=[];notices=[];roster=[];selected='';report=null;
- link=null;mySeat=null;feedStarted=false;roomError='';draft=null;targetPlan='';viewCode='';draftPost='';
+ link=null;mySeat=null;feedStarted=false;shareTrouble=false;roomError='';draft=null;targetPlan='';viewCode='';draftPost='';
 }
 function syncRoster(){
- const old=selected,build=m=>{const g=guides.find(v=>v.id===m.id);return {...m,...g,id:m.id,name:m.name,plan:g?.plan||roomDoc?.plan,individual:!!g?.plan,mentor:memberName(roomDoc?.owner)||'담당'}};
+ const old=selected,prior=selectedLink()?.grant,build=m=>{const g=guides.find(v=>v.id===m.id);return {...m,...g,id:m.id,name:m.name,plan:g?.plan||roomDoc?.plan,individual:!!g?.plan,mentor:memberName(roomDoc?.owner)||'담당'}};
  roster=staff()?people.filter(p=>p.role==='student').map(build):[];
  selected=roster.some(r=>r.id===old)?old:roster[0]?.id||'';
  if(!roster.some(r=>r.id===targetPlan))targetPlan='';
  link=student()&&enrolled()?build({...mySeat,id:profile.uid}):null;
- if(old!==selected)observeRecord(selected)
+ if(old!==selected||prior!==selectedLink()?.grant)observeRecord(selected)
 }
 function refreshFeed(kind){
  if(!profile)return;
@@ -1174,51 +1267,87 @@ function refreshFeed(kind){
 function watchGroup(){
  forgetClass();
  viewCode=codeOf();if(!viewCode||!profile)return;
- const serial=roomEpoch,uid=profile.uid,role=profile.role;
- seenChat=+(safeRead(readKey('chat'))||0);seenNotice=+(safeRead(readKey('notice'))||0);
+ const serial=roomEpoch,uid=profile.uid,role=profile.role,c=viewCode;
+ const current=()=>serial===roomEpoch&&viewCode===c&&profile?.uid===uid;
+ let attached=false;
+ seenChat=readMarks.get(readKey('chat'))||0;seenNotice=readMarks.get(readKey('notice'))||0;
+ function hideRoom(note){
+  if(!current())return;
+  const field=role==='teacher'?'teacherRoom':'studentRoom';
+  forgetClass();roomError=note;
+  if(profile)profile[field]='';
+  if(modal.open)modal.close();
+  if(['reports','messages','room','homework','planner'].includes(view))go('room');else render()
+ }
  function watch(key,cb){
-  subRoom.push(cloud.onSnapshot(key,s=>{if(serial===roomEpoch)cb(s)},e=>{if(serial===roomEpoch){roomError=friendly(e);say(roomError);refreshFeed('room')}}))
+  subRoom.push(watchServer(key,s=>{
+   if(current()&&!s.metadata?.hasPendingWrites&&!s.metadata?.fromCache)cb(s)
+  },e=>{
+   if(!current()||purging||closingRoom())return;
+   if(e.code==='permission-denied'){
+    hideRoom('반이 폐쇄되었거나 접근 권한이 바뀌었어요.')
+   }else{roomError=friendly(e);say(roomError);refreshFeed('room')}
+  }))
  }
  function listen(k,cb,...tests){
-  let col=cloud.collection(cloud.db,'hgRooms',viewCode,k);
-  watch(tests.length?cloud.query(col,...tests):col,s=>{cb(s.docs.map(d=>({...d.data(),id:d.id})));syncRoster();refreshFeed(k)})
+  let col=cloud.collection(cloud.db,'hgRooms',c,k);
+  watch(tests.length?cloud.query(col,...tests):col,s=>{if(!enrolled())return;cb(s.docs.map(d=>({...d.data(),id:d.id})));syncRoster();refreshFeed(k)})
  }
  function launch(){
-  if(!enrolled()||feedStarted)return;feedStarted=true;
-  listen('people',ls=>people=ls);
+  if(!enrolled()||feedStarted)return;
+  feedStarted=true;
+  listen('people',ls=>people=ls,...(role==='teacher'?[]:[cloud.where('role','==','teacher')]));
   if(role==='teacher'){
    listen('guides',ls=>guides=ls);
    let first=true;
    listen('notices',ls=>{const newer=ls.find(n=>n.uid!==uid&&!notices.some(o=>o.id===n.id));notices=ls;if(!first&&newer)say(noticeLabel(newer));first=false},cloud.orderBy('at','desc'),cloud.limit(40))
-  }else watch(memberRef('guides',uid),s=>{guides=s.exists()?[{...s.data(),id:uid}]:[];syncRoster();refreshFeed('guides')});
+  }else{
+   watch(memberRef('guides',uid),s=>{if(!enrolled())return;guides=s.exists()?[{...s.data(),id:uid}]:[];syncRoster();refreshFeed('guides')});
+   if(scopeOf(mySeat)==='all')void publishSummary(captureScope())
+  }
   listen('posts',ls=>chat=ls.reverse(),cloud.orderBy('at','desc'),cloud.limit(100));
   listen('tasks',ls=>tasks=ls.sort((a,b)=>stamp(b.at)-stamp(a.at)||a.seq-b.seq));
   listen('turnins',ls=>receipts=ls,...(role==='teacher'?[]:[cloud.where('uid','==',uid)]))
  }
- watch(groupRef(),doc=>{
-  if(!doc.exists()||doc.data().closed){
-   forgetClass();roomError='폐쇄된 반입니다. 개인 진도는 남아 있어요.';if(modal.open)modal.close();
-   if(['reports','messages','room','homework','planner'].includes(view))go('room');else refreshFeed('room');say(roomError);return
+ function attachRoom(){
+  if(attached)return;
+  attached=true;
+  watch(groupRef(c),doc=>{
+   const room=doc.data();
+   if(!room||room.closed&&room.owner!==uid){hideRoom('이 반의 수업이 종료됐어요. 개인 기록은 그대로 유지돼요.');return}
+   roomDoc={...room,id:c};roomError='';
+   if(room.closed){
+    people=[];tasks=[];guides=[];notices=[];chat=[];receipts=[];roster=[];link=null;selected='';report=null;reportOff?.();
+    if(modal.open)modal.close();go('room');return
+   }
+   syncRoster();launch();refreshFeed('room')
+  })
+ }
+ watch(memberRef('people',uid,c),doc=>{
+  if(!doc.exists()){
+   hideRoom(mySeat?'참여 요청이 종료되었거나 반에서 나왔어요.':'현재 참여 중인 반이 없어요.');return
   }
-  roomDoc={...doc.data(),id:doc.id};syncRoster();launch();refreshFeed('room')
- });
- watch(memberRef('people',uid),doc=>{
-  if(!doc.exists()&&mySeat){forgetClass();roomError='참여 중인 반이 없어요.';go('room');return}
-  if(mySeat?.role==='pending'&&doc.data()?.role==='teacher')say('공동 선생님으로 승인됐어요.');
-  mySeat=doc.data()||null;syncRoster();launch();refreshFeed('seat')
+  const was=mySeat,prior=was?.grant;
+  mySeat=doc.data();
+  if(waiting(mySeat.role)){roomError='';refreshFeed('seat');return}
+  if(mySeat.role!==role){hideRoom('선택한 역할과 반의 역할이 일치하지 않아요.');return}
+  if(waiting(was?.role))say('담당 선생님이 참여를 승인했어요.');
+  if(feedStarted&&prior!==mySeat.grant&&scopeOf(mySeat)==='all')void publishSummary(captureScope());
+  syncRoster();attachRoom();refreshFeed('seat')
  })
 }
+
 function subscribeClass(epoch){
- if(student())unsubs.push(cloud.onSnapshot(userRef('Records'),doc=>{
+ if(student())unsubs.push(watchServer(userRef('Records'),doc=>{
   if(!active(epoch)||doc.metadata.hasPendingWrites||doc.metadata.fromCache)return;
   try{const r=parseRecord(doc);if(sendRunning&&r.rev===lastRev+1)return;mergeIncoming(r)}catch(e){cloudFail(e)}
  },e=>{if(active(epoch))cloudFail(e)}));
  watchGroup();
- unsubs.push(cloud.onSnapshot(userRef('Members'),s=>{
+ unsubs.push(watchServer(userRef('Members'),s=>{
   if(!active(epoch)||!s.exists()||s.metadata.hasPendingWrites||s.metadata.fromCache)return;
   const old=codeOf(),was=profile.name,m=s.data();
   profile={...profile,name:m.name,teacherRoom:m.teacherRoom||'',studentRoom:m.studentRoom||''};
-  if(old!==codeOf()){watchGroup();refreshFeed('room')}else if(was!==profile.name)refreshFeed('people');
+  if(old!==codeOf()){watchGroup();if(modal.open)modal.close();refreshFeed('room')}else if(was!==profile.name)refreshFeed('people');
  },e=>{if(active(epoch))cloudFail(e)}))
 }
 async function changeLink(r,changes){
@@ -1226,49 +1355,155 @@ async function changeLink(r,changes){
  await cloud.setDoc(memberRef('guides',r.id),changes,{merge:true})
 }
 async function enterGroup(create){
- if(!profile||create&&!teacher()||isOpen())return;
+ if(!profile||create&&!teacher()||isOpen()||waiting(mySeat?.role)||closingRoom())return;
  const code=create?bytes(8):$('roomCode').value.toUpperCase().replace(/[-\s]/g,'');
  if(!/^[A-F0-9]{16}$/.test(code))throw userError('같은 반의 16자리 코드를 입력해 주세요.');
  const title=create?$('groupName').value.trim():'';
  if(create&&!title)throw userError('반 이름을 입력해 주세요.');
+ if(codeOf(profile,teacher()?'student':'teacher')===code)throw userError('이미 다른 역할로 연결된 반이에요. 먼저 그 역할에서 나가 주세요.');
  const {uid,name}=profile,field=teacher()?'teacherRoom':'studentRoom',m=memberRef('people',uid,code);
  const b=cloud.writeBatch(cloud.db);
  if(create)b.set(groupRef(code),{title,owner:uid,closed:false,plan:S.plan,at:writeTime()});
- else {
-   const doc=await cloud.getDocFromServer(groupRef(code));
-   if(!doc.exists()||doc.data().closed)throw userError('반 코드를 확인해 주세요. 폐쇄된 반에는 참여할 수 없어요.');
-   if(codeOf(profile,teacher()?'student':'teacher')===code)throw userError('이미 다른 역할로 참여한 반이에요. 먼저 그 역할에서 반을 나가 주세요.');
+ else if(demoMode){
+  const g=demoData()['hgRooms/'+code];
+  if(!g||g.closed)throw userError('열려 있는 체험 반의 코드를 확인해 주세요.')
  }
- b.set(m,{name,role:create?'teacher':teacher()?'pending':'student'});
+ const role=create?'teacher':teacher()?'pending':'pendingStudent';
+ b.set(m,{name,role,...(role==='pendingStudent'?{share:choice('firstShare'),grant:bytes(12)}:{})});
  b.update(userRef('Members'),{[field]:code});
- await b.commit();
+ try{await b.commit()}catch(e){
+  if(!create&&e.code==='permission-denied')throw userError('참여를 요청할 수 없어요. 반 코드를 다시 확인해 주세요.');
+  throw e
+ }
  if(!profile||profile.uid!==uid)return;
  profile[field]=code;if(viewCode!==code)watchGroup();
- go('room');say(create?'반을 만들었어요. 코드를 공유하세요.':teacher()?'선생님 참여를 요청했어요.':'반에 참여했어요.')
+ go('room');say(create?'반을 만들었어요. 필요한 사람에게만 코드를 알려 주세요.':'담당 선생님에게 참여를 요청했어요.')
+}
+const closingRoom=()=>roomDoc?.closed===true&&profile&&roomDoc.owner===profile.uid;
+const pendingList=()=>people.filter(m=>waiting(m.role));
+function approvalList(){
+ if(!owns()||!pendingList().length)return '';
+ return `<section class="panel planCard pending"><h2>참여 요청 ${pendingList().length}건</h2><p>신청자와 역할을 확인하세요. 공동 선생님은 학생의 공유 기록과 숙제를 볼 수 있어요.</p>${pendingList().map(m=>`<div class="approvalRow"><div><b>${E(m.name)}</b> <span class="miniPill">${m.role==='pendingStudent'?'학생':'공동 선생님'}</span></div><div class="row">${btn('거절','deny','outline small','',`data-id="${E(m.id)}"`)}${btn('승인하기','approve','primary small','check',`data-id="${E(m.id)}"`)}</div></div>`).join('')}</section>`
+}
+function askApproval(id,ok){
+ const m=pendingList().find(v=>v.id===id);
+ if(!owns()||!m)return;
+ const pupil=m.role==='pendingStudent';
+ showModal(ok?'참여를 승인할까요?':'참여 요청을 거절할까요?',`<p><b>${E(m.name)}</b> 님이 ${pupil?'학생':'공동 선생님'}으로 신청했어요.</p><p class="callout">${!ok?'요청이 삭제돼요. 이후 다시 신청할 수 있어요.':pupil?'승인하면 이 반에서 주고받은 문자와 숙제를 볼 수 있어요.':'승인하면 반 문자, 숙제 제출물, 학생의 공유 기록과 질문을 볼 수 있어요.'}</p><div class="row">${btn('취소','close','outline')}${btn(ok?'승인 확정':'거절 확정',ok?'acceptRequest':'denyRequest',ok?'primary':'dangerButton')}</div><div id="authMsg" class="formMsg" role="status"></div>`);
+ modal.dataset.group=viewCode;modal.dataset.applicant=id;modal.dataset.seat=m.role
+}
+async function resolveRequest(ok){
+ const id=modal.dataset.applicant,m=pendingList().find(v=>v.id===id);
+ if(!owns()||!m||viewCode!==modal.dataset.group||modal.dataset.seat!==m.role)throw userError('참여 요청이 변경됐어요. 목록을 다시 확인하세요.');
+ const pupil=m.role==='pendingStudent',c=viewCode;
+ if(ok){
+  await cloud.runTransaction(cloud.db,async t=>{
+   const path=memberRef('people',id,c),row=(await t.get(path)).data();
+   if(row?.role!==m.role||row.name!==m.name||row.grant!==m.grant)throw userError('신청 정보가 바뀌었어요. 다시 확인하세요.');
+   t.update(path,{role:pupil?'student':'teacher'})
+  })
+ }else{
+  const b=cloud.writeBatch(cloud.db);
+  b.delete(memberRef('people',id,c));b.update(ref('Members',id),{[pupil?'studentRoom':'teacherRoom']:''});await b.commit()
+ }
+ modal.close();say(ok?'참여를 승인했어요.':'참여 요청을 거절했어요.')
+}
+function waitingPanel(){
+ return blankHint('참여 승인 대기 중',`${mySeat.role==='pendingStudent'?'학생':'공동 선생님'}으로 신청했어요. 담당 선생님이 승인하면 이 반의 수업과 문자를 볼 수 있어요.`,btn('참여 요청 취소','leaveRoom','outline'))
+}
+function closedPanel(){
+ return blankHint('폐쇄한 반의 자료 정리',`‘${E(roomDoc.title)}’ 반의 참여와 수업이 중단됐어요. 자료 삭제가 끝날 때까지 창을 열어 두세요. 삭제가 중단됐다면 다시 진행할 수 있어요.`,purging?'<p role="status">반 자료를 삭제하고 있어요.</p>':btn('자료 삭제 계속하기','closeRoom','dangerButton'))
+}
+let purging=false;
+async function cleanClosed(c,owner,client){
+ // Only a closed room's owner can list the remaining records for cleanup.
+ const root='hgRooms/'+c;
+ const live=()=>client===cloud&&profile?.uid===owner;
+ const at=(...tail)=>client.doc(client.db,'hgRooms',c,...tail);
+ const check=()=>{if(!live())throw userError('삭제가 중단됐어요. 담당 선생님으로 다시 로그인하세요.')};
+ async function list(folder,count){
+  check();
+  if(demoMode)return Object.entries(demoData()).filter(([k])=>k.startsWith(root+'/'+folder+'/')).slice(0,count).map(([k,d])=>({id:k.split('/').pop(),data:()=>d,ref:k}));
+  return (await client.getDocsFromServer(client.query(client.collection(client.db,'hgRooms',c,folder),client.limit(count)))).docs
+ }
+ const info=(await client.getDocFromServer(at())).data();
+ if(!info?.closed||info.owner!==owner)throw userError('이 반을 정리할 권한이 없어요.');
+ for(const folder of ['posts','turnins','tasks','guides','notices','reports']){
+  for(;;){
+   const docs=await list(folder,80);if(!docs.length)break;
+   const b=client.writeBatch(client.db);docs.forEach(d=>b.delete(d.ref));await b.commit()
+  }
+ }
+ for(;;){
+  const docs=(await list('people',15)).filter(d=>d.id!==owner);
+  if(!docs.length)break;
+  for(const row of docs){
+   check();
+   const field=['pending','teacher'].includes(row.data().role)?'teacherRoom':'studentRoom';
+   const member=client.doc(client.db,'hgMembers',row.id),b=client.writeBatch(client.db);
+   if(!demoMode||demoData()[member]?.[field]===c)b.update(member,{[field]:''});
+   b.delete(row.ref);
+   try{await b.commit()}catch(e){
+    if(!['permission-denied','not-found'].includes(e.code))throw e;
+    // An old link may already have been cleared by the member.
+    await client.deleteDoc(row.ref)
+   }
+  }
+ }
+ check();
+ const b=client.writeBatch(client.db);
+ b.delete(at('people',owner));b.update(client.doc(client.db,'hgMembers',owner),{teacherRoom:''});
+ // Retire the code permanently. No member identifier or class content is retained here.
+ b.set(at(),{closed:true});
+ await b.commit()
 }
 async function exitGroup(close){
- if(!isOpen()||modal.dataset.group!==viewCode)return;
+ const c=viewCode;
+ if(!c||modal.dataset.group!==c||!profile)return;
+ preventLoss();
+ const {uid}=profile,client=cloud;
  if(close){
-  if(!owns())return;
-  await cloud.updateDoc(groupRef(),{closed:true});return
+  if((!owns()&&!closingRoom())||purging)return;
+  purging=true;
+  try{
+   if(!closingRoom())await client.updateDoc(groupRef(c),{closed:true});
+   if(viewCode===c&&roomDoc)roomDoc.closed=true;
+   if(modal.open)modal.close();
+   if(viewCode===c)go('room');
+   await cleanClosed(c,uid,client);
+   if(profile?.uid===uid){profile.teacherRoom='';if(viewCode===c)forgetClass();roomError='';go('room');say('반 자료를 삭제하고 코드를 폐기했어요.')}
+  }catch(err){
+   if(profile?.uid===uid){roomError='반 정리가 끝나지 않았어요. 잠시 후 다시 시도해 주세요.';go('room')}
+  }finally{purging=false;if(view==='room')render()}
+  return
  }
- if(owns())return;
- const field=teacher()?'teacherRoom':'studentRoom',b=cloud.writeBatch(cloud.db);
- b.delete(memberRef('people',profile.uid));b.update(userRef('Members'),{[field]:''});await b.commit();
- profile[field]='';forgetClass();go('room');say('반에서 나왔어요. 학습 기록은 유지돼요.')
+ if(owns()||closingRoom()||!mySeat)return;
+ const field=teacher()?'teacherRoom':'studentRoom',b=client.writeBatch(client.db);
+ const wasPending=waiting(mySeat.role);
+ if(student()&&!wasPending)b.delete(memberRef('reports',uid,c));
+ b.delete(memberRef('people',uid,c));b.update(userRef('Members'),{[field]:''});await b.commit();
+ if(profile?.uid!==uid)return;
+ profile[field]='';forgetClass();roomError='';go('room');say(wasPending?'참여 요청을 취소했어요.':'반에서 나왔어요. 개인 학습 기록은 유지돼요.')
+}
+function confirmation(close){
+ if(close&&!owns()&&!closingRoom()||!close&&!mySeat)return;
+ const cancel=!close&&waiting(mySeat?.role);
+ const title=close?(closingRoom()?'남은 자료를 삭제할까요?':'반을 폐쇄하고 자료를 삭제할까요?'):cancel?'신청을 취소할까요?':'반에서 나갈까요?';
+ const warning=close?'반이 즉시 잠기고 구성원 목록, 문자, 숙제와 제출물, 질문, 피드백, 알림, 공유 기록을 삭제해요. 복구할 수 없어요. 삭제가 끝날 때까지 이 창을 열어 두세요.':cancel?'신청이 삭제돼요. 필요하면 다시 요청할 수 있어요.':'반에서 공유한 학습 기록은 지워져요. 보낸 문자, 질문, 제출한 숙제는 반을 폐쇄할 때까지 남을 수 있어요.';
+ showModal(title,`<p><b>${E(roomDoc?.title||'참여 요청')}</b></p><div class="alertPanel danger">${warning}</div><p>각자의 개인 학습 기록은 유지돼요.</p><p id="authMsg" class="formMsg"></p><div class="row">${btn('돌아가기','close','outline')}${btn(close?(closingRoom()?'삭제 계속':'폐쇄 및 삭제'):cancel?'신청 취소':'나가기',close?'doClose':'doLeave','dangerButton')}</div>`);
+ modal.dataset.group=viewCode
 }
 
-
-
 const headerFor=(title,descr,act='')=>`<div class="pageHead"><div><h1>${title}</h1><p>${descr}</p></div>${act}</div>`;
-const needRoom=()=>blankHint(mySeat?.role==='pending'?'참여 승인 대기 중':'먼저 반을 연결하세요.',mySeat?.role==='pending'?'반을 만든 선생님의 승인을 기다리고 있어요.':teacher()?'새 반을 만들거나 공동 선생님으로 참여할 수 있어요.':'선생님이 공유한 반 코드를 입력하면 여기서 수업을 함께할 수 있어요.',btn(teacher()?'우리 반':'내 교실','room','primary','group'));
+const needRoom=()=>waiting(mySeat?.role)?waitingPanel():blankHint('먼저 반을 연결하세요.',mySeat?.role==='pending'?'반을 만든 선생님의 승인을 기다리고 있어요.':teacher()?'새 반을 만들거나 공동 선생님으로 참여할 수 있어요.':'선생님이 공유한 반 코드를 입력하면 여기서 수업을 함께할 수 있어요.',btn(teacher()?'우리 반':'내 교실','room','primary','group'));
 const localImport=()=>student()&&!lastRev&&!S.attempt.length&&!Object.keys(S.sessions).length&&!S.assessment&&guestHasData()?`<div class="callout coachMsg"><span>로그인 전에 공부한 기록이 있어요.</span>${btn('이 기기의 기존 진도 가져오기','import','outline small','book')}</div>`:'';
 function groupJoin(){
  const ask=teacher()?'공동 선생님으로 참여':'반 코드로 참여하기';
  return `<div class="planLayout">${teacher()?`<section class="panel planCard"><h2>우리 반 만들기</h2><p>학생과 공동 선생님이 같은 코드를 사용해요.</p><label class="field">반 이름<input id="groupName" maxlength="32" placeholder="예) 우리 가족 영어반"></label><div class="row">${btn('반 만들기','createRoom','primary','plus')}${btn('스케줄 짜기','planner','tint','cal')}</div></section>`:''}
- <section class="panel planCard"><h2>${ask}</h2><p>${teacher()?'반을 만든 선생님이 승인하면 함께 지도할 수 있어요.':'참여하면 선생님에게 내 이름, 전체 학습 진도와 복습 결과가 공유돼요. 같은 반에는 이름과 보낸 문자가 보여요.'}</p>
+ <section class="panel planCard"><h2>${ask}</h2><p>${teacher()?'반을 만든 선생님이 승인하면 함께 지도할 수 있어요.':'담당 선생님이 승인하면 들어갈 수 있어요. 반 문자는 이름과 함께 반 구성원에게 보이고, 숙제 답안은 선생님에게만 공유돼요.'}</p>
  <label class="field">반 코드<input maxlength="32" id="roomCode" placeholder="선생님이 알려 준 16자리 코드" spellcheck="false" autocomplete="off"></label>
- <div class="row">${btn(teacher()?'참여 요청하기':'반 참여하기','joinRoom','primary','group')}</div></section>
+ ${teacher()?'':shareForm('firstShare','future')}
+ <div class="row">${btn('참여 요청하기','joinRoom','primary','group')}</div></section>
  ${student()?`<aside class="panel planCard"><h2>나의 스케줄</h2><p>${when(S.plan,0)}　·　${when(S.plan,1)}</p>${planGrid(S.plan)}${btn('스케줄 짜기','planner','tint','cal')}</aside>`:''}</div>`
 }
 function noticeLabel(n){return `이름 변경 알림　${n.was} → ${n.name}`}
@@ -1278,19 +1513,22 @@ function inbox(){
 }
 function room(){
  if(!profile)return guestRoom();
- let heading=headerFor(teacher()?'우리 반':'내 교실',demoMode?'체험 기록은 이 브라우저에서만 공유돼요.':'반 코드는 함께 공부하는 사람에게만 알려 주세요.',btn('스케줄','planner','tint small','cal'));
+ let heading=headerFor(teacher()?'우리 반':'내 교실',demoMode?'체험 기록은 이 탭에서만 유지돼요.':'반 코드는 함께 공부하는 사람에게만 알려 주세요.',btn('스케줄','planner','tint small','cal'));
  if(roomError)heading+=`<p class="callout">${E(roomError)}</p>`;
+ if(waiting(mySeat?.role))return heading+waitingPanel();
+ if(closingRoom())return heading+closedPanel();
  if(viewCode&&!roomDoc)return heading+blankHint('반을 확인하고 있어요.', '잠시 기다려 주세요.',btn('다시 확인','rewatch','outline'));
  if(!isOpen())return heading+localImport()+groupJoin()+(student()?`<div class="gapTop">${teacherPanel(S,profile.name)}</div>`:'');
  if(!enrolled())return heading+blankHint(E(roomDoc.title),'공동 선생님 승인 대기 중입니다.',btn('참여 요청 취소','leaveRoom','outline'));
- const pending=people.filter(m=>m.role==='pending'),p=weekPlan(S.week);
+ const p=weekPlan(S.week);
  return heading+localImport()+(staff()?inbox():'')+`<section class="classBanner"><div><div class="eyebrow">${staff()?'선생님 '+crew().length+'명　·　학생 '+roster.length+'명':'함께하는 영어 교실'}</div><h2>${E(roomDoc.title)}</h2><p>${crew().map(m=>E(m.name)).join(', ')} 선생님</p></div>
  ${staff()?`<div><p class="tiny">우리 반 공통 코드</p><strong class="codeText">${shortCode(viewCode)}</strong>${btn('코드 복사','copyCode','outline small')}</div>`:btn('숙제 보기','homework','primary','task')}</section>
- ${owns()&&pending.length?`<section class="panel planCard pending"><h2>공동 선생님 참여 요청</h2><p>승인하면 이 반의 학생 진도와 숙제를 확인하고 지도할 수 있어요. 아는 선생님인지 먼저 확인하세요.</p>${pending.map((m,i)=>`<div class="between"><b>${E(m.name)}</b>${btn('승인하기','approve:'+i,'outline small','check',`data-id="${E(m.id)}"`)}</div>`).join('')}</section>`:''}
+ ${approvalList()}
+ ${student()?scopePanel():''}
  <div class="planLayout"><section class="panel planCard"><div class="between"><h2>${staff()?'반 전체 스케줄':'이번 주 스케줄'}</h2>${btn('스케줄 짜기','planner','tint small','cal')}</div>
  ${planGrid(staff()?roomDoc.plan:p)}${[0,1].map(i=>{let a=staff()?roomDoc.plan:p;return `<div class="studentRow"><b>${when(a,i)}</b><span>${a.order.slice(i*2,i*2+2).map(n=>subjects[n]).join(' · ')}</span></div>`}).join('')}
  <div class="row">${btn('문자','messages','outline','message')}${btn('숙제','homework','outline','task')}${btn(staff()?'학생 현황':'오늘 수업',staff()?'reports':'home','primary',staff()?'group':'book')}</div></section>
- ${staff()?`<section class="panel planCard"><h2>반 구성원</h2>${people.filter(m=>m.role!=='pending').map(m=>`<div class="studentRow"><b>${E(m.name)}</b><span>${m.id===roomDoc.owner?'담당 선생님':roleLabel(m.role)}</span></div>`).join('')}</section>`:
+ ${staff()?`<section class="panel planCard"><h2>반 구성원</h2>${people.filter(m=>!waiting(m.role)).map(m=>`<div class="studentRow"><b>${E(m.name)}</b><span>${m.id===roomDoc.owner?'담당 선생님':roleLabel(m.role)}</span></div>`).join('')}</section>`:
  `<section class="panel planCard"><h2>선생님의 지도 노트</h2><p>${E(link?.feedback||'도움이 필요하면 선생님에게 질문을 보내세요.')}</p>${link?.assign!=null?btn((link.assign+1)+'주차 보기','week:'+link.assign,'tint small'):''}<label class="field">선생님에게만 보낼 질문${noteBox('reply','질문을 입력해 주세요.',link?.question)}</label><div class="row">${btn('질문 보내기','sendReply','primary','message')}</div></section>`}</div>
  ${student()?`<div class="gapTop">${teacherPanel(S,profile.name)}</div>`:''}
  <div class="classEnd">${owns()?btn('반 폐쇄','closeRoom','dangerText'):btn('반 나가기','leaveRoom','dangerText')}</div>`
@@ -1301,14 +1539,14 @@ function reports(){
  if(!roster.length)return h+inbox()+blankHint('참여한 학생이 없어요.',`반 코드 ${shortCode(viewCode)}를 학생에게 공유하세요.`,btn('코드 복사','copyCode','primary'));
  const r=selectedLink();
  return h+inbox()+`<div class="roster">${roster.map((p,i)=>btn(E(p.name)+' · '+receipts.filter(a=>a.uid===p.id&&tasks.some(t=>t.id===a.task)).length+'/'+tasks.length,'student:'+i,p.id===selected?'primary':'outline','user')).join('')}</div>
- <div class="planLayout"><div id="reportArea">${teacherPanel(report,r.name)}</div><aside>${feedback(r,report,false)}<div class="callout"><h3>숙제 제출 현황</h3>${tasks.map(t=>`<div class="studentRow"><span>${E(t.text)}</span><b>${receipt(t.id,r.id)?'제출':'미제출'}</b></div>`).join('')||'<p>아직 낸 숙제가 없어요.</p>'}${btn('숙제 관리','homework','asideBtn','task')}</div></aside></div>`
+ <div class="planLayout"><div id="reportArea">${sharedPanel(report,r.name)}</div><aside>${feedback(r,report,false)}<div class="callout"><h3>숙제 제출 현황</h3>${tasks.map(t=>`<div class="studentRow"><span>${E(t.text)}</span><b>${receipt(t.id,r.id)?'제출':'미제출'}</b></div>`).join('')||'<p>아직 낸 숙제가 없어요.</p>'}${btn('숙제 관리','homework','asideBtn','task')}</div></aside></div>`
 }
 function drawThread(follow){
  const el=$('thread');if(!el||!enrolled())return;
  const scroll=el.scrollHeight-el.clientHeight-el.scrollTop<90||!follow;
  el.innerHTML=chat.map(p=>`<div class="bubble ${p.uid===profile.uid?'me':''}"><span>${E(p.name)} · ${roleLabel(p.role)}　${dateTime(p.at)}</span><p>${E(p.text)}</p></div>`).join('')||'<p class="void">첫 인사를 남겨 보세요.</p>';
  if(scroll||chat.at(-1)?.uid===profile.uid)el.scrollTop=el.scrollHeight;
- seenChat=Math.max(seenChat,...chat.map(m=>stamp(m.at)));safeSave(readKey('chat'),String(seenChat))
+ seenChat=Math.max(seenChat,...chat.map(m=>stamp(m.at)));readMarks.set(readKey('chat'),seenChat)
 }
 function messages(){
  const h=headerFor('문자',enrolled()?E(roomDoc.title)+' · 반 전체가 보는 대화예요.':'같은 반 학생과 선생님이 함께 대화해요.',btn('교실','room','tint small','group'));
@@ -1375,6 +1613,7 @@ async function connect(){
   if(svc.options.projectId!==firebaseConfig.projectId||svc.options.appId!==firebaseConfig.appId)throw Error('앱 설정');
   realCloud={...auth,...store,auth:auth.getAuth(svc),db:store.getFirestore(svc)};
   realCloud.auth.languageCode='ko';
+  try{await auth.setPersistence(realCloud.auth,auth.browserSessionPersistence)}catch{await auth.setPersistence(realCloud.auth,auth.inMemoryPersistence)}
   if(!demoMode)cloud=realCloud;
   authHook=realCloud.onAuthStateChanged(realCloud.auth,u=>{
    readyUser=u;mode='ready';
@@ -1383,13 +1622,13 @@ async function connect(){
    else if($('frontMsg'))$('frontMsg').textContent='';
   },e=>{mode='problem';offlineError=friendly(e);if(!demoMode)say(offlineError)})
  }catch{
-  mode='problem';offlineError='Firebase 로그인 모듈을 열지 못했어요. 인터넷 연결을 확인해 주세요.';
+  mode='problem';offlineError='로그인 화면을 불러오지 못했어요. 인터넷 연결을 확인하고 새로고침해 주세요.';
   if($('frontMsg'))$('frontMsg').textContent=offlineError
  }finally{configLoading=false}
 }
 const loadCloud=connect;
 function requireCloud(){
- if(!realCloud||mode!=='ready'||demoMode)throw userError(mode==='connecting'?'로그인 준비 중이에요. 잠시 후 다시 눌러 주세요.':offlineError||'인터넷 연결과 Firebase 설정을 확인해 주세요.');
+ if(!realCloud||mode!=='ready'||demoMode)throw userError(mode==='connecting'?'로그인 준비 중이에요. 잠시 후 다시 눌러 주세요.':offlineError||'인터넷 연결을 확인한 뒤 다시 시도해 주세요.');
  if(pendingUser)throw userError('로그인 중이에요. 계정 확인을 마쳐 주세요.')
 }
 function readPlan(){const p=readGuest().plan;return validPlan(p)?p:baseline()}
@@ -1409,12 +1648,12 @@ function mailPanel(){
  const u=cloud?.auth?.currentUser;
  if(!passwordAccount(u))return '';
  const s=mailState(u);
- if(u.emailVerified)return `<section id="emailCheck" class="mailCard verified" role="status">${icon('done')} 이메일 인증 완료</section>`;
+ if(u.emailVerified&&!awaitingMail)return `<section id="emailCheck" class="mailCard verified" role="status">${icon('done')} 이메일 인증 완료</section>`;
  const info=s.note||(s.sent?'인증 메일을 보냈어요. 메일에 있는 링크를 눌러 주세요.':'이메일로 받은 링크를 누른 뒤 인증 상태를 확인해 주세요.');
  return `<section class="mailCard" id="emailCheck">
  <div class="mailTo">${icon('email')}<b>${E(u.email)}</b></div>
  <p class="${s.failed?'mailWarn':''}" role="status" aria-live="polite">${E(info)}</p>
- <p class="mailHint">메일이 보이지 않으면 스팸함도 확인해 주세요.</p><p class="mailHint">기본 발신 주소<br><span lang="en" style="overflow-wrap:anywhere;letter-spacing:0;user-select:all">noreply@onestepenglish-5121a.firebaseapp.com</span></p>
+ <p class="mailHint">메일이 보이지 않으면 스팸함도 확인해 주세요.</p>
  <div class="mailButtons">${btn('인증 상태 확인','verifyCheck','primary small','check',s.busy?'disabled':'')}${btn(s.sent?'인증 메일 다시 보내기':'인증 메일 보내기','verifySend','outline small','',s.busy?'disabled':'')}</div></section>`
 }
 function refreshMail(s){
@@ -1427,7 +1666,8 @@ async function verifyMail(action,u=cloud?.auth?.currentUser){
  const client=cloud;
  if(!passwordAccount(u)||client.auth.currentUser?.uid!==u.uid)return;
  const s=mailState(u);
- if(s.busy||u.emailVerified)return;
+ if(s.busy)return;
+ if(u.emailVerified)return finishVerification(u);
  const isSend=action!=='check';
  s.busy=true;s.failed=false;
  s.note=isSend?'인증 메일을 보내고 있어요.':'인증 상태를 확인하고 있어요.';
@@ -1436,7 +1676,7 @@ async function verifyMail(action,u=cloud?.auth?.currentUser){
   if(action!=='signup'){
    await client.reload(u);
    if(client.auth.currentUser?.uid!==u.uid||client!==cloud||s!==verification)return;
-   if(u.emailVerified){await client.getIdToken(u,true);return}
+   if(u.emailVerified){if(awaitingMail)await finishVerification(u);else await client.getIdToken(u,true);return}
    if(!isSend){s.note='아직 인증 전이에요. 메일에서 링크를 누른 뒤 다시 확인해 주세요.';return}
    const remaining=Math.ceil((s.sent+60000-Date.now())/1000);
    if(s.sent&&remaining>0){s.note=`이미 메일을 보냈어요. ${remaining}초 후에 다시 보낼 수 있어요.`;return}
@@ -1448,22 +1688,88 @@ async function verifyMail(action,u=cloud?.auth?.currentUser){
   s.note=(isSend?'메일을 보내지 못했어요. ':'인증 상태를 확인하지 못했어요. ')+(e?.code==='auth/quota-exceeded'?'메일 발송 한도에 도달했어요. 잠시 후 다시 시도해 주세요.':friendly(e))
  }finally{s.busy=false;refreshMail(s)}
 }
-function showSignupVerification(){
- showModal('이메일을 확인해 주세요',`${mailPanel()}<p class="tiny">창을 닫아도 오른쪽 설정에서 다시 확인할 수 있어요.</p><div class="row">${btn('닫기','close','outline small')}</div>`)
+const readMarks=new Map();
+function clearLegacyMarks(){
+ try{
+  const keys=[];
+  for(let i=0;i<localStorage.length;i++){
+   const k=localStorage.key(i);
+   if(/^hg52\.(chat|notice)\./.test(k))keys.push(k)
+  }
+  keys.forEach(k=>localStorage.removeItem(k))
+ }catch{}
 }
-
+function watchServer(key,cb,err){
+ if(demoMode)return cloud.onSnapshot(key,cb,err);
+ return cloud.onSnapshot(key,{includeMetadataChanges:true},s=>{
+  if(s.metadata?.fromCache||s.metadata?.hasPendingWrites)return;
+  cb(s)
+ },err)
+}
+function storedDemo(){
+ try{return sessionStorage.getItem(localKey)||'{}'}catch{return '{}'}
+}
+function demoDelete(){
+ showModal('체험 기록을 모두 지울까요?',`<p>이 탭의 모든 체험 프로필, 진도, 체험 반과 문자, 숙제, 이전 버전이 이 브라우저에 저장한 체험 자료를 지워요. 지운 체험 기록은 복원할 수 없어요.</p><p class="callout">실제 계정과 로그인 없이 공부한 개인 기록은 유지돼요. 다른 탭에서 열어 둔 체험은 각 탭에서 종료하세요.</p><div id="authMsg" role="status" class="formMsg"></div><div class="row">${btn('취소','close','outline')}${btn('체험 기록 전체 삭제','doWipe','dangerButton')}</div>`)
+}
+async function wipeDemo(){
+ if(profile&&!demoMode)return;
+ if(demoMode)await signOut();
+ try{
+  for(const storage of [sessionStorage,localStorage]){
+   const keys=[localKey];
+   for(let i=0;i<storage.length;i++){
+    const k=storage.key(i);if(/^step52\.teacher\.demo[A-F0-9]+$/.test(k))keys.push(k)
+   }
+   keys.forEach(k=>storage.removeItem(k))
+  }
+ }catch{throw userError('브라우저의 저장소 접근 권한을 확인하세요.')}
+ readMarks.clear();clearLegacyMarks();modal.close();say('이 기기의 체험 기록을 삭제했어요.')
+}
+let awaitingMail=null;
+async function finishVerification(u){
+ const prior=awaitingMail;
+ if(!prior||prior.uid!==u.uid||cloud?.auth?.currentUser?.uid!==u.uid||!u.emailVerified)return;
+ await cloud.getIdToken(u,true);
+ if(awaitingMail!==prior||cloud?.auth?.currentUser?.uid!==u.uid)return;
+ awaitingMail=null;signUpData=prior.registration;
+ await authState(u,prior.role)
+}
+function showSignupVerification(){
+ showModal('이메일 인증 후 교실에 입장해요',`<p>인증 메일에서 링크를 누르고 이 창으로 돌아와 ‘인증 상태 확인’을 눌러 주세요.</p>${mailPanel()}<div class="row">${btn('로그아웃','logout','outline small')}</div>`)
+}
+function purgeSession(){
+ readMarks.clear();clearLegacyMarks();queuedScope=null;draftPost='';shareTrouble=false;
+ if(modal.open)modal.close();modal.innerHTML='';
+ for(const k of ['applicant','seat','group'])delete modal.dataset[k];
+ clearTimeout(timer);const msg=$('snack');if(msg){msg.textContent='';msg.style.display='none'}
+}
 
 async function authState(user,asRole){
  const epoch=++requestNo;clearRoom();forgetClass();offlineError='';needProfile=false;roomError='';
  S=readGuest();
- if(!user){verification=null;loginRole='student';requestedRole='';signUpData=null;go('welcome');return}
+ if(!user){awaitingMail=null;verification=null;purgeSession();loginRole='student';requestedRole='';signUpData=null;go('welcome');return}
  pendingUser=user;
  const want=asRole||requestedRole;requestedRole='';
  const registration=signUpData&&user.email?.toLowerCase()===signUpData.email.toLowerCase()?signUpData:null;
  signUpData=null;
- const sendOnJoin=registration&&passwordAccount(user)&&!user.emailVerified;
- if(sendOnJoin)void verifyMail('signup',user);
+ if(passwordAccount(user)&&!user.emailVerified){
+  awaitingMail={uid:user.uid,registration,role:want||registration?.role||''};
+  go('welcome');showSignupVerification();
+  if(registration)void verifyMail('signup',user);
+  return
+ }
+ awaitingMail=null;
  try{
+  if(!demoMode){
+   const token=await cloud.getIdTokenResult(user);
+   if(!active(epoch)||cloud.auth.currentUser?.uid!==user.uid)return;
+   if(token.signInProvider!=='password'||!passwordAccount(user)||!user.emailVerified){
+    await cloud.signOut(cloud.auth);
+    if(!cloud.auth.currentUser)say('이메일과 비밀번호로 다시 로그인해 주세요.');
+    return
+   }
+  }
   const id=user.uid,path=ref('Members',id);
   let m=(await cloud.getDocFromServer(path)).data();
   if(!active(epoch))return;
@@ -1481,15 +1787,15 @@ async function authState(user,asRole){
   S=rec?rec.state:readGuest();lastRev=rec?.rev||0;saved=true;
   if(!lastRev&&(!teacher()||!safeRead(mineKey())))S.plan=pre;
   go(teacher()||(!lastRev&&guestHasData())?'room':'home');
-  subscribeClass(epoch);if(sendOnJoin)showSignupVerification();else say(m.name+' 님, '+roleLabel(role)+'으로 시작해요.')
+  subscribeClass(epoch);say(m.name+' 님, '+roleLabel(role)+'으로 시작해요.')
  }catch(e){if(active(epoch)){signUpData=null;offlineError=friendly(e);showAccount('problem')}}
 }
 function demoPanel(){
  const users=Object.entries(demoData()).filter(([k])=>/^hgMembers\/demo[A-F0-9]+$/.test(k));
- showModal('이 기기에서 체험하기',`<p>연습용 교실은 이 브라우저에만 저장돼요. 실제 계정과 연결되지 않으며 이 기기의 다른 사용자도 볼 수 있어요.</p>
+ showModal('이 기기에서 체험하기',`<p>체험 기록은 이 탭에서만 유지되고 탭을 닫으면 사라져요. 같은 탭에서는 여러 역할을 번갈아 체험할 수 있으니 별명을 써 주세요.</p>
  ${users.length?`<h3 class="classSub">저장한 체험 프로필</h3><div class="row">${users.map(([path,m])=>btn(E(m.name)+' · '+roleLabel(m.role),'resumeDemo','outline small','user',`data-id="${path.split('/')[1]}"`)).join('')}</div>`:''}
  <label class="field">새 ${roleLabel(loginRole)} 이름<input id="demoName" maxlength="24" placeholder="수업에서 쓸 별명" autocomplete="off"></label>
- <p id="authMsg" class="formMsg"></p><div class="row">${btn(roleLabel(loginRole)+' 체험 시작','launchDemo','primary','play')}${btn('취소','close','outline')}</div>`)
+ <p id="authMsg" class="formMsg"></p><div class="row">${btn(roleLabel(loginRole)+' 체험 시작','launchDemo','primary','play')}${btn('취소','close','outline')}</div><div class="classEnd">${btn('체험 기록 삭제','wipeDemo','dangerText')}</div>`)
 }
 async function startDemo(id){
  if(profile||pendingUser||realCloud?.auth.currentUser)throw userError('먼저 로그아웃해 주세요.');
@@ -1501,6 +1807,7 @@ async function startDemo(id){
  cloud=local;demoMode=true;await authState({uid:id})
 }
 function preventLoss(){
+ if(purging)throw userError('반 자료를 정리 중이에요. 잠시 기다려 주세요.');
  if(dirty||sendRunning||pendingUpdate)throw userError('동기화를 먼저 마쳐 주세요. 변경된 기록이 두 가지라면 설정에서 하나를 선택해 주세요.')
 }
 async function signOut(){
@@ -1510,7 +1817,7 @@ async function signOut(){
 }
 function profileForm(){
  selectedRole=profile.role;
- showModal('설정',`<div class="between"><b>${demoMode?'이 기기에서 체험 중':E(cloud.auth.currentUser?.email||'소셜 계정')}</b><span class="miniPill">${roleLabel(profile.role)}</span></div>
+ showModal('설정',`<div class="between"><b>${demoMode?'이 기기에서 체험 중':E(cloud.auth.currentUser?.email||'로그인 계정')}</b><span class="miniPill">${roleLabel(profile.role)}</span></div>
  ${mailPanel()}
  <form id="prefForm"><label class="field">이름<input id="newName" value="${E(profile.name)}" maxlength="24" required autocomplete="nickname"></label>
  <div class="field">역할 선택</div><div id="settingsRoles">${roleSelect(profile.role,false)}</div>
@@ -1518,7 +1825,8 @@ function profileForm(){
  <p id="authMsg" class="formMsg" role="status"></p>
  ${student()?`<p class="tiny">${demoMode?'기기 저장 모드':E(cloudStatus())}</p>`:''}
  ${pendingUpdate?`<p class="callout">선택하지 않은 쪽의 변경은 사라져요.</p><div class="row">${btn('서버 기록 · '+nDone(pendingUpdate.state)+'회','useServer','outline')}${btn('이 기기 기록 · '+nDone()+'회','useDevice','outline')}</div>`:failed?btn('동기화 재시도','retrySync','outline'):''}
- <div class="settingLinks">${btn('스케줄','planner','asideBtn','cal')}${btn('소리 설정','config','asideBtn','volume')}${btn('선생님 가이드','guide','asideBtn','guide')}${btn('연결 안내','setup','asideBtn','gear')}</div>
+ <div class="settingLinks">${btn('스케줄','planner','asideBtn','cal')}${btn('소리 설정','config','asideBtn','volume')}${btn('선생님 가이드','guide','asideBtn','guide')}</div>
+ ${demoMode?`<div class="classEnd">${btn('체험 기록 삭제','wipeDemo','dangerText')}</div>`:''}
  ${owns()?`<div class="classEnd">${btn('반 폐쇄','closeRoom','dangerText')}</div>`:''}`)
 }
 async function saveProfile(){
@@ -1528,12 +1836,14 @@ async function saveProfile(){
  const b=cloud.writeBatch(cloud.db);b.update(userRef('Members'),{name,role});
  if(name!==profile.name){
   for(const c of new Set([profile.studentRoom,profile.teacherRoom].filter(Boolean))){
-   const g=await cloud.getDocFromServer(groupRef(c));
-   if(!g.exists()||g.data().closed)continue;
    const r=memberRef('people',uid,c),m=(await cloud.getDocFromServer(r)).data();
    if(!m)continue;
+   if(!waiting(m.role)){
+    let g;try{g=await cloud.getDocFromServer(groupRef(c))}catch(e){if(e.code==='permission-denied')continue;throw e}
+    if(!g.exists()||g.data().closed)continue
+   }
    b.update(r,{name});
-   if(m.role!=='pending')b.set(memberRef('notices',bytes(12),c),{uid,was:m.name,name,at:writeTime()})
+   if(!waiting(m.role))b.set(memberRef('notices',bytes(12),c),{uid,was:m.name,name,at:writeTime()})
   }
  }
  const changed=profile.role!==role;
@@ -1542,18 +1852,19 @@ async function saveProfile(){
  else{profile.name=name;modal.close();render();say('설정을 저장했어요.')}
 }
 function showAccount(screen='account'){
+ if(awaitingMail)return showSignupVerification();
  if(profile)return profileForm();
- if(screen==='problem'||pendingUser&&offlineError)return showModal('계정 확인 필요',`<p>${E(offlineError)}</p>${mailPanel()}<p>로그인 후 교실 정보를 확인하지 못했어요. 연결 안내에서 규칙을 확인하세요.</p><div class="row">${btn('다시 확인','reauth','primary')}${btn('연결 안내','setup','outline')}${btn('로그아웃','logout','outline')}</div>`);
+ if(screen==='problem'||pendingUser&&offlineError)return showModal('교실 정보를 불러오지 못했어요',`${mailPanel()}<p role="status">${E(offlineError||'잠시 후 다시 시도해 주세요.')}</p><div class="row">${btn('다시 시도','reauth','primary')}${btn('로그아웃','logout','outline')}</div>`);
  if(pendingUser&&needProfile)screen='profile';
  if(pendingUser&&!needProfile)return showModal('계정 확인 중',`<p>저장한 정보를 불러오고 있어요.</p>${btn('로그아웃','logout','outline')}`);
  if(screen==='account'){go('welcome');return}
  const create=screen==='signup',complete=screen==='profile',reset=screen==='forgot',sign=screen==='email';
  showModal(complete?'처음 뵙겠습니다':reset?'비밀번호 재설정':create?'이메일 회원가입':'이메일로 로그인',`<form id="authForm" data-screen="${screen}">
  <p class="miniPill">${roleLabel(loginRole)} 계정</p>
- ${create?'<p class="tiny">계정을 만들면 입력한 주소로 인증 메일을 보내 드려요.</p>':''}
+ ${create?'<p class="tiny">이메일 인증을 마치면 교실에 입장할 수 있어요.</p>':''}
  ${create||complete?`<label class="field">이름<input id="nameField" maxlength="24" required autocomplete="nickname" placeholder="수업에서 사용할 이름" value="${E(pendingUser?.displayName?.slice(0,24)||'')}"></label>`:''}
  ${complete?'':`<label class="field">이메일<input id="emailField" type="email" required autocomplete="email" placeholder="name@example.com"></label>${reset?'':`<label class="field">비밀번호<input type="password" id="pwField" required autocomplete="${create?'new-password':'current-password'}" ${create?'minlength="8" placeholder="8자 이상"':''}></label>`}`}
- <p id="authMsg" class="formMsg" role="status"></p><div class="row"><button type="submit" class="primary">${complete?'이름 저장하고 시작하기':reset?'재설정 메일 보내기':create?'계정 만들기':'로그인'}</button>${complete?btn('로그아웃','logout','outline'):sign?btn('회원가입','signup','outline'):btn('로그인으로','email','outline')}</div>${sign?btn('비밀번호를 잊었어요','forgot','asideBtn'):''}${!complete?btn('연결 안내','setup','asideBtn'):''}</form>`)
+ <p id="authMsg" class="formMsg" role="status"></p><div class="row"><button type="submit" class="primary">${complete?'이름 저장하고 시작하기':reset?'재설정 메일 보내기':create?'계정 만들기':'로그인'}</button>${complete?btn('로그아웃','logout','outline'):sign?btn('회원가입','signup','outline'):btn('로그인으로','email','outline')}</div>${sign?btn('비밀번호를 잊었어요','forgot','asideBtn'):''}</form>`)
 }
 async function submitAuth(form){
  const v=form.dataset.screen,name=$('nameField')?.value.trim(),email=$('emailField')?.value.trim(),pw=$('pwField')?.value;
@@ -1572,107 +1883,24 @@ async function submitAuth(form){
  }catch(e){signUpData=null;requestedRole='';throw e}
 }
 
-const socialBase='https://asia-northeast3-'+firebaseConfig.projectId+'.cloudfunctions.net';
-const kakaoReturn=socialBase+'/kakaoLogin';
-async function providerToken(provider){
- const isKakao=provider==='kakao',label=isKakao?'카카오':'네이버',endpoint=isKakao?kakaoReturn:socialBase+'/naverLogin';
- const nonce=bytes(18);
- const win=window.open('about:blank','_blank','popup,width=510,height=710');
- if(!win)throw userError('팝업을 허용하고 다시 시도해 주세요.');
- try{
-  win.document.title='한걸음영어';
-  win.document.body.textContent=label+' 로그인 연결을 확인하고 있어요.';
-  const res=await fetch(endpoint+'?ready=1',{cache:'no-store',credentials:'omit',signal:AbortSignal.timeout(12000)});
-  if(!res.ok||!(await res.json()).ready)throw Error('setup')
- }catch{
-  if(!win.closed)win.close();
-  throw userError(label+' 로그인 서버에 연결할 수 없어요. 연결 안내에서 설정을 확인하거나 다른 로그인 방법을 선택하세요.')
- }
- if(win.closed)throw userError('로그인 창을 닫았어요.');
- return new Promise((resolve,reject)=>{
-  let complete=false;
-  function done(err,tok){
-   if(complete)return;complete=true;
-   clearInterval(t);window.removeEventListener('message',handler);
-   if(!win.closed)win.close();
-   err?reject(userError(err)):resolve(tok)
-  }
-  function handler(e){
-   if(e.origin!==socialBase||e.source!==win||e.data?.flow!==nonce)return;
-   if(typeof e.data.token==='string'&&e.data.token.length>50)done('',e.data.token);
-   else done(label+' 로그인이 취소됐거나 인증을 완료할 수 없어요.')
-  }
-  const until=Date.now()+180000;
-  const t=setInterval(()=>{if(win.closed||Date.now()>until)done(label+' 로그인을 마치지 못했어요. 로그인 창을 다시 열어 주세요.')},600);
-  window.addEventListener('message',handler);
-  try{win.location.replace(endpoint+'?'+new URLSearchParams({origin:location.origin,flow:nonce}))}
-  catch{done(label+' 로그인 창을 열 수 없어요. 브라우저의 팝업 설정을 확인하세요.')}
- })
-}
-async function social(i){
- if(!['https:','http:'].includes(location.protocol))throw userError('소셜 로그인은 웹 주소에서 이용해 주세요. 내려받은 파일에서는 이메일을 사용하세요.');
- requireCloud();requestedRole=loginRole;
- const error=$('frontMsg');if(error)error.textContent='';
- try{
-  if(i===1||i===3)await cloud.signInWithCustomToken(cloud.auth,await providerToken(i===3?'kakao':'naver'));
-  else{
-   const p=i===0?new cloud.GoogleAuthProvider():new cloud.OAuthProvider('apple.com');
-   if(i===0)p.setCustomParameters({prompt:'select_account'});else{p.addScope('email');p.addScope('name')}
-   await cloud.signInWithPopup(cloud.auth,p)
-  }
- }catch(e){requestedRole='';throw e}
-}
-
-async function copyRules(){
- try{
-   await navigator.clipboard.writeText(securityRules);
-   $('copyMsg').textContent='복사했어요. 콘솔에서 대상을 확인한 다음 붙여 넣어 주세요.'
- }catch{
-   const input=$('rulesDump');input.closest('details').open=true;input.focus();input.select();
-   $('copyMsg').textContent='아래의 선택된 규칙을 직접 복사해 주세요.'
- }
-}
-
-function setupScreen(){
- showModal('교실 연결 안내',`<div class="fbProject"><span>Firebase 프로젝트</span><b>${firebaseConfig.projectId}</b><p>${demoMode?'이 기기에서만 작동하는 체험 모드예요.':mode==='ready'?'로그인 모듈을 불러왔어요.':mode==='problem'?E(offlineError):'로그인을 준비하고 있어요.'}</p></div>
- <h3>같은 반에서 공부하려면</h3><ol class="setupList"><li>선생님으로 로그인한 뒤 <b>우리 반</b>에서 반을 만들고 코드를 복사하세요.</li><li>학생은 별도 계정으로 로그인하고 <b>내 교실</b>에서 반 코드를 입력하세요. 공동 선생님은 같은 코드로 참여 요청을 보내세요.</li><li><b>스케줄</b>에서 두 요일과 시간을 고르고 네 과목을 배치하세요. <b>학생 현황</b>에서 복습 테스트 점수를 확인할 수 있어요.</li></ol>
- <details class="fbGuide" ${offlineError?'open':''}><summary>프로젝트 관리자 설정</summary>
- <p>기존에 개인 연결 코드를 썼다면 새 규칙을 게시하고 반 코드로 다시 연결하세요. 학습 진도는 유지돼요.</p>
- <ol class="setupList"><li><a href="${fbConsole}/authentication/providers" target="_blank" rel="noopener noreferrer">로그인 제공업체</a>에서 이메일/비밀번호와 Google을 활성화하세요. 소셜 로그인용 웹 주소는 승인된 도메인에 추가하세요.</li>
- <li>Apple은 Apple Developer 설정과 Firebase의 Apple 제공업체 설정이 모두 필요해요. 카카오와 네이버는 각각 로그인 서버를 배포해야 해요.</li>
- <li>카카오 디벨로퍼스에서 카카오 로그인을 켜고 아래 주소를 리다이렉트 URI로 등록하세요. <code class="kakaoAddress">${kakaoReturn}</code>앱 키 등록과 서버 배포 순서는 Firebase ZIP 안의 ‘먼저_읽어주세요.txt’ 6번에 있어요.</li>
- <li><a href="${fbConsole}/firestore/rules" target="_blank" rel="noopener noreferrer">기본 Firestore 규칙</a>에 새 규칙을 적용하세요. 다른 앱과 공유하는 프로젝트의 규칙은 통째로 교체하지 마세요.</li></ol>
- <div class="row">${btn('규칙 복사','rulesCopy','tint small','book')}${btn('규칙 파일 저장','getRules','outline small')}</div><div id="copyMsg" role="status"></div>
- <details><summary>규칙 전체 보기</summary><textarea id="rulesDump" rows="7" spellcheck="false" readonly>${E(securityRules)}</textarea></details></details>
- <div class="row">${mode==='problem'&&!demoMode?btn('다시 열기','reopen','primary'):btn(profile?'설정':'로그인','account','primary','user')}${btn('닫기','close','outline')}</div>`)
-}
-function confirmation(close){
- if(!isOpen()||close&&!owns())return;
- showModal(close?'정말 반을 폐쇄할까요?':'이 반에서 나갈까요?',`<p><b>${E(roomDoc.title)}</b></p><div class="alertPanel danger">${close?'모든 학생과 선생님이 이 반의 문자, 숙제, 제출 내용과 학생 현황에 접근할 수 없게 됩니다. 반 코드도 즉시 만료돼요. 폐쇄한 반은 다시 열 수 없습니다.':'이 반의 문자와 숙제에 더 이상 접근할 수 없게 돼요.'}</div><p>개인 학습 진도와 복습 결과는 유지돼요.</p><p id="authMsg" class="formMsg"></p><div class="row">${btn('취소','close','outline')}${btn(close?'폐쇄 확정':'나가기',close?'doClose':'doLeave','dangerButton')}</div>`);
- modal.dataset.group=viewCode
-}
 async function classCommand(a,n,b){
  switch(a){
  case 'welcome':if(!profile)go('welcome');return;
- case 'loginRole':loginRole=n?'teacher':'student';render();return;
+ case 'loginRole':if(awaitingMail)return showSignupVerification();loginRole=n?'teacher':'student';render();return;
  case 'editRole':selectedRole=n?'teacher':'student';$('settingsRoles').innerHTML=roleSelect(selectedRole,false);return;
- case 'social':return social(n);
  case 'verifyCheck':return verifyMail('check');
  case 'verifySend':return verifyMail('send');
  case 'demo':return demoPanel();
  case 'launchDemo':return startDemo();
  case 'resumeDemo':return startDemo(b.dataset.id);
  case 'email':case 'account':case 'signup':case 'forgot':return showAccount(a);
- case 'setup':return setupScreen();
- case 'getRules':{const l=document.createElement('a');l.download='firestore.rules';l.href=URL.createObjectURL(new Blob([securityRules],{type:'text/plain;charset=utf-8'}));l.click();setTimeout(()=>URL.revokeObjectURL(l.href),1500);return}
- case 'rulesCopy':return copyRules();
  case 'reopen':location.reload();return;
  case 'logout':return signOut();
  case 'reauth':return authState(cloud.auth.currentUser);
  case 'useServer':if(pendingUpdate){S=pendingUpdate.state;lastRev=pendingUpdate.rev;pendingUpdate=null;failed=false;dirty=false;syncBadge();go('home')}return;
  case 'useDevice':if(pendingUpdate){lastRev=pendingUpdate.rev;pendingUpdate=null;modal.close();queueRecord()}return;
  case 'retrySync':failed=false;modal.close();if(dirty)return pushRecord();else if(cloud.auth.currentUser)return authState(cloud.auth.currentUser);return;
- case 'import':if(student()&&guestHasData()&&lastRev===0){S=readGuest();S.localTip='';S.localTask=null;draft=null;save();go('home');say('이 기기의 진도를 계정으로 가져왔어요.')}return;
+ case 'import':if(student()&&guestHasData()&&lastRev===0){S=readGuest();S.localTip='';S.localTask=null;draft=null;queueRecord(false);go('home');say('이 기기의 진도를 계정으로 가져왔어요.')}return;
  case 'createRoom':return enterGroup(true);
  case 'joinRoom':return enterGroup(false);
  case 'rewatch':watchGroup();render();return;
@@ -1680,11 +1908,17 @@ async function classCommand(a,n,b){
  case 'leaveRoom':return confirmation(false);
  case 'doClose':return exitGroup(true);
  case 'doLeave':return exitGroup(false);
- case 'approve':if(owns()&&people.some(m=>m.role==='pending'&&m.id===b.dataset.id)){await cloud.updateDoc(memberRef('people',b.dataset.id),{role:'teacher'});say('공동 선생님을 승인했어요.')}return;
+ case 'approve':case 'deny':return askApproval(b.dataset.id,a==='approve');
+ case 'acceptRequest':case 'denyRequest':return resolveRequest(a==='acceptRequest');
+ case 'shareDialog':return shareDialog();
+ case 'saveShare':return saveShare();
+ case 'wipeDemo':return demoDelete();
+ case 'doWipe':return wipeDemo();
+ case 'waitMail':return showSignupVerification();
  case 'copyCode':
   if(!staff())return;
   try{await navigator.clipboard.writeText(viewCode);say('반 코드를 복사했어요.')}catch{showModal('반 코드',`<p>코드를 길게 눌러 복사해 주세요.</p><label class="field">공통 코드<input id="codeCopy" value="${viewCode}" readonly></label>`);$('codeCopy').select()}return;
- case 'readAll':seenNotice=Math.max(seenNotice,...notices.map(x=>stamp(x.at)));safeSave(readKey('notice'),String(seenNotice));render();return;
+ case 'readAll':seenNotice=Math.max(seenNotice,...notices.map(x=>stamp(x.at)));readMarks.set(readKey('notice'),seenNotice);render();return;
  case 'student':if(staff()&&roster[n]){selected=roster[n].id;observeRecord(selected);render()}return;
  case 'sendTip':{
   const feedback=$('mentorNote').value.trim(),assign=pick(Number($('assign').value)-1,null);
@@ -1708,7 +1942,7 @@ async function classCommand(a,n,b){
  case 'submitWork':return submitWork()
  }
 }
-const commands52=new Set('welcome loginRole editRole social verifyCheck verifySend demo launchDemo resumeDemo email account signup forgot setup getRules rulesCopy reopen logout reauth useServer useDevice retrySync import createRoom joinRoom rewatch closeRoom leaveRoom doClose doLeave approve copyCode readAll student sendTip sendReply savePlan dropPlan singlePlan homework messages reports newTask addTask removeTask postTasks turnin submitWork'.split(' '));
+const commands52=new Set('welcome deny acceptRequest denyRequest shareDialog saveShare wipeDemo doWipe waitMail loginRole editRole verifyCheck verifySend demo launchDemo resumeDemo email account signup forgot reopen logout reauth useServer useDevice retrySync import createRoom joinRoom rewatch closeRoom leaveRoom doClose doLeave approve copyCode readAll student sendTip sendReply savePlan dropPlan singlePlan homework messages reports newTask addTask removeTask postTasks turnin submitWork'.split(' '));
 function reportError(e){
  const dest=modal.open?$('authMsg'):$('frontMsg');
  if(dest)dest.textContent=friendly(e);else say(friendly(e))
@@ -1732,7 +1966,7 @@ async function perform(btn,fn){
  remoteBusy=true;if(btn)btn.disabled=true;
  try{await fn()}catch(e){reportError(e)}finally{if(btn)btn.disabled=false;remoteBusy=false}
 }
-window.addEventListener('beforeunload',e=>{if(student()&&(dirty||sendRunning)){e.preventDefault();e.returnValue=''}});
+window.addEventListener('beforeunload',e=>{if(purging||student()&&(dirty||sendRunning)){e.preventDefault();e.returnValue=''}});
 document.addEventListener('visibilitychange',()=>{if(document.hidden&&student()&&dirty&&!failed)pushRecord()});
 function render(jump=false){
  stop();topbar();page.innerHTML=(['home','room','planner','reports','homework','messages'].includes(view)?accountLine():'')+({welcome,home,study,course,review,end,planner,room,diagnostic,result,weekly,weekScore,messages,homework,reports})[view]();
@@ -1835,7 +2069,7 @@ modal.addEventListener('close',stop);
 modal.addEventListener('click',e=>{if(e.target===modal&&e.target.closest('dialog')===modal){const r=modal.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)modal.close()}});
 window.addEventListener('pagehide',stop);
 window.speechSynthesis?.getVoices();
-S=readGuest();view="welcome";
+clearLegacyMarks();S=readGuest();view="welcome";
 render();
 loadCloud().catch(e=>{offlineError=friendly(e);mode='problem'});
 </script>
