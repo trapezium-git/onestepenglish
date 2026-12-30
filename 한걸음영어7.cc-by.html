@@ -2,6 +2,8 @@
 <html lang="ko"><head><meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#fcfcf8">
+<meta name="copyright" content="© 한걸음영어 · CC BY 4.0">
+<link rel="license" href="https://creativecommons.org/licenses/by/4.0/">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Cg%20fill%3D%22%23137854%22%20transform%3D%22translate(3%2015)%20rotate(-12%2014%2024)%22%3E%3Cpath%20d%3D%22M5.2%2019.4C6.5%2015.1%2012.2%2011%2018.8%2011.5C24.4%2011.9%2027.3%2015.2%2026.2%2019.9C25.4%2023.3%2022.2%2025.2%2020.6%2028.7C18.1%2034.5%2023.7%2039.3%2021.1%2044.3C19.5%2047.3%2015.2%2048%2011.9%2046.3C8.1%2044.5%207.1%2039.6%206.8%2034.1C6.5%2028.9%203.8%2024%205.2%2019.4Z%22%2F%3E%3Cellipse%20cx%3D%2223.6%22%20cy%3D%225.4%22%20rx%3D%223.98%22%20ry%3D%225.05%22%20transform%3D%22rotate(12%2023.6%205.4)%22%2F%3E%3Cellipse%20cx%3D%2214.9%22%20cy%3D%225.4%22%20rx%3D%222.96%22%20ry%3D%223.96%22%20transform%3D%22rotate(-7%2014.9%205.4)%22%2F%3E%3Cellipse%20cx%3D%228.6%22%20cy%3D%228.2%22%20rx%3D%222.55%22%20ry%3D%223.5%22%20transform%3D%22rotate(-18%208.6%208.2)%22%2F%3E%3Cellipse%20cx%3D%224.1%22%20cy%3D%2212.7%22%20rx%3D%222.22%22%20ry%3D%222.89%22%20transform%3D%22rotate(-29%204.1%2012.7)%22%2F%3E%3Cellipse%20cx%3D%222.45%22%20cy%3D%2218.1%22%20rx%3D%221.97%22%20ry%3D%222.38%22%20transform%3D%22rotate(-34%202.45%2018.1)%22%2F%3E%3C%2Fg%3E%3Cg%20fill%3D%22%23f39b26%22%20transform%3D%22translate(61%201.5)%20scale(-1%201)%20rotate(-12%2014%2024)%22%3E%3Cpath%20d%3D%22M5.2%2019.4C6.5%2015.1%2012.2%2011%2018.8%2011.5C24.4%2011.9%2027.3%2015.2%2026.2%2019.9C25.4%2023.3%2022.2%2025.2%2020.6%2028.7C18.1%2034.5%2023.7%2039.3%2021.1%2044.3C19.5%2047.3%2015.2%2048%2011.9%2046.3C8.1%2044.5%207.1%2039.6%206.8%2034.1C6.5%2028.9%203.8%2024%205.2%2019.4Z%22%2F%3E%3Cellipse%20cx%3D%2223.6%22%20cy%3D%225.4%22%20rx%3D%223.98%22%20ry%3D%225.05%22%20transform%3D%22rotate(12%2023.6%205.4)%22%2F%3E%3Cellipse%20cx%3D%2214.9%22%20cy%3D%225.4%22%20rx%3D%222.96%22%20ry%3D%223.96%22%20transform%3D%22rotate(-7%2014.9%205.4)%22%2F%3E%3Cellipse%20cx%3D%228.6%22%20cy%3D%228.2%22%20rx%3D%222.55%22%20ry%3D%223.5%22%20transform%3D%22rotate(-18%208.6%208.2)%22%2F%3E%3Cellipse%20cx%3D%224.1%22%20cy%3D%2212.7%22%20rx%3D%222.22%22%20ry%3D%222.89%22%20transform%3D%22rotate(-29%204.1%2012.7)%22%2F%3E%3Cellipse%20cx%3D%222.45%22%20cy%3D%2218.1%22%20rx%3D%221.97%22%20ry%3D%222.38%22%20transform%3D%22rotate(-34%202.45%2018.1)%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E">
 <title>한걸음영어 | 52주 영어 교실</title>
 <style>
@@ -457,10 +459,25 @@ button.event60:hover,button.lineItem60:hover{background:#f5faf6}
  .event60{font-size:13px;gap:5px}
 }
 
-@media(max-width:640px){.samples.longWords{display:grid!important;grid-template-columns:1fr!important}.samples.longWords .sample{width:100%;min-height:64px;display:flex;flex-direction:row;align-items:center;justify-content:space-between;padding:12px 20px}}.more30{margin-top:30px;padding-top:24px;border-top:2px solid #e3ece6}.wordEx30{margin-top:14px;padding:4px 16px 8px;border:1px solid #e1eae4;border-radius:16px}.wordEx30 h3{margin:12px 0 0}.wordEx30 .englishRow:last-of-type{border-bottom:0}.count30 span{white-space:nowrap}.count30 div{flex:1;min-width:0;justify-content:flex-end;gap:3px}.count30 i{flex:0 1 15px;min-width:2px}.cue30[lang=en]{white-space:pre-line}.psg30{background:#fff9e9;border-radius:16px;padding:12px 18px;margin-bottom:18px}.psg30 p{font-size:18px;line-height:1.8;margin-top:8px}</style></head><body>
+@media(max-width:640px){.samples.longWords{display:grid!important;grid-template-columns:1fr!important}.samples.longWords .sample{width:100%;min-height:64px;display:flex;flex-direction:row;align-items:center;justify-content:space-between;padding:12px 20px}}.more30{margin-top:30px;padding-top:24px;border-top:2px solid #e3ece6}.wordEx30{margin-top:14px;padding:4px 16px 8px;border:1px solid #e1eae4;border-radius:16px}.wordEx30 h3{margin:12px 0 0}.wordEx30 .englishRow:last-of-type{border-bottom:0}.count30 span{white-space:nowrap}.count30 div{flex:1;min-width:0;justify-content:flex-end;gap:3px}.count30 i{flex:0 1 15px;min-width:2px}.cue30[lang=en]{white-space:pre-line}.psg30{background:#fff9e9;border-radius:16px;padding:12px 18px;margin-bottom:18px}.psg30 p{font-size:18px;line-height:1.8;margin-top:8px}
+.ccBrand{display:flex;align-items:center;gap:13px;flex:none}
+.ccLink{color:var(--gr);font-weight:700;letter-spacing:.015em;white-space:nowrap;text-decoration:none}
+.ccBrand .ccLink{border:1px solid #bbdccb;border-radius:20px;background:#f3faf6;padding:5px 11px;font-size:13px;line-height:1.4}
+.ccLink:hover,.ccLink:focus-visible{text-decoration:underline;text-underline-offset:3px;color:var(--deep)}
+.ccLink:focus-visible{outline:3px solid var(--gr);outline-offset:3px}
+.ccNotice{border-top:1px solid var(--line);display:flex;align-items:center;justify-content:center;gap:7px;padding:12px 0 calc(16px + env(safe-area-inset-bottom,0px));color:var(--sub);font-size:14px;line-height:1.5}
+.ccNotice .ccLink{display:inline-flex;align-items:center;min-height:34px}
+@media(max-width:440px){
+ .ccBrand{flex-direction:column;align-items:flex-start;gap:0}
+ .ccBrand .ccLink{margin-left:40px;font-size:11.5px;padding:3px 8px}
+ .ccNotice{font-size:13px}
+}
+@media(max-width:350px){.ccBrand .ccLink{margin-left:36px}}
+</style></head><body>
 <header><div class="wrap top" id="top"></div></header>
 <button type="button" id="syncBadge" hidden data-do="account"></button>
 <main class="wrap" tabindex="-1" id="page"></main>
+<footer class="wrap ccNotice"><span>© 한걸음영어</span> <span aria-hidden="true">·</span> <a class="ccLink" rel="license noopener noreferrer" href="https://creativecommons.org/licenses/by/4.0/deed.ko" target="_blank" aria-label="CC BY 4.0 저작자표시 이용 조건 (새 창)">CC BY 4.0</a></footer>
 <dialog id="modal" aria-labelledby="modalTitle"></dialog><div id="snack" role="status" aria-live="polite"></div>
 
 <noscript>수업을 열려면 브라우저에서 자바스크립트를 켜 주세요.</noscript>
@@ -849,7 +866,8 @@ function topbar(){
  const msg=tool('문자','messages','message',unreadChat()),work=tool('숙제','homework','task',student()?outstanding():0);
  const end=profile? (teacher()?work+msg+tool('학생 현황','reports','group',alerts().length):msg+work)+tool('설정','account','gear'):entry?btn('수업 둘러보기','home','asideBtn','book'):ib('guide','guide','선생님 가이드')+ib('gear','config','소리 설정')+btn('로그인','account','guide','user');
  $('top').className='wrap top '+(entry?'attop':profile?'inclass':'');
- $('top').innerHTML=btn(logo+'한걸음영어',entry?'welcome':'home','brand')+(entry?'':`<nav aria-label="주 메뉴">${nav}</nav>`)+`<div class="topActions">${end}</div>`;
+ const brandButton=btn(logo+'한걸음영어',entry?'welcome':'home','brand');
+ $('top').innerHTML=(entry?'<div class="ccBrand">'+brandButton+'<a class="ccLink" rel="license noopener noreferrer" href="https://creativecommons.org/licenses/by/4.0/deed.ko" target="_blank" aria-label="CC BY 4.0 저작자표시 이용 조건 (새 창)">CC BY 4.0</a></div>':brandButton)+(entry?'':`<nav aria-label="주 메뉴">${nav}</nav>`)+`<div class="topActions">${end}</div>`;
 }
 function accountLine(){
  if(!profile)return '';
@@ -2361,7 +2379,8 @@ const codeOf=(p=profile,r=p?.role)=>p?.[r==='teacher'?'teacherRoom':'studentRoom
 const memberRef=(folder,id,code=viewCode)=>cloud.doc(cloud.db,'hgRooms',code,folder,id);
 const groupRef=c=>ref('Rooms',c||viewCode);
 const writeTime=()=>cloud.serverTimestamp();
-const readKey=kind=>'hg52.'+kind+'.'+profile?.uid+'.'+viewCode;
+const shortHash=t=>{let h=5381;for(const c of String(t))h=(h*33^c.charCodeAt(0))>>>0;return h.toString(36)};
+const readKey=kind=>kind+'.'+profile?.uid+'.'+shortHash(viewCode);
 const alerts=()=>staff()?notices.filter(n=>stamp(n.at)>seenNotice&&n.uid!==profile.uid):[];
 const unreadChat=()=>enrolled()?chat.filter(m=>stamp(m.at)>seenChat&&m.uid!==profile.uid).length:0;
 const receipt=(id,user)=>receipts.find(a=>a.task===id&&a.uid===user);
@@ -2819,7 +2838,31 @@ async function verifyMail(action,u=cloud?.auth?.currentUser){
   s.note=(isSend?'메일을 보내지 못했어요. ':'인증 상태를 확인하지 못했어요. ')+(e?.code==='auth/quota-exceeded'?'메일 발송 한도에 도달했어요. 잠시 후 다시 시도해 주세요.':friendly(e))
  }finally{s.busy=false;refreshMail(s)}
 }
-const readMarks=new Map();
+// 읽은 위치를 이 기기에 저장해요. 계정과 반마다 따로 기억하고, 로그아웃해도 유지돼요.
+const readStoreKey='hg52.read.v1';
+const readMarks={
+ mem:new Map(),
+ load(){try{const o=JSON.parse(localStorage.getItem(readStoreKey)||'{}');return o&&typeof o==='object'&&!Array.isArray(o)?o:{}}catch{return {}}},
+ get(k){return Math.max(this.mem.get(k)||0,Number(this.load()[k])||0)},
+ set(k,v){
+  if(!(v>0))return;
+  this.mem.set(k,Math.max(this.mem.get(k)||0,v));
+  try{
+   const all=this.load();if((Number(all[k])||0)>=v)return;
+   delete all[k];all[k]=v;
+   localStorage.setItem(readStoreKey,JSON.stringify(Object.fromEntries(Object.entries(all).slice(-60))))
+  }catch{}
+ },
+ clear(){this.mem.clear()},
+ wipeDemo(){
+  this.mem.clear();
+  try{localStorage.setItem(readStoreKey,JSON.stringify(Object.fromEntries(Object.entries(this.load()).filter(([k])=>!/^(chat|notice)\.demo/.test(k)))))}catch{}
+ }
+};
+window.addEventListener('storage',e=>{
+ if(e.key!==readStoreKey||!profile||!viewCode)return;
+ seenChat=Math.max(seenChat,readMarks.get(readKey('chat')));seenNotice=Math.max(seenNotice,readMarks.get(readKey('notice')));refreshFeed('notices')
+});
 function clearLegacyMarks(){
  try{
   const keys=[];
@@ -2855,7 +2898,7 @@ async function wipeDemo(){
    keys.forEach(k=>storage.removeItem(k))
   }
  }catch{throw userError('브라우저의 저장소 접근 권한을 확인하세요.')}
- readMarks.clear();clearLegacyMarks();modal.close();say('이 기기의 체험 기록을 삭제했어요.')
+ readMarks.wipeDemo();clearLegacyMarks();modal.close();say('이 기기의 체험 기록을 삭제했어요.')
 }
 let awaitingMail=null;
 async function finishVerification(u){
